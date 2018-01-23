@@ -8,4 +8,6 @@
 
 2. Install the required packages:
 
-    apt install nginx certbot
+   ```
+   apt install nginx certbot
+   ```
