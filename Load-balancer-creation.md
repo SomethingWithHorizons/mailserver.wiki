@@ -1,4 +1,4 @@
-1. Create the base container:
+1. Create the container:
 
    ```
    HOST:~# lxc-create -n loadbalancer -t download -- -d Debian -r Stretch -a armv7l
