@@ -1,6 +1,4 @@
-> THIS PAGE REQUIRES REVISION!
-
-# Requirements:
+> THIS PAGE REQUIRES HEAVY REVISION!
 
 Hardware requirements:
 - Hardware piece
