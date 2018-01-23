@@ -7,19 +7,17 @@
 2. Enter the container:
 
    ```
-   CONTAINER:~# lxc-attach -n <containername>
+   HOST:~# lxc-attach -n <containername>
    ```
 
-3. Enter the container:
+3. Install required packages:
 
    ```
-   CONTAINER:~# lxc-attach -n <containername>
+   LXC_NAME:~# apt update -y && apt install -y nginx certbot dbus
    ```
 
-apt update -y && apt install -y nginx certbot dbus
-
-3. Change the container hostname:
+4. Change the container hostname:
 
    ```
-   HOST:~# lxc-attach -n <containername> -- hostnamectl set-hostname loadbalancer
+   LXC_NAME:~# lxc-attach -n <containername> -- hostnamectl set-hostname loadbalancer
    ```
