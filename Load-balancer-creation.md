@@ -7,7 +7,7 @@
 2. Install the required packages:
 
    ```
-   HOST:~# lxc-attach -n <containername> -- apt update -y && apt install nginx certbot dbus
+   HOST:~# lxc-attach -n <containername> -- apt update -y && apt install -y nginx certbot dbus
    ```
 
 3. Change the container hostname:
