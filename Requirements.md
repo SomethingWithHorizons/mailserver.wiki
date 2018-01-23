@@ -1,7 +1,10 @@
 > THIS PAGE REQUIRES HEAVY REVISION!
 
 Hardware requirements:
-- Host Computer (e.g. [Turris Omnia][1]),
+- Host Computer (e.g. [Turris Omnia][1]):
+   - 10 GB storage space,
+   - 2  GB RAM,
+   - 10 GB storage space.
 - Internet connection.
 
 Software requirements:
