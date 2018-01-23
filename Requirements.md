@@ -1,14 +1,15 @@
 > THIS PAGE REQUIRES HEAVY REVISION!
 
 Hardware requirements:
-- Host Computer (e.g. [Turris Omnia][1])
+- Host Computer (e.g. [Turris Omnia][1]),
+- Internet connection.
 
 Software requirements:
 - GNU/Linux Operating System (e.g. [Turris OS][2]),
 - Text editor (e.g. [Vim][3]).
 
 Knowledge / skill
-- Bash Command Line Interface (CLI) - Basics (ls, cd, etc),
+- Bash Command Line Interface (CLI),
 - Text editor skills.
 
 <!-- REFERENCES -->
