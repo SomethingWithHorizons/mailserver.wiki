@@ -9,10 +9,11 @@ Software requirements:
 - Text editor (e.g. [Vim][3]).
 
 Knowledge / skill
-- Bash Command Line Interface (CLI),
+- Command Line Interface (e.g. [Bash][4],
 - Text editor skills.
 
 <!-- REFERENCES -->
 [1]:https://omnia.turris.cz/en/
 [2]:https://www.turris.cz/en/
 [3]:http://www.vim.org/
+[4]:https://www.gnu.org/software/bash/
