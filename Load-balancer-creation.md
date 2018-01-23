@@ -5,4 +5,3 @@
 2. Install the required packages:
 
     # apt install nginx certbot
-👌2
