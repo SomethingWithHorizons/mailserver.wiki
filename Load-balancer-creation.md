@@ -1,5 +1,3 @@
-
-***
 1. Create the base container:
 
    ```
