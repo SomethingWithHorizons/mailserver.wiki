@@ -10,3 +10,6 @@ Software requirements:
 Knowledge / skill
 - Basic GNU/Linux Command Line Interface (CLI) skill
 - Text editor skills
+
+<!-- REFERENCES -->
+[1]:https://omnia.turris.cz/en/
