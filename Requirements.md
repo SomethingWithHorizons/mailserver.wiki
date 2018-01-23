@@ -1,16 +1,12 @@
 > THIS PAGE REQUIRES HEAVY REVISION!
 
 Hardware requirements:
-- Hardware piece
-- Hardware piece
-- Hardware piece
+- Computer ()
 
 Software requirements:
-- Software piece
-- Software piece
-- Software piece
+- GNU/Linux host
+- Text editor
 
 Knowledge / skill
-- Item
-- Item
-- Item
+- Basic GNU/Linux Command Line Interface (CLI) skill
+- Text editor skills
