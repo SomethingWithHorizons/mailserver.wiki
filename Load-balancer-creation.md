@@ -1,3 +1,5 @@
+
+***
 1. Create the base container:
 
    ```
@@ -6,4 +8,4 @@
 
 2. Install the required packages:
 
-    # apt install nginx certbot
+    apt install nginx certbot
