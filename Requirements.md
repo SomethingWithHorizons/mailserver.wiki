@@ -5,10 +5,10 @@ Hardware requirements:
 
 Software requirements:
 - GNU/Linux Operating System (e.g. [Turris OS][2]),
-- Text editor (e.g. [VIM][3], but any will do).
+- Text editor (e.g. [Vim][3]).
 
 Knowledge / skill
-- Basic GNU/Linux Command Line Interface (CLI) skill,
+- Bash Command Line Interface (CLI) - Basics (ls, cd, etc),
 - Text editor skills.
 
 <!-- REFERENCES -->
