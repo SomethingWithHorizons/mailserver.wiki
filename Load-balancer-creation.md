@@ -19,5 +19,5 @@
 4. Change the container hostname:
 
    ```
-   LXC_NAME:~# lxc-attach -n <containername> -- hostnamectl set-hostname loadbalancer
+   LXC_NAME:~# hostnamectl set-hostname loadbalancer
    ```
