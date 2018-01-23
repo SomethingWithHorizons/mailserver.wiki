@@ -4,7 +4,7 @@
    # HOST
    lxc-create -n loadbalancer -t download -- -d Debian -r Stretch -a armv7l
    ```
-   > _NOTE:_ This command may vary per distro (in this step the [Turris Omnia][1] LXC implementation is used)!
+   > _NOTE:_ This command can vary per distribution (Here the [Turris Omnia][1] host LXC implementation is used)!
 2. Enter the container:
 
    ```shell
