@@ -13,7 +13,9 @@
 3. Install required packages:
 
    ```
-   LXC_NAME:~# apt update && apt upgrade -y && apt install -y nginx certbot dbus
+   LXC_NAME:~# apt update && \
+   apt upgrade -y && \
+   apt install -y nginx certbot dbus
    ```
 
 4. Change the container hostname:
