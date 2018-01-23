@@ -1,7 +1,7 @@
 > THIS PAGE REQUIRES HEAVY REVISION!
 
 Hardware requirements:
-- Computer ()
+- Computer ([Turris Omnia][1] is assumed to be the host in this guide!)
 
 Software requirements:
 - GNU/Linux host
