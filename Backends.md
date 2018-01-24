@@ -18,7 +18,7 @@
 * ❌ Changing passwords via e.g. webmail client won't be possible
 * ❌ No user-management/security. Database is only protected by file permissions
 
-> 1) There's [phpliteadmin][2]. However this lives in the _WEB_ userspace and the database will be within the _MAIL_ userspace, meaning that the file won't be read- or writable by the webserver.
+> 1) There's [phpliteadmin][2]. However this lives in the _WEB_ userspace and the database will be within the _MAIL_ userspace, meaning that the database won't be read- or writable by the webserver.
 
 # PostgreSQL
 > We've no experience with PostgreSQL and therefor won't be discussed in this guide. However you're freely to use this backend if you please so. We highly appreciate contributions! If you've experience with PostgreSQL and would like to provide documentation please let us know!
