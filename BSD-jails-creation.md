@@ -1,15 +1,16 @@
-1. Create the loadbalancer container:
+In this part of the guide we'll assume that you already have (iocage)[1] installed and that your network is on interface `em0` with subnet `192.168.1.0/24`.
 
+1. Create the loadbalancer container:
    ```shell
-   iocage create loadbalancer
+   iocage create -n loadbalancer -r 11.1-RELEASE ip4_addr="em0|192.168.1.10/24"
    ```
 
 2. Create the mailserver container:
     ```shell
-    iocage create mailserver
+    iocage create -n mailserver -r 11.1-RELEASE ip4_addr="em0|192.168.1.11/24"
     ```
 
 3. Create the webmail container:
     ```shell
-    iocage create webmail
+    iocage create -n webmail -r 11.1-RELEASE ip4_addr="em0|192.168.1.11/24"
     ```
