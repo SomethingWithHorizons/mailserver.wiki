@@ -3,10 +3,10 @@
 3. Optional
    - [LXC creation](LXC-creation)
    - [BSD jails creation](BSD-jails-creation)
-3. Loadbalancer
+4. Loadbalancer
    1. [Base install](Load-balancer_Base-install)
    2. [NGINX configuration](Load-balancer_NGINX-configuration)
-4. Mailserver
+5. Mailserver
    1. [Base install](Mailserver_Base-install)
-5. Webclient
+6. Webclient
    1. [Base install](Webclient_Base-install)
