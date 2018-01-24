@@ -6,7 +6,7 @@ apt install -y mariadb-server postfix dovecot dovecot-lmtpd dovecot-imapd doveco
 > _NB: If you don't want to support POP3 you can omit the `dovecot-pop3d` package_
 
 # FreeBSD
-To have backend support for MySQL we need to compile the `postfix` and `dovecot` package from ports
+To have backend support for MySQL we need to compile `postfix` and `dovecot` package from ports
 ```shell
 # install the MySQL server
 pkg install mariadb102-server
