@@ -1,4 +1,3 @@
-## Preparation for Letsencrypt
 1. Create new directories within `/var/www` where `certbot` (letsencrypt) can temporarily place the challenge/validation files:
     ```shell
     mkdir -p /var/www/letsencrypt/.well-known
