@@ -17,7 +17,7 @@
 * ✔️ Changing passwords via e.g. webmail client will possible
 * ⚠️ Requires additional configuration to setup databases and users
 * ❌ Not as easy to backup/restore; a periodic execution of `mysqldump` is highly recommended
-* ❌ Requires additional system service provided by `mysql-server`, `mariadb-server` (recommended) or `percona-server`
+* ❌ Requires additional system service provided by `mariadb-server` (recommended), `mysql-server`, or `percona-server`
 
 <!-- REFERENCES -->
 [1]:https://www.phpliteadmin.org/
