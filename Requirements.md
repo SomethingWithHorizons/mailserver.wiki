@@ -6,7 +6,7 @@ Hardware requirements:
 - Internet connection.
 
 Software requirements:
-- GNU/Linux Operating System (e.g. [Turris OS][2]),
+- GNU/Linux Operating System (e.g. [Debian][2]),
 - Text editor (e.g. [Vim][3]).
 
 Knowledge / skill
@@ -15,6 +15,6 @@ Knowledge / skill
 
 <!-- REFERENCES -->
 [1]:https://omnia.turris.cz/en/
-[2]:https://www.turris.cz/en/
+[2]:https://www.debian.org/
 [3]:http://www.vim.org/
 [4]:https://www.gnu.org/software/bash/
