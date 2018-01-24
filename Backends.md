@@ -2,7 +2,7 @@
 * ✔️ Commonly used
 * ✔️ Can be accessed via `TCP/IP` by external services/containers
 * ✔️ Can be managed by web interfaces, like [phpMyAdmin][1]
-* ✔️ Changing passwords via e.g. webmail client will possible
+* ✔️ Changing passwords via e.g. webmail client
 * ⚠️ Requires additional configuration to setup databases and users
 * ⚠️ Not as easy to backup/restore; a periodic execution of `mysqldump` is highly recommended
 * ⚠️ Requires additional system service provided by `mariadb-server` (recommended), `mysql-server`, or `percona-server`
