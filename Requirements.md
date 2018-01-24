@@ -1,15 +1,15 @@
-Hardware requirements:
+### Hardware requirements
 - Computer (e.g. [Turris Omnia][1]):
    - 1.6 GHz CPU,
    - 2   GB RAM,
    - 10  GB storage space.
 - Internet connection.
 
-Software requirements:
+### Software requirements
 - GNU/Linux Operating System (e.g. [Debian][2]),
 - Text editor (e.g. [Vim][3]).
 
-Knowledge / skill
+### Knowledge / skill
 - Basic Command Line Interface skills (e.g. [Bash][4]),
 - Basic Text editor skills (e.g. [Vim][3]).
 
