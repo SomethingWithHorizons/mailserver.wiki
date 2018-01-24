@@ -6,7 +6,7 @@
 - Internet connection.
 
 ## Software requirements
-- GNU/Linux Operating System (e.g. [Debian OS][2]),
+- GNU/Linux Operating System (e.g. [Debian][2]),
 - Text editor (e.g. [Vim][3]).
 
 ## Knowledge / skill
