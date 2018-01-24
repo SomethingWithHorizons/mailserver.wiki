@@ -11,10 +11,24 @@ apt install -y mariadb-server postfix-mysql dovecot-mysql
 ```
 
 # FreeBSD
+To have backend support for SQLite and/or MySQL we need to compile the packages from ports
 ```shell
-pkg install nginx py36-certbot
-sysrc nginx_enable="YES"
-service nginx start
+# fetch, update and extract latest ports
+portsnap auto
+
+# select the SQLITE and/or MYSQL options during the make task
+cd /usr/ports/mail/postfix
+make config-recursive build install clean
+cd /usr/ports/mail/dovecot
+make config-recursive build install clean
+
+# Additional required packages for: SQLite backend
+pkg install sqlite3
+
+# Additional required packages for: MySQL backend
+pkg install mariadb102-server
+sysrc mysql_enable="YES"
+service mysql-server start
 ```
 
 <!-- REFERENCES -->
