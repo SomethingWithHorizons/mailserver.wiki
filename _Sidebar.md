@@ -3,7 +3,7 @@
 3. Optional:
    - [LXC creation](LXC-creation)
    - [FreeBSD jail creation](FreeBSD-jail-creation)
-4. Loadbalancer:
+4. [Loadbalancer](Loadbalancer):
    1. [Base install](Load-balancer_Base-install)
    2. [NGINX configuration](Load-balancer_NGINX-configuration)
 5. [Mailserver](Mailserver):
