@@ -1,18 +1,15 @@
-1. Create the jail:
+1. Create the loadbalancer container:
+
    ```shell
-   # HOST
    iocage create loadbalancer
    ```
-2. Enter the jail:
 
-   ```shell
-   # HOST
-   iocage console loadbalancer
-   ```
+2. Create the mailserver container:
+    ```shell
+    iocage create mailserver
+    ```
 
-3. Install required packages:
-
-   ```shell
-   # CONTAINER
-   pkg update && pkg upgrade && pkg install nginx py36-certbot
-   ```
+3. Create the webmail container:
+    ```shell
+    iocage create webmail
+    ```
