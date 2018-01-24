@@ -12,8 +12,11 @@ In this part of the guide we'll assume that you already have [iocage][1] install
 
 3. Create the webmail container:
     ```shell
-    iocage create -n webmail -r 11.1-RELEASE ip4_addr="em0|192.168.1.11/24"
+    iocage create -n webmail -r 11.1-RELEASE ip4_addr="em0|192.168.1.12/24"
     ```
+
+_N.B. This guide is [FreeNAS][2] compatible._
 
 <!-- REFRENCES -->
 [1]:https://github.com/iocage/iocage
+[2]:http://www.freenas.org/
