@@ -1,5 +1,3 @@
-> THIS PAGE REQUIRES HEAVY REVISION!
-
 Hardware requirements:
 - Computer (e.g. [Turris Omnia][1]):
    - 1.6 GHz CPU,
