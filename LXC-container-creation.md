@@ -1,0 +1,26 @@
+1. Create the loadbalancer container:
+
+   ```shell
+   lxc-create -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m) && \
+   lxc-attach -n loadbalancer -- apt update && apt upgrade -y && apt install -y dbus && \
+   lxc-attach -n loadbalancer -- hostnamectl set-hostname loadbalancer
+   ```
+
+2. Create the mailserver container:
+	```
+	lxc-create -n mailserver -t download -- -d Debian -r Stretch -a  $(uname -m) && \
+	lxc-attach -n mailserver -- apt update && apt upgrade -y && apt install -y dbus && \
+	lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
+	```
+
+3. Create the webmail container:
+	```
+	lxc-create -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m) && \
+	lxc-attach -n webmail -- apt update && apt upgrade -y && apt install -y dbus && \
+	lxc-attach -n webmail -- hostnamectl set-hostname webmail
+	```
+> :warning: Commands may vary per host distribution ([Turris OS][1] is assumed here)!
+
+
+<!-- REFRENCES -->
+[1]:https://www.turris.cz/en/
