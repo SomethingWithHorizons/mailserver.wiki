@@ -1,20 +1,21 @@
 ## Hardware requirements
-- Computer (e.g. [Turris Omnia][1]):
-   - 1.6 GHz CPU,
+- Computer (e.g. [Turris Omnia][1]/[Rasperry Pi 2+][2]):
+   - 900 MHz CPU,
    - 1   GB RAM,
    - 10  GB storage space.
 - Internet connection.
 
 ## Software requirements
-- GNU/Linux Operating System (e.g. [Debian][2]),
-- Text editor (e.g. [Vim][3]).
+- GNU/Linux Operating System (e.g. [Debian][3]),
+- Text editor (e.g. [Vim][4]).
 
 ## Knowledge / skill
-- Basic Command Line Interface skills (e.g. [Bash][3]),
+- Basic Command Line Interface skills (e.g. [Bash][5]),
 - Basic Text editor skills (e.g. [Vim][4]).
 
 <!-- REFERENCES -->
 [1]:https://omnia.turris.cz/en/
-[2]:https://www.debian.org/
-[3]:https://www.gnu.org/software/bash/
-[4]:http://www.vim.org/
+[2]:https://www.raspberrypi.org/
+[3]:https://www.debian.org/
+[4]:https://www.gnu.org/software/bash/
+[5]:http://www.vim.org/
