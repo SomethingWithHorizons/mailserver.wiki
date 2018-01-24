@@ -1,1 +1,1 @@
-**Warning for FreeBSD Users**: All paths in this guide are made for Linux and paths may differ, e.g. `/etc` should be `/usr/local/etc`. Keep this in mind while following this guide.
+**Warning FreeBSD Users**: All paths in this guide are made for Linux and paths may differ, e.g. `/etc` should be `/usr/local/etc`.
