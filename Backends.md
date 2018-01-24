@@ -13,7 +13,7 @@
 
 # MySQL
 * ✔️ Commonly used
-* ⚠️ 
+* ⚠️ Requires additional configuration to setup databases and users
 * ❌ 
 
 <!-- REFERENCES -->
