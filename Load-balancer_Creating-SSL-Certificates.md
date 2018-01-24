@@ -7,6 +7,6 @@ certbot certonly --agree-tos -m <email_address> --webroot --webroot-path=/var/ww
 
 2. Create a cronjob to automatically renew SSL certificates:
    The SSL certificates provided by Letsencrypt are valid for about 3 months. This can easily be extended by using the `certbot renew` command on a periodic basis
-```shell
-echo "@daily root `which certbot` renew >> /var/log/letsencrypt/renew.log && `which service` nginx reload" >> /etc/crontab
-```
+    ```shell
+    echo "@daily root `which certbot` renew >> /var/log/letsencrypt/renew.log && `which service` nginx reload" >> /etc/crontab
+    ```
