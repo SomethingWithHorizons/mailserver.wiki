@@ -7,6 +7,9 @@
 * ⚠️ Not as easy to backup/restore; a periodic execution of `mysqldump` is highly recommended
 * ⚠️ Requires additional system service provided by `mariadb-server` (recommended), `mysql-server`, or `percona-server`
 
+# PostgreSQL
+We've no experience with PostgreSQL and therefor won't be discussed in this guide. However you're freely to use this backend if you please so. We highly appreciate contribution, if you've experience with PostgreSQL and would like to provide documentation please let us know!
+
 # SQLite
 * ✔️ Lightweight
 * ✔️ Portable (single file)
