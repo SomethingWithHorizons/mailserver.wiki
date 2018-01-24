@@ -13,6 +13,8 @@
 
 # MySQL
 * ✔️ Commonly used
+* ✔️ Can be accessed via `TCP/IP` by external services/containers
+* ✔️ Changing passwords via e.g. webmail client will possible
 * ⚠️ Requires additional configuration to setup databases and users
 * ❌ Not as easy to backup/restore; a periodic execution of `mysqldump` is highly recommended
 
