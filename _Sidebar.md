@@ -2,7 +2,7 @@
 2. [Requirements](Requirements)
 3. Optional:
    - [LXC creation](LXC-creation)
-   - [BSD jails creation](BSD-jails-creation)
+   - [FreeBSD jails creation](FreeBSD-jails-creation)
 4. Loadbalancer:
    1. [Base install](Load-balancer_Base-install)
    2. [NGINX configuration](Load-balancer_NGINX-configuration)
