@@ -1,0 +1,1 @@
+**FreeBSD**: All paths in this guide are made for Linux. e.g. `/etc/nginx`, this will become `/usr/local/etc/nginx` within FreeBSD.
