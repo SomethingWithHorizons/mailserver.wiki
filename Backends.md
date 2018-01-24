@@ -7,9 +7,6 @@
 * ⚠️ Not as easy to backup/restore; a periodic execution of `mysqldump` is highly recommended
 * ⚠️ Requires additional system service provided by `mariadb-server` (recommended), `mysql-server`, or `percona-server`
 
-# PostgreSQL
-> We've no experience with PostgreSQL and therefor won't be discussed in this guide. However you're freely to use this backend if you please so. We highly appreciate contributions! If you've experience with PostgreSQL and would like to provide documentation please let us know!
-
 # SQLite
 * ✔️ Lightweight
 * ✔️ Portable (single file)
@@ -22,6 +19,9 @@
 * ❌ No user-management/security. Database is only protected by file permissions
 
 > 1) There's [phpliteadmin][2]. However this lives in the _WEB_ userspace and the database will be within the _MAIL_ userspace, meaning that the file won't be read- or writable by the webserver.
+
+# PostgreSQL
+> We've no experience with PostgreSQL and therefor won't be discussed in this guide. However you're freely to use this backend if you please so. We highly appreciate contributions! If you've experience with PostgreSQL and would like to provide documentation please let us know!
 
 <!-- REFERENCES -->
 [1]:https://www.phpmyadmin.net/
