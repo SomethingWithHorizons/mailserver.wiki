@@ -1,4 +1,4 @@
-In this part of the guide we'll assume that you already have [iocage][1] installed and that your network is on interface `em0` with subnet `192.168.1.0/24`.
+In this part of the guide we'll assume that you already have [iocage][1] installed/configured and that your network is on interface `em0` with subnet `192.168.1.0/24`.
 
 1. Create the loadbalancer container:
    ```shell
