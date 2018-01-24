@@ -17,5 +17,5 @@
 [1]:https://omnia.turris.cz/en/
 [2]:https://www.raspberrypi.org/
 [3]:https://www.debian.org/
-[4]:https://www.gnu.org/software/bash/
-[5]:http://www.vim.org/
+[4]:http://www.vim.org/
+[5]:https://www.gnu.org/software/bash/
