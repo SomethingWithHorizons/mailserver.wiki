@@ -9,5 +9,5 @@
    3. [Creating SSL Certificates](Load-balancer_Creating-SSL-Certificates)
 5. [Mailserver](Mailserver):
    1. [Base install](Mailserver_Base-install)
-6. Webclient:
-   1. [Base install](Webclient_Base-install)
+6. Webmail:
+   1. [Base install](Webmail_Base-install)
