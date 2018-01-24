@@ -12,8 +12,8 @@ Software requirements:
 - Text editor (e.g. [Vim][3]).
 
 Knowledge / skill
-- Command Line Interface (e.g. [Bash][4]),
-- Text editor skills (e.g. [Vim][3]).
+- Basic Command Line Interface fu (e.g. [Bash][4]),
+- Basic Text editor fu (e.g. [Vim][3]).
 
 <!-- REFERENCES -->
 [1]:https://omnia.turris.cz/en/
