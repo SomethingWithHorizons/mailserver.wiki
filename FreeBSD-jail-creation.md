@@ -15,7 +15,7 @@ In this part of the guide we'll assume that you already have [iocage][1] install
     iocage create -n webmail -r 11.1-RELEASE ip4_addr="em0|192.168.1.12/24"
     ```
 
-_NB: This guide is [FreeNAS][2] compatible._
+> _NB: This guide is [FreeNAS][2] compatible._
 
 <!-- REFRENCES -->
 [1]:https://github.com/iocage/iocage
