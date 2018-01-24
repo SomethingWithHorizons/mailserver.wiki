@@ -8,7 +8,7 @@
 * ❌ Changing passwords via e.g. webmail client won't be possible
 * ❌ No user-management/security. Database is only protected by file permissions
 
-> 1) There's [phpliteadmin][1]. However this lives in the _WEB_ userspace and the database we'll be using will be within the _MAIL_ userspace, meaning that the file won't be read- or writable by the webserver.
+> 1) There's [phpliteadmin][1]. However this lives in the _WEB_ userspace and the database will be within the _MAIL_ userspace, meaning that the file won't be read- or writable by the webserver.
 
 # MySQL
 * ✔️ Commonly used
