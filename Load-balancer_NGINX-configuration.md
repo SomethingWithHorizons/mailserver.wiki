@@ -1,3 +1,8 @@
+## Prerequisite
+- A working domain name, e.g. `example.org`
+- Domain is pointing towards the (to be) mailserver
+- Port `80` is opened (or forwarded to the `loadbalancer` container)
+
 ## Preparation for Letsencrypt
 1. Create new directories within `/var/www` where `certbot` (letsencrypt) can temporarily place the challenge/validation files:
     ```shell
