@@ -16,7 +16,7 @@
     ```
 
 3. Open `/etc/nginx/nginx.conf` and add the following block within the `http { ... }` section
-```nginx
+    ```nginx
     server {
         listen 80 default_server;
         server_name _;
@@ -28,4 +28,4 @@
 
         include letsencrypt;
     }
-```
+    ```
