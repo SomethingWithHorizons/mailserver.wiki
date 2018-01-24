@@ -14,6 +14,7 @@
 # MySQL
 * ✔️ Commonly used
 * ✔️ Can be accessed via `TCP/IP` by external services/containers
+* ✔️ Can be managed by web interfaces, like [phpMyAdmin][2]
 * ✔️ Changing passwords via e.g. webmail client will possible
 * ⚠️ Requires additional configuration to setup databases and users
 * ❌ Not as easy to backup/restore; a periodic execution of `mysqldump` is highly recommended
@@ -21,3 +22,4 @@
 
 <!-- REFERENCES -->
 [1]:https://www.phpliteadmin.org/
+[2]:https://www.phpmyadmin.net/
