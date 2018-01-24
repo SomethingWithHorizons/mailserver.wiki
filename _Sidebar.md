@@ -1,6 +1,7 @@
 1. [Introduction](Home)
 2. [Requirements](Requirements)
-   - [LXC container creation](LXC-container-creation)
+   - Optional: [LXC container creation](LXC-container-creation)
+   - Optional: [BSD jail creation](BSD-jail-creation)
 3. Loadbalancer
    1. [Base install](Load-balancer_Base-install)
    2. [NGINX configuration](Load-balancer_NGINX-configuration)
