@@ -6,14 +6,14 @@
    ```
 
 2. Create the mailserver container:
-    ```
+    ```shell
     lxc-create -n mailserver -t download -- -d Debian -r Stretch -a  $(uname -m)
     lxc-attach -n mailserver -- apt update && apt upgrade -y && apt install -y dbus
     lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
     ```
 
 3. Create the webmail container:
-    ```
+    ```shell
     lxc-create -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
     lxc-attach -n webmail -- apt update && apt upgrade -y && apt install -y dbus
     lxc-attach -n webmail -- hostnamectl set-hostname webmail
