@@ -1,4 +1,3 @@
-# FreeBSD: Iocage
 1. Create the jail:
    ```shell
    # HOST
