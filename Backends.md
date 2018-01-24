@@ -14,7 +14,7 @@
 # MySQL
 * ✔️ Commonly used
 * ⚠️ Requires additional configuration to setup databases and users
-* ❌ Not as easy to backup; a periodic execution of `mysqldump` is highly recommended
+* ❌ Not as easy to backup/restore; a periodic execution of `mysqldump` is highly recommended
 
 <!-- REFERENCES -->
 [1]:https://www.phpliteadmin.org/
