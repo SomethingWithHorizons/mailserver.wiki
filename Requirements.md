@@ -1,7 +1,7 @@
 ## Hardware requirements
 - Computer (e.g. [Turris Omnia][1]):
    - 1.6 GHz CPU,
-   - 2   GB RAM,
+   - 1   GB RAM,
    - 10  GB storage space.
 - Internet connection.
 
