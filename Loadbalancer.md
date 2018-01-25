@@ -1,5 +1,5 @@
 ## Prerequisites
-- DNS registration i.e. domain name (e.g. `example.org`).
+- Domain name (e.g. `example.org` registered for DNS).
 - Tee domain¹ (`example.org`) points towards the mailserver.
 - Port `80` and `443` is open (or forwarded to the `loadbalancer` container)
 
