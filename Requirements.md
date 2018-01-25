@@ -5,7 +5,7 @@
    - 10  GB storage space.
 ## Network
 - Internet connection,
-- A DNS registration i.e. domain name (e.g. `example.org`).
+- DNS registration i.e. domain name (e.g. `example.org`).
 
 ## Software
 - GNU/Linux Operating System (e.g. [Debian][3]),
