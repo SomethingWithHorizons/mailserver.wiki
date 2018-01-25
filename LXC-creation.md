@@ -1,6 +1,8 @@
 To create the server containers the following steps have to be executed:
- - Create the container
- - 
+ - Create the container,
+ - Start the container,
+ - Update the apt repository, upgrade the packages, install dbus,
+ - Change the hostname from its default to a functional hostname.
 
 1. Create the loadbalancer container:
    ```shell
