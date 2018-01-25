@@ -25,6 +25,7 @@
     lxc-attach -n webmail -- hostnamectl set-hostname webmail
     ```
 > :warning: Commands may vary per host distribution ([Turris OS][1] is assumed here)!
+>
 > :information_source: To make snapshots: `lxc-stop -n <container> && lxc-snapshot -n <container> && lxc-start -n <container>`
 
 <!-- REFRENCES -->
