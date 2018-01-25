@@ -1,5 +1,6 @@
 1. Create the loadbalancer container:
    ```shell
+   #Creat the container (with btrfs as its backing store) from a downloaded template (Debian Stretch for the architecture at hand.
    lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n loadbalancer
    lxc-attach -n loadbalancer -- sh -c "apt update && apt upgrade && apt install dbus"
