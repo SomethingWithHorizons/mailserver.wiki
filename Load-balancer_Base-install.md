@@ -1,10 +1,11 @@
-# Linux
 Install the required packages:
+
+Linux:
 ```shell
 apt install -y nginx certbot
 ```
 
-# FreeBSD
+FreeBSD
 ```shell
 pkg install nginx py36-certbot
 sysrc nginx_enable="YES"
