@@ -32,7 +32,7 @@
     ```
 > :warning: Commands may vary per host distribution ([Turris OS][1] is assumed here)!
 >
-> :information_source: To make snapshots: `lxc-snapshot -n <container>`
+> :information_source: To make snapshots: `lxc-snapshot -n <container>`.
 
 <!-- REFRENCES -->
 [1]:https://www.turris.cz/en/
