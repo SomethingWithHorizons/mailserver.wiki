@@ -1,10 +1,18 @@
 1. Create the loadbalancer container:
    ```shell
-   #Creat the container (with btrfs as its backing store) from a downloaded template (Debian Stretch for the architecture at hand.
+   # Create the container
    lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
+
+   # Start the container
    lxc-start -n loadbalancer
+
+   # Update the apt repository, upgrade the installed packages and install dbus
    lxc-attach -n loadbalancer -- sh -c "apt update && apt upgrade && apt install dbus"
+
+   # Change the hostname of the container
    lxc-attach -n loadbalancer -- hostnamectl set-hostname loadbalancer
+
+   # Snapshot the container
    lxc-stop -n loadbalancer && lxc-snapshot -n loadbalancer && lxc-start -n loadbalancer
    ```
 
