@@ -1,14 +1,13 @@
 1. Create the loadbalancer container:
-   1. Create and start the container
-     ```shell
-     lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
-     lxc-start -n loadbalancer
-     ```
-   2. Change the hostname of the container (dbus required)
-     ```shell
-     lxc-attach -n loadbalancer -- sh -c "apt update && apt upgrade && apt install dbus"
-     lxc-attach -n loadbalancer -- hostnamectl set-hostname loadbalancer
-     ```
+   ```shell
+   # Create and start the container
+   lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
+   lxc-start -n loadbalancer
+   # Change the hostname of the container (dbus required)
+   shell
+   lxc-attach -n loadbalancer -- sh -c "apt update && apt upgrade && apt install dbus"
+   lxc-attach -n loadbalancer -- hostnamectl set-hostname loadbalancer
+   ```
 
 2. Create the mailserver container:
     ```shell
