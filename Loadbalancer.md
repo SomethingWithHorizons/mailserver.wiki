@@ -1,7 +1,7 @@
 ## Prerequisites
-- Domain name (e.g. `example.org` registered for DNS).
-- Tee domain¹ (`example.org`) points towards the mailserver.
-- Port `80` and `443` is open (or forwarded to the `loadbalancer` container)
+- A Domain name registration (e.g. `example.org`),
+- The domain¹ pointing towards the mailserver,
+- Port `80` and `443` is open (or forwarded to the `loadbalancer` container).
 
 
 > ¹ We'll cover the following subdomains: `webmail.example.org`, `imap.example.org` and `smtp.example.org`
