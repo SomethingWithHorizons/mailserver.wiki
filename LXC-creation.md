@@ -1,12 +1,11 @@
-To create the necessary containers as platforms for the various servers
+To create the server containers the following steps have to be executed:
+ - Create the container
 
 1. Create the loadbalancer container:
    ```shell
-   # Create and start the container
    lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n loadbalancer
 
-   # Change the hostname of the container (dbus required)
    lxc-attach -n loadbalancer -- sh -c "apt update && apt upgrade && apt install dbus"
    lxc-attach -n loadbalancer -- hostnamectl set-hostname loadbalancer
    ```
