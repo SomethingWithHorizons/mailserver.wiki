@@ -1,11 +1,13 @@
-## Hardware requirements
+## Hardware
 - Computer (e.g. [Turris Omnia][1]/[Rasperry Pi 2+][2]):
    - 900 MHz CPU,
    - 1   GB RAM,
    - 10  GB storage space.
-- Internet connection.
+## Network
+- Internet connection,
+- A DNS registration / operational domain name (e.g. `example.org`).
 
-## Software requirements
+## Software
 - GNU/Linux Operating System (e.g. [Debian][3]),
 - Text editor (e.g. [Vim][4]).
 
