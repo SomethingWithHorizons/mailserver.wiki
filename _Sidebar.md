@@ -9,5 +9,10 @@
    3. [Creating SSL Certificates](Load-balancer_Creating-SSL-Certificates)
 5. [Mailserver](Mailserver):
    1. [Base install](Mailserver_Base-install)
+   2. [Preparing database](x)
+   3. [Postfix configuration](x)
+   4. [Dovecot configuration](x)
+   5. [Setup spamfiltering](x)
 6. Webmail:
    1. [Base install](Webmail_Base-install)
+   2. [Configure webmail client](x)
