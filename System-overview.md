@@ -1,6 +1,6 @@
 * Plaatje systeemoverview
 * uitleg over de hoofdsystemen (proxyserver, mailserver, webserver) 
-* Implementation can have various forms, for example (but not nessesarily limited to):
+* Implementation can have various forms, for example (but necessarily limited to):
    - [LXC][1]
    - [BSD jails][2]
 
