@@ -1,5 +1,4 @@
 ## Prerequisites
-- A working domain name, e.g. `example.org`
 - Domain(1) is pointing towards the (to be) mailserver
 - Port `80` and `443` is open (or forwarded to the `loadbalancer` container)
 
