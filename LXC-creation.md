@@ -26,10 +26,7 @@
     ```
 > :warning: Commands may vary per host distribution ([Turris OS][1] is assumed here)!
 >
-> :information_source: To make snapshots:
-> ```shell
-> lxc-stop -n <container> && lxc-snapshot -n <container> && lxc-start -n <container>
-> ```
+> :information_source: To make snapshots: lxc-snapshot -n <container>
 
 
 <!-- REFRENCES -->
