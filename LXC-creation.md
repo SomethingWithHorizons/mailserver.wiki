@@ -1,5 +1,6 @@
 To create the server containers the following steps have to be executed:
  - Create the container
+ - 
 
 1. Create the loadbalancer container:
    ```shell
