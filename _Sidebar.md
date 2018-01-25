@@ -1,6 +1,6 @@
 1. [Introduction](Home)
 2. [Requirements](Requirements)
-3. Optional:
+3. System overview:
    - [LXC creation](LXC-creation)
    - [FreeBSD jail creation](FreeBSD-jail-creation)
 4. [Loadbalancer](Loadbalancer):
