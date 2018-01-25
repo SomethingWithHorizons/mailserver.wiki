@@ -1,11 +1,14 @@
-Install the required packages.
+# Loadbalancer required packages
+The following packages are the required
 
-- Linux:
+- **nginx** serves / manages HTTP(S) requests.
+- **certbot** requests and maintains certificates for secure connections.
+
+## Linux
 ```shell
 apt install -y nginx certbot
 ```
-
-- FreeBSD
+## FreeBSD
 ```shell
 pkg install nginx py36-certbot
 sysrc nginx_enable="YES"
