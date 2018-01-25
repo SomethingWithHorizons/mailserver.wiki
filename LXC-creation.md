@@ -1,3 +1,5 @@
+To create the necessary containers as platforms for the various servers
+
 1. Create the loadbalancer container:
    ```shell
    # Create and start the container
