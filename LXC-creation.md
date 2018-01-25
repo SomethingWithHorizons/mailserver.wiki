@@ -13,7 +13,7 @@
     lxc-start -n mailserver 
     lxc-attach -n mailserver -- sh -c "apt update && apt upgrade && apt install dbus"
     lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
-    lxc-stop -n mailserver && lxc-snapshot -n loadbalancer && lxc-start -n loadbalancer
+    lxc-stop -n mailserver && lxc-snapshot -n mailserver && lxc-start -n mailserver
     ```
 
 3. Create the webmail container:
@@ -22,7 +22,7 @@
     lxc-start -n webmail
     lxc-attach -n webmail -- sh -c "apt update && apt upgrade && apt install dbus"
     lxc-attach -n webmail -- hostnamectl set-hostname webmail
-    lxc-stop -n webmail && lxc-snapshot -n loadbalancer && lxc-start -n loadbalancer
+    lxc-stop -n webmail && lxc-snapshot -n webmail && lxc-start -n webmail
     ```
 > :warning: Commands may vary per host distribution ([Turris OS][1] is assumed here)!
 
