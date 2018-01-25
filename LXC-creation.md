@@ -4,7 +4,6 @@
    lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n loadbalancer
    # Change the hostname of the container (dbus required)
-   shell
    lxc-attach -n loadbalancer -- sh -c "apt update && apt upgrade && apt install dbus"
    lxc-attach -n loadbalancer -- hostnamectl set-hostname loadbalancer
    ```
