@@ -9,10 +9,7 @@
    2. Preparing database
    3. Postfix configuration
    4. Dovecot configuration
-   5. Extra (recommended)
-      - Spamfiltering
-      - Setting up SPF records
-      - DKIM signing
+   5. Spamfiltering with rspamd
 4. [Webmail](x):
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
