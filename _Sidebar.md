@@ -1,8 +1,8 @@
 1. [Introduction](Home)
    1. [Requirements](Requirements)
-   2. System
-      - [Integration overview](System_itegration-overview)
-      - [Installation platforms](System_installation-platforms)
+   2. System integration
+      - [overview](System-itegration_overview)
+      - [platforms](System-installation_platforms)
         - [LXC](Installation-platforms_LXC)
         - [FreeBSD jail](Installation-platforms_FreeBSD-jail)
 2. [Proxy Server](Loadbalancer):
