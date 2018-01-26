@@ -9,7 +9,7 @@ After LX container creation, the hostname is set to match the functional service
 ## Turris Omnia
 
    ```shell
-   # Create the proxyserver LX container
+   # Create the proxy server LX container
    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n proxyserver
    
@@ -19,7 +19,7 @@ After LX container creation, the hostname is set to match the functional service
    ```
 
    ```shell
-   # Create the mailserver's LX container
+   # Create the mail server's LX container
    lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a  $(uname -m)
    lxc-start -n mailserver
 
