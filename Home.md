@@ -19,3 +19,5 @@ Finally a set of literal instructions (per supported platform) are provided that
 [2]:https://omnia.turris.cz/en/
 [3]:https://linuxcontainers.org/
 [4]:https://www.debian.org/releases/stretch/
+[5]:https://www.freebsd.org/
+[6]:https://github.com/iocage/iocage
