@@ -25,4 +25,4 @@
 7. Extras
    - Setting up fail2ban
    - Setting up SPF records
-   - DKIM Signing
+   - DKIM signing
