@@ -1,29 +1,43 @@
-1. Create the proxyserver's container:
+# Creating LX containers
+One of the methods of setting up the different functional services is by distributing them across LX containers. In this scenario, a single LX container is created per functional service in the service overview (i.e. proxyserver, mailserver, webserver). Note the following settings and adjust where desired:
+* btrfs has been chosen - amongst other reasons - for its support of incremental snapshots
+* Debian has been chosen because of personal preference, with Stretch being the latest release.
+* $(uname -m) returns the CPU architecture of the system on which the command is executed, enabling automatic selection of the applicable architecture
+
+After LX container creation, the hostname is set to match the functional service the LX container represents. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working. 
+
+## Turris Omnia
+
    ```shell
+   # Create the proxyserver LX container
    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n proxyserver
-
+   
+   # Update/upgrade OS and set hostname (requires dbus)
    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade && apt install dbus"
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
 
-2. Create the mailserver's container:
-    ```shell
-    lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a  $(uname -m)
-    lxc-start -n mailserver
+   ```shell
+   # Create the mailserver's LX container
+   lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a  $(uname -m)
+   lxc-start -n mailserver
 
-    lxc-attach -n mailserver -- sh -c "apt update && apt upgrade && apt install dbus"
-    lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
-    ```
+   # Update/upgrade OS and set hostname (requires dbus)
+   lxc-attach -n mailserver -- sh -c "apt update && apt upgrade && apt install dbus"
+   lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
+   ```
 
-3. Create the webmail's container:
-    ```shell
-    lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
-    lxc-start -n webmail
+   ```shell
+   # Create the webmail's container
+   lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
+   lxc-start -n webmail
 
-    lxc-attach -n webmail -- sh -c "apt update && apt upgrade && apt install dbus"
-    lxc-attach -n webmail -- hostnamectl set-hostname webmail
-    ```
+   # Update/upgrade OS and set hostname (requires dbus)
+   lxc-attach -n webmail -- sh -c "apt update && apt upgrade && apt install dbus"
+   lxc-attach -n webmail -- hostnamectl set-hostname webmail
+   ```
+
 > :warning: _Commands may vary per host distribution ([Turris OS][1] is assumed here)!_
 >
 > :information_source: _To make snapshots: `lxc-snapshot -n <container>`._
