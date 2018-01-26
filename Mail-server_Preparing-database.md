@@ -1,13 +1,13 @@
 ```sql
 CREATE TABLE `domain` (
-  `name` varchar(63) COLLATE utf8_unicode_ci NOT NULL,
+  `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
 CREATE TABLE `account` (
-  `username` varchar(190) COLLATE utf8_unicode_ci NOT NULL,
-  `domain` varchar(63) COLLATE utf8_unicode_ci NOT NULL,
-  `password` varchar(72) COLLATE utf8_unicode_ci NOT NULL,
+  `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
+  `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
+  `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`username`,`domain`),
   KEY `account_domain_domain_name` (`domain`),
   CONSTRAINT `account_domain_domain_name` 
@@ -17,10 +17,10 @@ CREATE TABLE `account` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
 CREATE TABLE `alias` (
-  `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT,
-  `domain` varchar(63) COLLATE utf8_unicode_ci NOT NULL,
-  `source` varchar(253) COLLATE utf8_unicode_ci NOT NULL,
-  `destination` varchar(253) COLLATE utf8_unicode_ci NOT NULL,
+  `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
+  `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
+  `source` VARCHAR(253) COLLATE utf8_unicode_ci NOT NULL,
+  `destination` VARCHAR(253) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`id`),
   KEY `alias_domain_domain_name` (`domain`),
   CONSTRAINT `alias_domain_domain_name` 
