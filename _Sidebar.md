@@ -10,7 +10,7 @@
    3. Postfix configuration
    4. Dovecot configuration
    5. Extra (recommended)
-      1. Spamfiltering with rspamd
+      1. Spamfiltering
       2. Setting up SPF records
       3. DKIM signing
 4. [Webmail](x):
