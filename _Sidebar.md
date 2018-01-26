@@ -26,3 +26,4 @@
    - Setting up fail2ban
    - Setting up SPF records
    - DKIM signing
+   - DMARC setup
