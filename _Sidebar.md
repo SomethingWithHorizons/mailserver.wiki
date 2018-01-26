@@ -1,10 +1,11 @@
 1. [Introduction](Home)
    1. [Requirements](Requirements)
-   2. System integration
+   2. System integration:
       - [Overview](System-itegration_overview)
       - [Platforms](System-installation_platforms)
-        - [LXC](Installation-platforms_LXC)
-        - [FreeBSD jail](Installation-platforms_FreeBSD-jail)
+2. System preparation:
+    - [LXC](Installation-platforms_LXC)
+    - [FreeBSD jail](Installation-platforms_FreeBSD-jail)
 2. [Proxy Server](Loadbalancer):
    1. [Base install](Load-balancer_Base-install)
    2. [NGINX configuration](Load-balancer_NGINX-configuration)
