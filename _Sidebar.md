@@ -1,7 +1,7 @@
 1. [Introduction](Home)
-   1. [System overview](System-overview)
-   2. [System Platform](System-platform)
-   3. [Requirements](Requirements)
+   1. [Requirements](Requirements)
+   2. [System overview](System-overview)
+   3. [System Platform](System-platform)
 2. System preparation:
     - [LXC](Installation-platforms_LXC)
     - [FreeBSD jail](Installation-platforms_FreeBSD-jail)
