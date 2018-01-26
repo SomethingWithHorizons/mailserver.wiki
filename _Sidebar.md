@@ -1,8 +1,8 @@
 1. [Introduction](Home)
    1. [Requirements](Requirements)
    2. [System overview](System-overview)
-   3. [System platforms](System-platforms)
-2. System platform preparation:
+   3. [Installation platforms](Installation-platforms)
+2. Installation platform preparation:
     - [LXC creation](LXC-creation)
     - [FreeBSD jail creation](FreeBSD-jail-creation)
 2. [Proxy Server](Loadbalancer):
