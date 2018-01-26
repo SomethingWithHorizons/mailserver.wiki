@@ -4,7 +4,7 @@ This wiki describes how to install and configure a fully functional [FOSS][1] e-
 
 It is possibly [LXC][2] or openBSD jail hosted should you want it to be.
 
-> :warning: _This is work-in-progress! DO NOT USE OPERATIONALLY!_
+> :warning: _This guide is still work-in-progress! DO NOT USE OPERATIONALLY!_
 
 
 <!-- REFERENCES -->
