@@ -7,8 +7,8 @@
 3. [Mail Server](Mailserver):
    1. [Required packages](Mailserver_Base-install)
    2. Preparing database
-   3. Postfix configuration
-   4. Dovecot configuration
+   3. SMTP configuration
+   4. IMAP/POP3 configuration
    5. SMTP relay authentication
    6. Spamfiltering with rspamd
 4. [Webmail](x):
