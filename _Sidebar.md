@@ -10,13 +10,12 @@
    3. [Postfix configuration](x)
    4. [Dovecot configuration](x)
    5. [Setup spamfiltering](x)
-3. [Proxy Server](Proxy-server):
-   1. [Base install](Load-balancer_Base-install)
-   2. [NGINX configuration](Load-balancer_NGINX-configuration)
-   3. [Creating SSL Certificates](Load-balancer_Creating-SSL-Certificates)
-4. [Webmail](x):
+3. [Webmail](x):
    1. [Base install](Webmail_Base-install)
    2. [Configure webmail client](x)
+4. [Proxy Server](Proxy-server):
+   1. [Base install](Load-balancer_Base-install)
+   2. [NGINX configuration](Load-balancer_NGINX-configuration)
 5. SSL
    1. Creating SSL certificates
    2. Applying SSL certificates
