@@ -4,9 +4,10 @@ Of course they can all be implemented on a single physical computer. In some (of
 
 In the context of this guide they deployed in containers being either: [LXC][1] or [FreeBSD jails][2]
 
-> :information_source: _This guide is [FreeNAS][3] compatible._
+> :information_source: _This guide is [Turris Omnia][3] and [FreeNAS][4] compatible._
 
 <!-- REFERNCES -->
 [1]:https://linuxcontainers.org/
 [2]:https://www.freebsd.org/doc/handbook/jails.html
-[3]:http://www.freenas.org/
+[3]:https://omnia.turris.cz/en/
+[4]:http://www.freenas.org/
