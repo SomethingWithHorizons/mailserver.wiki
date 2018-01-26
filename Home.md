@@ -10,7 +10,7 @@ If you have little or no experienced with creating your own servers, we advise y
 
 A choice has been made to separate the creation of the platform from the actual creation and configuration of the functional services themselves. Once the platforms have been set up, the functional services can be (and are) described more-or-less platform agnostic. 
 
-All of the pages contain the same basic structure: we open with the chapter rationale, including details about parts that might either confuse, or might differ based on your own preferences. Finally a set of literal instructions (per supported platform) are provided that will achieve the goal set in the chapter rationale.
+All of the pages contain the same basic structure: we open with the chapter rationale, including details about parts that might either confuse, or might differ from your preferences. Finally a set of literal instructions (per supported platform) are provided that will achieve the goal set in the chapter rationale.
 
 > :warning: _This guide will not explain why specific software packages are chosen, but simply considers them as a given_
 
