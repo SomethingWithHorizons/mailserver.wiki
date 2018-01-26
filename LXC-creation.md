@@ -1,6 +1,6 @@
 1. Create the proxyserver's container:
    ```shell
-   lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
+   lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n proxyserver
 
    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade && apt install dbus"
