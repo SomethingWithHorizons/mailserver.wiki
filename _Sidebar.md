@@ -4,7 +4,7 @@
 2. [Platform preparation](Platform-preparation):
     - [LXC creation](LXC-creation)
     - [FreeBSD jail creation](FreeBSD-jail-creation)
-2. [Proxy Server](Loadbalancer):
+2. [Proxy Server](Proxy-server):
    1. [Base install](Load-balancer_Base-install)
    2. [NGINX configuration](Load-balancer_NGINX-configuration)
    3. [Creating SSL Certificates](Load-balancer_Creating-SSL-Certificates)
