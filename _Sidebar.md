@@ -6,16 +6,16 @@
     - [FreeBSD jail creation](FreeBSD-jail-creation)
 3. [Mail Server](Mailserver):
    1. [Required packages](Mailserver_Base-install)
-   2. [Preparing database](x)
-   3. [Postfix configuration](x)
-   4. [Dovecot configuration](x)
-   5. [Setup spamfiltering](x)
+   2. Preparing database
+   3. Postfix configuration
+   4. Dovecot configuration
+   5. Setup spamfiltering
 4. [Webmail](x):
    1. [Required packages](Webmail_Base-install)
-   2. [Configure webmail client](x)
+   2. Configure webmail client
 5. [Proxy Server](Proxy-server):
    1. [Required packages](Load-balancer_Base-install)
-   2. [NGINX configuration](Load-balancer_NGINX-configuration)
+   2. NGINX configuration
 6. SSL
    1. Creating SSL certificates
    2. Applying SSL certificates
