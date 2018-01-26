@@ -2,7 +2,7 @@ The various subsystems require platforms to be installed on/in. Of course they c
 - [LXC][1]
 - [FreeBSD-jail-creation][2]
 
-> :information_source: _NB: This guide is [FreeNAS][2] compatible._.
+> _NB: This guide is [FreeNAS][2] compatible._.
 
 <!-- REFERNCES -->
 [1]:LXC-creation
