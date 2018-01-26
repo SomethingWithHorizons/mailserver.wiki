@@ -1,3 +1,9 @@
+> TODO
+> - Create database explanation 
+> - Database user and permissions
+> - Explanation of the tables/structure
+
+
 ```sql
 CREATE TABLE `domain` (
   `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
