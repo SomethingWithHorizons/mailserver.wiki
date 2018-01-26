@@ -18,8 +18,6 @@ In this part of the guide we'll assume that you already have [iocage][1] install
     iocage start webmail
     ```
 
-> _NB: This guide is [FreeNAS][2] compatible._
-
 <!-- REFRENCES -->
 [1]:https://github.com/iocage/iocage
 [2]:http://www.freenas.org/
