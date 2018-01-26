@@ -6,7 +6,7 @@
     - [FreeBSD jail creation](FreeBSD-jail-creation)
 3. [Mail Server](Mailserver):
    1. [Required packages](Mailserver_Base-install)
-   2. Preparing database
+   2. [Preparing database](Mail-server_Preparing-database)
    3. SMTP configuration
    4. IMAP/POP3 configuration
    5. SMTP relay authentication
