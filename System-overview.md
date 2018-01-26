@@ -9,5 +9,5 @@ These systems require a platform to be implemented on/in. Of course they can all
 - [FreeBSD-jail-creation][2]
 
 <!-- REFERNCES -->
-[1]:https://github.com/SomethingWithHorizons/mailserver/wiki/LXC-creation
-[2]:https://github.com/SomethingWithHorizons/mailserver/wiki/FreeBSD-jail-creation
+[1]:LXC-creation
+[2]:FreeBSD-jail-creation
