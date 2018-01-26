@@ -1,13 +1,13 @@
-1. Create the loadbalancer container:
+1. Create the proxyserver's container:
    ```shell
    lxc-create -B btrfs -n loadbalancer -t download -- -d Debian -r Stretch -a $(uname -m)
-   lxc-start -n loadbalancer
+   lxc-start -n proxyserver
 
-   lxc-attach -n loadbalancer -- sh -c "apt update && apt upgrade && apt install dbus"
-   lxc-attach -n loadbalancer -- hostnamectl set-hostname loadbalancer
+   lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade && apt install dbus"
+   lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
 
-2. Create the mailserver container:
+2. Create the mailserver's container:
     ```shell
     lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a  $(uname -m)
     lxc-start -n mailserver
@@ -16,7 +16,7 @@
     lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
     ```
 
-3. Create the webmail container:
+3. Create the webmail's container:
     ```shell
     lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
     lxc-start -n webmail
