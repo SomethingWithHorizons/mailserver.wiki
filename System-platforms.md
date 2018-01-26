@@ -6,4 +6,4 @@ The various subsystems require platforms to be installed on/in. Of course they c
 
 <!-- REFERNCES -->
 [1]:LXC-creation
-[2]:FreeBSD-jail-creation
+[2]:https://www.freebsd.org/doc/handbook/jails.html
