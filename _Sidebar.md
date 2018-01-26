@@ -23,5 +23,6 @@
       - NGINX/Proxyserver
       - Mailserver
 7. Extras
+   - Setting up fail2ban
    - Setting up SPF records
    - DKIM Signing
