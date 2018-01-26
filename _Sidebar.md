@@ -17,6 +17,7 @@
 4. [Webmail](x):
    1. [Base install](Webmail_Base-install)
    2. [Configure webmail client](x)
-5. SSL
-   1. Using Letsencrypt
-   2. Install SSL certificates
+5. Creating SSL certificates
+6. Applying SSL certificates
+   - HTTP/Proxyserver
+   - Mailserver
