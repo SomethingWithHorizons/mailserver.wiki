@@ -3,8 +3,8 @@
    2. [System overview](System-overview)
    3. [System platforms](System-platforms)
 2. System preparation:
-    - [LXC](Installation-platforms_LXC)
-    - [FreeBSD jail](Installation-platforms_FreeBSD-jail)
+    - [LXC creation](LXC-creation)
+    - [FreeBSD jail creation](FreeBSD-jail-creation)
 2. [Proxy Server](Loadbalancer):
    1. [Base install](Load-balancer_Base-install)
    2. [NGINX configuration](Load-balancer_NGINX-configuration)
