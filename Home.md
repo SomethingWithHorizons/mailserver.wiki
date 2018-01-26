@@ -14,6 +14,9 @@ For readability purposes, we try to have all of the pages contain the same basic
 
 Finally a set of literal instructions (per supported platform) are provided that will achieve the goal set in the first part of the chapter. The instructions are provided in code blocks, with comments explaining what action we are achieving. Assuming your desired setup is identical to ours, the use of quote blocks enables literal copy-pasting of the command into the appropriate system. If you want to deviate from our suggested setup, the information provided in the second part of the chapter should provide enough information to adjust the commands to your personal needs.
 
+> :warning: _This guide will not explain why specific software packages are chosen, but simply considers them as a given_
+
+
 <!-- REFERENCES -->
 [1]:https://en.wikipedia.org/wiki/Free_and_open-source_software
 [2]:https://omnia.turris.cz/en/
