@@ -1,9 +1,9 @@
 # Loadbalancer required packages
-The following packages are the required:
-- **nginx** serves / manages HTTP(S) requests.
-- **certbot** requests and maintains certificates for secure connections.
+Required packages:
+- **nginx** to serve HTTP(S) requests.
+- **certbot** to request and maintain certificates to secure connections.
 
-## Debian derivatives
+## Debian and derivatives
 ```shell
 apt install -y nginx certbot
 ```
