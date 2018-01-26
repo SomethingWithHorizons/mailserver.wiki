@@ -1,5 +1,5 @@
 ## Hardware
-- Computer (e.g. [Turris Omnia][1]/[Rasperry Pi 2+][2]):
+- Computer (e.g. [Turris Omnia][1] / [Rasperry Pi 2+][2]):
    - 900 MHz CPU,
    - 1   GB RAM,
    - 10  GB storage space.
