@@ -4,7 +4,7 @@
 Welcome to the SWH mailserver wiki! This wiki describes how to install and configure a fully functional [FOSS][1] e-mail server. The instructions on this wiki have been executed using the following two platforms: 
 
 1. [Turris Omnia][2] in combination with [LXC][3] running [Debian Stretch][4].
-2. Any server running [FreeBSD][5] in combination with [iocage][6] (which inherently runs FreeBSD).
+2. [FreeNAS][7] running [FreeBSD][5] in combination with [iocage][6] (which inherently runs FreeBSD).
 
 If you are inexperienced with creating your own servers, we advise you to stick to either of these platforms, _but this is by no means mandatory_.
 
@@ -24,3 +24,4 @@ Finally a set of literal instructions (per supported platform) are provided that
 [4]:https://www.debian.org/releases/stretch/
 [5]:https://www.freebsd.org/
 [6]:https://github.com/iocage/iocage
+[7]:http://www.freenas.org/
