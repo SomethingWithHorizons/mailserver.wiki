@@ -1,5 +1,5 @@
 # Creating the Jail containers
-One of the methods of setting up the different functional services is by distributing them across jails. In this scenario , a single jail is created per functional service in the service overview (i.e. proxy server, mail server, webmail server). Note the following settings (adjust where needed): 
+One of the methods of setting up the different functional services is by distributing them across jails. In this scenario, a single jail is created per functional service in the service overview (i.e. proxy server, mail server, webmail server). Note the following settings (adjust where needed): 
 * `em0` refers to the network interface to which the container will be linked
 * `192.168.1.0/24` refers to the subnet as configured on the network interface that is used
 * [iocage][1] is assumed to be preinstalled. To install iocage follow the instructions as described on the website.
