@@ -22,3 +22,6 @@
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
+7. Extras
+   - Setting up SPF records
+   - DKIM Signing
