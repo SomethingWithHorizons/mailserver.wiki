@@ -2,6 +2,7 @@
 > - Create database explanation 
 > - Database user and permissions
 > - Explanation of the tables/structure
+> - Example data (which will be used as examples in the rest of the guide)
 
 
 ```sql
