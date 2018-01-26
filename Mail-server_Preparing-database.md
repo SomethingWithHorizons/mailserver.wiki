@@ -8,7 +8,7 @@ CREATE TABLE `account` (
   `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
-  PRIMARY KEY (`username`,`domain`),
+  PRIMARY KEY (`username`, `domain`),
   KEY `account_domain_domain_name` (`domain`),
   CONSTRAINT `account_domain_domain_name` 
     FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
