@@ -14,7 +14,7 @@
 4. [Webmail](x):
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
-5. [Proxy Server](Proxy-server):
+5. [Proxy Server](Proxy-server) (optional):
    1. [Required packages](Load-balancer_Base-install)
    2. NGINX configuration
 6. SSL
