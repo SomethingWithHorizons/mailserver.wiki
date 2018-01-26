@@ -1,8 +1,10 @@
 Welcome to the SWH mailserver wiki!
 
-This wiki describes how to install and configure a fully functional [FOSS][1] e-mail server which is possibly [LXC][2] containerized should you want it to be.
+This wiki describes how to install and configure a fully functional [FOSS][1] e-mail server.
 
-:warning: Please note that this is a work-in-progress!
+It is possibly [LXC][2] or openBSD jail hosted should you want it to be.
+
+> :warning: _This is still a work-in-progress! DO NOT USE OPERATIONALLY!_
 
 
 <!-- REFERENCES -->
