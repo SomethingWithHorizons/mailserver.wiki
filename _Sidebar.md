@@ -10,9 +10,9 @@
    3. Postfix configuration
    4. Dovecot configuration
    5. Extra (recommended)
-      1. Spamfiltering
-      2. Setting up SPF records
-      3. DKIM signing
+      - Spamfiltering
+      - Setting up SPF records
+      - DKIM signing
 4. [Webmail](x):
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
