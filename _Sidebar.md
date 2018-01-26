@@ -19,5 +19,5 @@
 6. SSL
    1. Creating SSL certificates
    2. Applying SSL certificates
-      - HTTP/Proxyserver
+      - NGINX/Proxyserver
       - Mailserver
