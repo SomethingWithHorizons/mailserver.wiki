@@ -24,9 +24,9 @@
     lxc-attach -n webmail -- sh -c "apt update && apt upgrade && apt install dbus"
     lxc-attach -n webmail -- hostnamectl set-hostname webmail
     ```
-> :warning: Commands may vary per host distribution ([Turris OS][1] is assumed here)!
+> :warning: _Commands may vary per host distribution ([Turris OS][1] is assumed here)!_
 >
-> :information_source: To make snapshots: `lxc-snapshot -n <container>`.
+> :information_source: _To make snapshots: `lxc-snapshot -n <container>`._
 
 <!-- REFRENCES -->
 [1]:https://www.turris.cz/en/
