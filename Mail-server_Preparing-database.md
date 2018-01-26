@@ -4,7 +4,6 @@ CREATE TABLE `domain` (
   PRIMARY KEY (`name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
-
 CREATE TABLE `account` (
   `username` varchar(190) COLLATE utf8_unicode_ci NOT NULL,
   `domain` varchar(63) COLLATE utf8_unicode_ci NOT NULL,
@@ -16,7 +15,6 @@ CREATE TABLE `account` (
 	  ON DELETE CASCADE 
 	  ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-
 
 CREATE TABLE `alias` (
   `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT,
