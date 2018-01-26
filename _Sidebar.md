@@ -5,7 +5,7 @@
     - [LXC creation](LXC-creation)
     - [FreeBSD jail creation](FreeBSD-jail-creation)
 3. [Mail Server](Mailserver):
-   1. [Base install](Mailserver_Base-install)
+   1. [Required packages](Mailserver_Base-install)
    2. [Preparing database](x)
    3. [Postfix configuration](x)
    4. [Dovecot configuration](x)
