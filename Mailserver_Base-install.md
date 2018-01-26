@@ -19,8 +19,13 @@ portsnap auto
 # select the MYSQL (or other backend you're planning to use) options during the make task
 cd /usr/ports/mail/postfix
 make config-recursive build install clean
+sysrc postfix_enable=YES
+service postfix start
+
 cd /usr/ports/mail/dovecot
 make config-recursive build install clean
+sysrc dovecot_enable=YES
+service dovecot start
 ```
 
 <!-- REFERENCES -->
