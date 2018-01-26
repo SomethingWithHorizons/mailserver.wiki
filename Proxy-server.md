@@ -4,7 +4,7 @@
 - Port `80` and `443` is open (or forwarded to the `loadbalancer` container).
 
 
-> ¹ We'll cover the following subdomains: `webmail.example.org`, `imap.example.org` and `smtp.example.org`
+> ¹ The guide uses the following example subdomains: `webmail.example.org`, `imap.example.org` and `smtp.example.org`
 
 <!-- REFERENCES -->
 [1]:Mailserver
