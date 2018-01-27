@@ -1,4 +1,4 @@
-#Shell
+# Shell
 ```shell
 apt install -y mariadb-server
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
