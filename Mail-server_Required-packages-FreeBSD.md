@@ -8,7 +8,7 @@ service mysql-server start
 # fetch, update and extract latest ports
 portsnap auto
 
-# select the MYSQL (or other backend you're planning to use) options during the make task
+# select the MYSQL (or other prefered backend) options during the make task
 cd /usr/ports/mail/postfix
 make config-recursive build install clean
 sysrc postfix_enable=YES
