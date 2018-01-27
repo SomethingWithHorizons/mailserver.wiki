@@ -6,8 +6,8 @@
     - [FreeBSD jail creation](FreeBSD-jail-creation)
 3. [Mail Server](Mailserver)
    1. Required packages
-      - [Debian](x)
-      - [FreeBSD](x)
+      - [Debian](Mail-server_Required-packages-Debian)
+      - [FreeBSD](Mail-server_Required-packages-FreeBSD)
    2. [Preparing database](Mail-server_Preparing-database)
    3. [SMTP configuration](Mail-server_SMTP_configuration)
    4. IMAP/POP3 configuration
