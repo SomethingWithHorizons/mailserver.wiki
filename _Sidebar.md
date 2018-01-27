@@ -24,7 +24,7 @@
    2. Configure webmail client
 
 5. [Proxy Server](Proxy-server) (optional)
-   1. [Required packages](Load-balancer_Base-install)
+   1. [Package installation](Proxy-server_Package instalaltion)
    2. NGINX configuration
 
 6. [SSL](SSL) (optional)
