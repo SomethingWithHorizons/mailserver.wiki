@@ -33,8 +33,8 @@ After LXC container creation, its hostname is set to represent the functional se
    >
    > `-B btrfs` specifies the [BTRFS][2] as the container's backingstore's file system, its layered file system enabling incremental snapshots of the container.
    >
-   > :warning: The underlying file system of the backing store must be BTRFS to support this!
-
+> :warning: An underlying BTRFS file system is required for BTRFS backing store functionality!
+>
 > :warning: _Commands may vary per host distribution ([Turris OS][1] is assumed here)!_
 >
 > :information_source: _To make snapshots: `lxc-snapshot -n <container>`._
