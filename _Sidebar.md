@@ -1,18 +1,13 @@
 1. [Introduction](Home)
-
    1. [Requirements](Requirements)
    2. [System overview](System-overview)
+   3. [Platform preparation](Platform-preparation)
+     - [LXC creation](LXC-creation)
+     - [FreeBSD jail creation](FreeBSD-jail-creation)
 
 ***
 
-2. [Platform preparation](Platform-preparation)
-
-    - [LXC creation](LXC-creation)
-    - [FreeBSD jail creation](FreeBSD-jail-creation)
-
-***
-
-3. Mail server
+3. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
@@ -21,16 +16,15 @@
    6. SMTP relay authentication
    7. Spamfiltering with rspamd
 
-4. Webmail
+4. [Webmail](Webmail)
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
+
 5. [Proxy Server](Proxy-server) (optional)
    1. [Required packages](Load-balancer_Base-install)
    2. NGINX configuration
 
-***
-
-6. SSL (optional)
+6. [SSL](SSL) (optional)
    1. Creating SSL certificates
    2. Applying SSL certificates
       - NGINX/Proxyserver
