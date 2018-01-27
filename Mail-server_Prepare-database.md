@@ -9,7 +9,7 @@
    mysql -p
    ```
 
-   #MySQL
+   # MySQL
    ```sql
    -- Create the database required
    CREATE DATABASE `mailserver`;
