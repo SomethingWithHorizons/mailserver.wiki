@@ -1,5 +1,5 @@
 # Purpose of the mail server
-The mail server as envisioned in this tutorial is built for the purpose of running your personal mail server (with some friends and family members or a small company).
+The mail server as envisioned in this tutorial is built for the purpose of running your personal mail server (to host a couple of friends and/ore family members or maybe even a small company).
 > :warning: _If you are looking for an enterprise level mail server, **don't use this setup**_.
 ## Hardware
 With the low number of users that will be served by the mail server, the demands on the hardware are limited: 
