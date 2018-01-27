@@ -1,4 +1,5 @@
-For the mailserver we'll be using `mysql` as backend for `postfix` and `dovecot`. Ofcourse you can choose to use another backend to your liking. A comparison of the supported backends can be found [here][1].
+This guide deploys `mysql` as backend for `postfix` and `dovecot` but [other backends][1], possibly better fitting your personal preference or context, are possible too.
+
 
 <!-- REFERENCES -->
 [1]:Backends
