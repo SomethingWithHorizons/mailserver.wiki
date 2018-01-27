@@ -12,7 +12,9 @@ A choice has been made to separate the creation of the platform from the actual 
 
 All of the pages contain the same basic structure: we open with the chapter rationale, including details about parts that might either confuse, or might differ from your preferences. Finally a set of concrete instructions (split by platform) are provided that will achieve the goal set in the chapter rationale.
 
-> :warning: _This guide will not explain package choice and simply considers them given_.
+> :warning: The authors of this guide do not accept any liability for any consequences of deploying what is written in this guide. I.e. **USE AT YOUR OWN RISK!**_
+
+> :information_source: _This guide will not explain package choice and simply considers them given_.
 
 <!-- REFERENCES -->
 [1]:https://en.wikipedia.org/wiki/Free_and_open-source_software
