@@ -12,6 +12,8 @@ Adding required files to let Postfix communicate with MySQL
    password = <MYSQL PASSWORD>
    query = SELECT 1 FROM `domain` WHERE `name` = '%s' LIMIT 1;
    EOT
+
+   postconf virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
    ```
 
    ```shell
@@ -22,6 +24,8 @@ Adding required files to let Postfix communicate with MySQL
    password = <MYSQL PASSWORD>
    query = SELECT 1 FROM `account` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
    EOT
+
+   postconf virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
    ```
 
    ```shell
@@ -32,6 +36,8 @@ Adding required files to let Postfix communicate with MySQL
    password = <MYSQL PASSWORD>
    query = SELECT `destination` FROM `alias` WHERE `source` = '%s';
    EOT
+
+   postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf=
    ```
 
    ```shell
@@ -42,4 +48,7 @@ Adding required files to let Postfix communicate with MySQL
    password = <MYSQL PASSWORD>
    query = SELECT '%s' FROM `account` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
    EOT
+
+   postmap -q john@example.org mysql:/etc/postfix/mysql-email2email.cf
+   postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf
    ```
