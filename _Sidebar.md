@@ -12,7 +12,7 @@
 
 ***
 
-3. Mail Server
+3. Mail server
    1. [Package installation](Mail-server_Package-installation)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
