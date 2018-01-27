@@ -13,7 +13,7 @@ After LXC container creation, its hostname is set to represent the functional se
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
    > `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
-   
+   >
    > `btrfs` is used for its layered file system, enabling incremental snapshots of the container.
    >
    >  >:warning: The underlying file system of the backing store must be BTRFS to support this!
