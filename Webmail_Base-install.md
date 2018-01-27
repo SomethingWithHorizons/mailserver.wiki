@@ -1,4 +1,4 @@
-# Linux
+# GNU/Linux (Debian Stretch)
 Install the required packages:
 ```shell
 apt install -y nginx
