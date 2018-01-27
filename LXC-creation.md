@@ -31,6 +31,7 @@ After LXC container creation, its hostname is set to represent the functional se
    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
+
 > :warning: An underlying BTRFS file system is required for BTRFS backing store functionality!
 >
 > :warning: _Commands may vary per host distribution ([Turris OS][1] is assumed here)!_
