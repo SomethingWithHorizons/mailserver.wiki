@@ -8,7 +8,7 @@
    - [LXC creation](LXC-creation)
    - [FreeBSD jail creation](FreeBSD-jail-creation)
 
-***
+---
 
 3. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
@@ -23,6 +23,8 @@
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
 
+---
+
 5. [Proxy Server](Proxy-server) (optional)
    1. [Package installation](Proxy-server_Package-installation)
    2. NGINX configuration
@@ -32,8 +34,6 @@
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
-
-***
 
 7. Extras (optional)
    - SPF records
