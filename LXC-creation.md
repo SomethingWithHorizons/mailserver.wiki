@@ -21,7 +21,7 @@ After LX container creation, the hostname is set to match the functional service
 
    ```shell
    # Create the mail server's LX container
-   lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a  $(uname -m)
+   lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n mailserver
 
    # Update/upgrade OS and set hostname (requires dbus)
