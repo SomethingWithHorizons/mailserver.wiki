@@ -14,11 +14,11 @@ Some practical examples of hardware that should be capable of running the mail s
 - Domain name registration (e.g. `example.org`),
 - Static public IP address (not [blacklisted][6]).
 
-# Software
+## Software
 - Operating system of choice (tested on: [Turris OS][3] and [FreeBSD][4]),
 - Text editor (e.g. [Vim][5]).
 
-# Knowledge / skill
+## Knowledge / skill
 - Basic understanding of GNU/Linux,
 - Basic [Bash][5] (shell) skills,
 - Basic Text editor skills (e.g. [Vim][4]).
