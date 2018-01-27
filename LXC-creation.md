@@ -1,4 +1,4 @@
-# Creating LX containers
+# Creating LXC containers
 One of the methods of setting up the different functional services is by distributing them across LX containers. In this scenario, a single LX container is created per functional service in the service overview (i.e. proxyserver, mailserver, webserver). Note the following settings and adjust where desired:
 * Debian has been chosen because of personal preference, with Stretch being the latest release.
 
