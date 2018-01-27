@@ -23,15 +23,15 @@ apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-ma
 Postfix and Dovecot need to be compiled from ports to have backend support for MySQL.
 
 ```shell
-# install the MySQL server
+# Install the MySQL server
 pkg install mariadb102-server
 sysrc mysql_enable="YES"
 service mysql-server start
 
-# fetch, update and extract latest ports
+# Fetch, update and extract latest ports
 portsnap auto
 
-# select the MYSQL (or other prefered backend) options during the make task
+# Select the MYSQL (or other prefered backend) options during the make task
 cd /usr/ports/mail/postfix
 make config-recursive build install clean
 sysrc postfix_enable=YES
