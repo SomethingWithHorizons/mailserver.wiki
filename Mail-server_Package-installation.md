@@ -1,4 +1,4 @@
-The envisioned mail server module requires SMTP server (to be able to send and receive e-mails), database (for domain, user and alias management), and IMAP server (to provide user clients with access to the stored e-mail) packages to be installed:
+The envisioned mail server module requires SMTP server (to be able to send and receive e-mails), database (for domain, user and alias management), and IMAP server (to provide user clients with access to the stored e-mail) packages to be installed.
 
 ## Debian
 ```shell
