@@ -1,9 +1,7 @@
 # Creating LXC containers
-They are each deployed in their own separate LXC container that runs Debian Stretch.
+After LXC container creation, its hostname is set to represent the functional service that the container hosts. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working. 
 
-After LX container creation, the hostname is set to match the functional service the LX container represents. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working. 
-
-## Turris Omnia
+## GNU/Linux
 
    ```shell
    # Create the proxy server LX container
@@ -16,7 +14,7 @@ After LX container creation, the hostname is set to match the functional service
    ```
    `$(uname -m)` returns the CPU architecture of the system on which the command is executed, enabling automatic selection of the applicable architecture.
 
-   `btrfs` has been chosen - amongst other reasons - for its support of incremental snapshots
+   `btrfs` is used for its layered file system that enables incremental snapshots of containers.
 
    ```shell
    # Create the mail server's LX container
