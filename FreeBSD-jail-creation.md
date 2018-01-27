@@ -1,4 +1,4 @@
-One of the methods of setting up the different functional services is by distributing them across jails. In this scenario, a single jail is created per functional service in the service overview (i.e. `proxy server`, `mail server`, `webmail server`):
+One of the methods of setting up the different functional services is by distributing them across jails. In this scenario, a single jail is created per functional service in the service overview (i.e. `proxy server`, `mail server`, `webmail server`).
 
 # Shell procedure
 ```shell
