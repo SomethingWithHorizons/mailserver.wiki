@@ -6,7 +6,7 @@ DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
 apt install -y mariadb-server
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
 ```
-> `DEBIAN_FRONTEND=noninteractive` suppresses any interactive menus in favor of default settings.
+> `DEBIAN_FRONTEND=noninteractive` suppresses interactive menus in favor of default settings.
 
 > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
 >
