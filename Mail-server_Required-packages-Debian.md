@@ -1,3 +1,4 @@
+The envisioned mail server module requires several packages to be installed:
 ```shell
 apt install -y mariadb-server
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
