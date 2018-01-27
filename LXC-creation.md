@@ -16,7 +16,7 @@ After LXC container creation, its hostname is set to represent the functional se
    >
    > :warning: The underlying file system of the backing store must be BTRFS to support this!
 
-2. Create, start, update the **webmail** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
+2. Create, start, update the **webmail** container and name it appropriately (requiring `dbus`):
    ```shell
    lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
    lxc-start -n webmail
@@ -25,7 +25,7 @@ After LXC container creation, its hostname is set to represent the functional se
    lxc-attach -n webmail -- hostnamectl set-hostname webmail
    ```
 
-3. Create, start, update the **proxyserver** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
+3. Create, start, update the **proxy server** container and name it appropriately (requiring `dbus`):
    ```shell
    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n proxyserver
