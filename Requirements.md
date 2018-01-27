@@ -16,7 +16,7 @@ Just as with the hardware, our demands on networking to achieve an acceptable pe
 
 - Stable broadband internet connection,
 - Domain name registration (e.g. `example.org`),
-- Static public IP address (not [blacklisted][6] from sending emails).
+- Static public IP address (not [blacklisted][6]).
 
 ## Software
 The software required to run on the server is limited to the Operating System and any tools that assist in the development of the mail server. 
