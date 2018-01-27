@@ -1,13 +1,13 @@
 # Purpose of the mail server
 The mail server as envisioned in this tutorial is built for the purpose of running your personal mail server (to host a couple of friends and/or family members or maybe even a small company).
 > :warning: _If you are looking for an enterprise level mail server, **don't use this setup**_.
+
 ## Hardware
 With only a limited amount of users to be served by the mail server, the related hardware requirements are fairly forgiving correspondingly:
-
-- 900 MHz CPU,
+- 900 MHz CPU (any CPU will do really),
 - 1   GB RAM,
-- 30  GB storage space.
-- 100 Mbit/s Ethernet port
+- 30  GB storage space,
+- 10 Mbit/s Ethernet port (stability > bandwidth)
 
 Some practical examples of hardware that should be capable of running the mail server according to the described purpose are [Turris Omnia][1] or [Rasperry Pi 2+][2]. 
 
