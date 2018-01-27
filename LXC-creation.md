@@ -14,7 +14,9 @@ After LXC container creation, its hostname is set to represent the functional se
    ```
    `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
 
-   `btrfs` is used for its layered file system that enables incremental snapshots of containers.
+   `btrfs` is used for its layered file system, enabling incremental snapshots of the container.
+
+    ⚠️ The underlying file system of the backing store must be BTRFS for this to function!
 
    ```shell
    # Create the mail server's LX container
