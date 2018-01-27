@@ -25,11 +25,13 @@
 5. [Proxy Server](Proxy-server) (optional)
    1. [Required packages](Load-balancer_Base-install)
    2. NGINX configuration
+
 6. SSL
    1. Creating SSL certificates
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
+
 7. Extras
    - SPF records
    - DKIM signing
