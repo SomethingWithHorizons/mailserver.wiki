@@ -17,6 +17,8 @@
    ```sql
    -- Create the user that can access the database
    CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
+
+   -- Give mailadmin full access to the mailserver database
    GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
    ```
 > `<MYSQL PASSWORD>` should be replaced by a strong password of your choice.
@@ -29,7 +31,7 @@
    ```
 
    ```sql
-   -- Import the `domain` structure
+   -- Create the `domain` structure
    CREATE TABLE `domain` (
      `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
      PRIMARY KEY (`name`)
@@ -37,7 +39,7 @@
    ```
 
    ```sql
-   -- Import the `account` structure
+   -- Create the `account` structure
    CREATE TABLE `account` (
      `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
      `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
@@ -51,7 +53,7 @@
    ```
 
    ```sql
-   -- Import the `alias` structure
+   -- Create the `alias` structure
    CREATE TABLE `alias` (
      `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
      `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
