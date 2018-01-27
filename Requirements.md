@@ -17,8 +17,7 @@ Some practical examples of hardware that should be capable of running the mail s
 
 ## Software
 - Operating system of choice (tested on: [Turris OS][3] and [FreeBSD][4]),
-- Text editor (e.g. [Vim][5]),
-- SSH client (e.g. [Putty][7]).
+- Text editor (e.g. [Vim][5]).
 
 ## Knowledge / skill
 - Basic Command Line Interface skills (e.g. [Bash][5]),
