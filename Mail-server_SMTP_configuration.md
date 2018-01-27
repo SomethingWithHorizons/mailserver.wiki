@@ -14,6 +14,9 @@ Adding required files to let Postfix communicate with MySQL
    EOT
 
    postconf virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
+
+   # if example data is installed you can verify this with
+   postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
    ```
 
    ```shell
@@ -26,6 +29,9 @@ Adding required files to let Postfix communicate with MySQL
    EOT
 
    postconf virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
+
+   # if example data is installed you can verify this with
+   postmap -q john.doe@example.org mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
    ```
 
    ```shell
@@ -37,7 +43,10 @@ Adding required files to let Postfix communicate with MySQL
    query = SELECT `destination` FROM `alias` WHERE `source` = '%s';
    EOT
 
-   postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf=
+   postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf
+
+   # if example data is installed you can verify this with
+   postmap -q jane.dooe@example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf
    ```
 
    ```shell
@@ -50,4 +59,7 @@ Adding required files to let Postfix communicate with MySQL
    EOT
 
    postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf
+
+   # if example data is installed you can verify this with
+   postmap -q john@example.org mysql:/etc/postfix/mysql-email2email.cf
    ```
