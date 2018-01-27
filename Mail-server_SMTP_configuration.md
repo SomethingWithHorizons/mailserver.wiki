@@ -49,6 +49,5 @@ Adding required files to let Postfix communicate with MySQL
    query = SELECT '%s' FROM `account` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
    EOT
 
-   postmap -q john@example.org mysql:/etc/postfix/mysql-email2email.cf
    postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf
    ```
