@@ -1,8 +1,6 @@
 # Purpose of the mail server
-The mail server as envisioned in this tutorial is built for the purpose of removing the dependency on centralized mail hosts like hotmail, gmail etc. and regaining control on your own data. Our own use case is typical single household usage (i.e. serving mail for 1-10 persons with inbox limits equal to those of typical "free" mail hosts like gmail). 
-
+The mail server as envisioned in this tutorial is built for the purpose of running your personal mail server (with some friends and family members or a small company).
 > :warning: _If you are looking for an enterprise level mail server, **don't use this setup**_.
-
 ## Hardware
 With the low number of users that will be served by the mail server, the demands on the hardware are limited: 
 
