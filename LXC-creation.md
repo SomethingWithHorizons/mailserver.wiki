@@ -1,4 +1,4 @@
-After each LXC container creation, its hostname is set to represent the functional service that the container hosts. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working.
+After each LXC container creation, its hostname is set to represent the functional service that the container hosts. This is optional, but advised for its identification benefits (e.g. to recognize in what LX container one is working).
 
 ## Shell procedure
 ```shell
