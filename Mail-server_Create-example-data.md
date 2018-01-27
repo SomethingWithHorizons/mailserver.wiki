@@ -3,7 +3,7 @@
 
 ## MariaDB
 ```sql
--- Create test domain
+-- Create test domain 'example.org'
 INSERT INTO `domain` (`name`) VALUES ('example.org');
 ```
 
