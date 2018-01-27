@@ -2,7 +2,7 @@
 After LXC container creation, its hostname is set to represent the functional service that the container hosts. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working. 
 
 ## GNU/Linux
-1. Create, start, update the **mailserver** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
+1. Create, start, update the **mailserver** container and name it (requiring `dbus`):
    ```shell
    lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n mailserver
