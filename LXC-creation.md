@@ -14,10 +14,6 @@ After LXC container creation, its hostname is set to represent the functional se
    ```
    `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
 
-   `btrfs` is used for its layered file system, enabling incremental snapshots of the container.
-
-   :warning: The underlying file system of the backing store must be BTRFS for this to function!
-
    ```shell
    # Create the mail server's LX container
    lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
@@ -38,6 +34,11 @@ After LXC container creation, its hostname is set to represent the functional se
    lxc-attach -n webmail -- hostnamectl set-hostname webmail
    ```
 
+
+> `btrfs` is used for its layered file system, enabling incremental snapshots of the container.
+>
+>   :warning: The underlying file system of the backing store must be BTRFS for this to function!
+>
 > :warning: _Commands may vary per host distribution ([Turris OS][1] is assumed here)!_
 >
 > :information_source: _To make snapshots: `lxc-snapshot -n <container>`._
