@@ -1,4 +1,4 @@
-To have backend support for MySQL we need to compile `postfix` and `dovecot` package from ports
+`postfix` and `dovecot` need to be compiled from ports to have backend support for MySQL:
 ```shell
 # install the MySQL server
 pkg install mariadb102-server
