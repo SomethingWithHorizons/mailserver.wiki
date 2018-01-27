@@ -1,4 +1,4 @@
-The system's various subsystems require platforms to be installed on/in.
+This guide distributes each functional service (i.e. proxyserver, mailserver, webserver). These system's various subsystems require platforms to be installed on/in.
 
 They can all be implemented on a single physical computer. In some (often professional) contexts they are implemented on various different physical computers, or virtualized machines.
 
