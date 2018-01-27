@@ -4,7 +4,7 @@ Once the platforms have been set up though, the functional services deployed in 
 
 In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simple "metal" computers are used for deployment, as long as they run GNU/Linux (Debian Stretch).
 
-> :information_source: _This guide was made using both a [Turris Omnia][3] and a [FreeNAS][4] as its its metal hosts, respectively running: [LXC][1] and [FreeBSD jails][2] as the deployment platforms, each hosting a GNU/Linux ([Debian Stretch][9] operating system)._
+> :information_source: _This guide was made using both a [Turris Omnia][3] and a [FreeNAS][4] device as its its metal hosts, respectively running: [LXC][1] and [FreeBSD jails][2] as the deployment platforms, each hosting a GNU/Linux ([Debian Stretch][9] operating system)._
 
 <!-- REFERNCES -->
 [1]:https://linuxcontainers.org/
