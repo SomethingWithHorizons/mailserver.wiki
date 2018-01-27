@@ -4,11 +4,9 @@ After LXC container creation, its hostname is set to represent the functional se
 ## GNU/Linux
 1. Create, start, update the **mailserver** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
    ```shell
-   # Create the mail server's LX container
    lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n mailserver
 
-   # Update/upgrade OS and set hostname (requires dbus)
    lxc-attach -n mailserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
    ```
