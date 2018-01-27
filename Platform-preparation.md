@@ -2,7 +2,7 @@ This guide splits the mail system's in its three main functional services; [mail
 
 Once the platforms have been set up though, the functional services deployed in there are ignorant of the "world" outside of the container. From their "perspective" they simply run on GNU/Linux (Debian Stretch). Correspondingly, with the exception of the containerization itself, instructions in this guide are described (container)platform agnostic.
 
-In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simply a "metal" computer is used as its base, as long as it runs GNU/Linux (Debian Stretch).
+In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simple "metal" computers are used for deployment, as long as they run GNU/Linux (Debian Stretch).
 
 > :information_source: _This guide was made using [Turris Omnia][3] and [FreeNAS][4] as its its metal hosts, respectively running: [LXC][1] and [FreeBSD jails][2] as the deployment platforms, both hosting GNU/Linux ([Debian Stretch][9] as its operating system)._
 
