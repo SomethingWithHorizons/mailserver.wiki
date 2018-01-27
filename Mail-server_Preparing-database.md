@@ -10,10 +10,10 @@
    ```
 
    ```sql
-   # Create the database required
+   -- Create the database required
    CREATE DATABASE `mailserver`;
 
-   # Create the user that can access the database
+   -- Create the user that can access the database
    CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
    GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
    ```
@@ -22,10 +22,10 @@
 > :information_source: _Throughout the guide, <MYSQL PASSWORD> will be used whenever the password entered here is meant._
 
    ```sql
-   # Select the `mailserver` as current database
+   -- Select the `mailserver` as current database
    USE `mailserver`;
 
-   # Import the `domain` structure
+   -- Import the `domain` structure
    CREATE TABLE `domain` (
      `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
      PRIMARY KEY (`name`)
