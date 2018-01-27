@@ -5,7 +5,7 @@ The envisioned mail server module requires SMTP server (to be able to send and r
 # Install the SMTP server and its "extensions"
 DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
 
-# Install the database server
+# Install the DATABASE server
 apt install -y mariadb-server
 
 # Install the IMAP server and its "extensions"
