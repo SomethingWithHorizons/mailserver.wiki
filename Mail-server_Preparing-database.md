@@ -12,7 +12,9 @@
    ```sql
    -- Create the database required
    CREATE DATABASE `mailserver`;
+   ```
 
+   ```sql
    -- Create the user that can access the database
    CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
    GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
