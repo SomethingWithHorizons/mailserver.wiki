@@ -7,7 +7,7 @@
 3. [Mail Server](Mailserver)
    1. [Required packages](Mailserver_Base-install)
    2. [Preparing database](Mail-server_Preparing-database)
-   3. SMTP configuration
+   3. [SMTP configuration](Mail-server_SMTP_configuration)
    4. IMAP/POP3 configuration
    5. SMTP relay authentication
    6. Spamfiltering with rspamd
