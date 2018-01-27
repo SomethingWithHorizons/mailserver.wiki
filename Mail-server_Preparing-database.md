@@ -41,8 +41,7 @@
      KEY `account_domain_domain_name` (`domain`),
      CONSTRAINT `account_domain_domain_name` 
        FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
-         ON DELETE CASCADE 
-         ON UPDATE CASCADE
+         ON DELETE CASCADE ON UPDATE CASCADE
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
@@ -57,7 +56,6 @@
      KEY `alias_domain_domain_name` (`domain`),
      CONSTRAINT `alias_domain_domain_name` 
        FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
-         ON DELETE CASCADE 
-         ON UPDATE CASCADE
+         ON DELETE CASCADE ON UPDATE CASCADE
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
