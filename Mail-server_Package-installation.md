@@ -2,8 +2,13 @@ The envisioned mail server module requires SMTP server (to be able to send and r
 
 ## Debian
 ```shell
+# Install the SMTP server and its "extensions"
 DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
+
+# Install the database server
 apt install -y mariadb-server
+
+# Install the IMAP server
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
 ```
 > `DEBIAN_FRONTEND=noninteractive` suppresses interactive menus in favor of default settings.
