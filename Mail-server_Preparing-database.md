@@ -26,7 +26,7 @@
 5. Import the `domain` structure
    ```sql
    CREATE TABLE `domain` (
-     `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
+     `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
      PRIMARY KEY (`name`)
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
