@@ -10,7 +10,7 @@
 
 ***
 
-3. [Mail Server](Mailserver)
+3. Mail Server
    1. [Package installation](Package-installation)
    2. [Prepare database](Mail-server_Prepare-database)
       - [Example data](Mail-server_Create-example-data)
