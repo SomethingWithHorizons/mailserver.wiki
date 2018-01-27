@@ -1,4 +1,4 @@
-The systems various subsystems require platforms to be installed on/in.
+The system's various subsystems require platforms to be installed on/in.
 
 Of course they can all be implemented on a single physical computer. In some (often professional) contexts they are implemented on various different physical computers, or virtualized machines.
 
