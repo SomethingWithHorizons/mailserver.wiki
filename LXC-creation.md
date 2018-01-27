@@ -2,7 +2,7 @@
 After LXC container creation, its hostname is set to represent the functional service that the container hosts. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working. 
 
 ## GNU/Linux
-Create, start, update the **mailserver** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
+1. Create, start, update the **mailserver** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
    ```shell
    # Create the mail server's LX container
    lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
@@ -18,7 +18,7 @@ Create, start, update the **mailserver** container and give it an appropriate ho
    >
    > :warning: The underlying file system of the backing store must be BTRFS to support this!
 
-Create, start, update the **webmail** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
+2. Create, start, update the **webmail** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
    ```shell
    lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
    lxc-start -n webmail
@@ -27,7 +27,7 @@ Create, start, update the **webmail** container and give it an appropriate hostn
    lxc-attach -n webmail -- hostnamectl set-hostname webmail
    ```
 
-Create, start, update the **proxyserver** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
+3. Create, start, update the **proxyserver** container and give it an appropriate hostname (requiring the `dbus` package to be installed first):
    ```shell
    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n proxyserver
