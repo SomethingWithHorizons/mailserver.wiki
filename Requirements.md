@@ -20,7 +20,8 @@ Some practical examples of hardware that should be capable of running the mail s
 - Text editor (e.g. [Vim][5]).
 
 ## Knowledge / skill
-- Basic Command Line Interface skills (e.g. [Bash][5]),
+- Basic understanding of GNU/Linux,
+- Basic [Bash][5] (shell) skills,
 - Basic Text editor skills (e.g. [Vim][4]).
 
 <!-- REFERENCES -->
