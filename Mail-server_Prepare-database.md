@@ -4,14 +4,10 @@
 >
 > :wrench: _Better title._
 
-## Shell procedure
-
 ```shell
 # Start the MySQL client (no password needed)
 mysql -p
 ```
-
-## MySQL procedure
 
 ```sql
 -- Create the database required
