@@ -1,7 +1,4 @@
-# Proxy server required packages
-The following packages must be installed:
-- **nginx** to serve HTTP(S) requests.
-- **certbot** to request and maintain certificates to secure connections.
+'nginx' serves HTTP(S) requests and 'certbot' requests and maintains certificates to secure communicative connections.
 
 ## GNU/Linux (Debian Stretch)
 ```shell
