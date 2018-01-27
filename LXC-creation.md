@@ -5,7 +5,6 @@ After LXC container creation, its hostname is set to represent the functional se
    ```shell
    lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n mailserver
-
    lxc-attach -n mailserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
    ```
@@ -14,7 +13,6 @@ After LXC container creation, its hostname is set to represent the functional se
    ```shell
    lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
    lxc-start -n webmail
-
    lxc-attach -n webmail -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n webmail -- hostnamectl set-hostname webmail
    ```
@@ -23,7 +21,6 @@ After LXC container creation, its hostname is set to represent the functional se
    ```shell
    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n proxyserver
-   
    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
