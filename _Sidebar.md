@@ -5,7 +5,7 @@
     - [LXC creation](LXC-creation)
     - [FreeBSD jail creation](FreeBSD-jail-creation)
 3. [Mail Server](Mailserver)
-   1. Required packages:
+   1. Required packages
       - [Debian](x)
       - [FreeBSD](x)
    2. [Preparing database](Mail-server_Preparing-database)
