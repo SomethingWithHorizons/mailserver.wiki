@@ -2,7 +2,7 @@
 The mail server as envisioned in this tutorial is built for the purpose of running your personal mail server (to host a couple of friends and/or family members or maybe even a small company).
 > :warning: _If you are looking for an enterprise level mail server, **don't use this setup**_.
 ## Hardware
-With the low number of users that will be served by the mail server, the demands on the hardware are limited: 
+With only a limited amount of users to be served by the mail server, the related hardware requirements are fairly forgiving correspondingly:
 
 - 900 MHz CPU,
 - 1   GB RAM,
