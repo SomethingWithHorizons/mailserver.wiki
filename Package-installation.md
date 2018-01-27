@@ -10,8 +10,8 @@ apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-ma
 > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
 
 > :information_source: This guide deploys `mysql` as backend for `postfix` and `dovecot` but [other backends, possibly better fitting your personal preference or context][1], are possible too.
->
-> > :information_source: _MariaDB is a drop-in replacement for MySQL._
+
+> :information_source: _MariaDB is a drop-in replacement for MySQL._
 ## freeBSD
 
 Postfix and Dovecot need to be compiled from ports to have backend support for MySQL.
