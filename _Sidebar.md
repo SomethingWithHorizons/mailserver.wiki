@@ -23,8 +23,6 @@
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
 
----
-
 5. [Proxy Server](Proxy-server) (optional)
    1. [Package installation](Proxy-server_Package-installation)
    2. NGINX configuration
