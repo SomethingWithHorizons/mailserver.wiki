@@ -30,7 +30,9 @@
      `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
      PRIMARY KEY (`name`)
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+   ```
 
+   ```sql
    -- Import the `account` structure
    CREATE TABLE `account` (
      `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
@@ -42,7 +44,9 @@
        FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
          ON DELETE CASCADE ON UPDATE CASCADE
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+   ```
 
+   ```sql
    -- Import the `alias` structure
    CREATE TABLE `alias` (
      `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
