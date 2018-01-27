@@ -4,9 +4,9 @@ The mail server as envisioned in this tutorial is built for the purpose of runni
 
 ## Hardware
 With only a limited amount of users to be served by the mail server, the related hardware requirements are fairly forgiving correspondingly:
-- 900 MHz CPU (any CPU will do really),
+- 900 MHz CPU (but any CPU will do really),
 - 1   GB RAM,
-- 30  GB storage space,
+- 30  GB storage space (depending on the amount to store),
 - 10 Mbit/s Ethernet port (stability > bandwidth)
 
 Some practical examples of hardware that should be capable of running the mail server according to the described purpose are [Turris Omnia][1] or [Rasperry Pi 2+][2]. 
