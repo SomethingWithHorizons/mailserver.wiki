@@ -18,7 +18,8 @@
    5. IMAP/POP3 configuration
    6. SMTP relay authentication
    7. Spamfiltering with rspamd
-4. [Webmail](Webmail)
+
+4. Webmail
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
 5. [Proxy Server](Proxy-server) (optional)
