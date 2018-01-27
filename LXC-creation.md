@@ -10,11 +10,6 @@ After LXC container creation, its hostname is set to represent the functional se
    lxc-attach -n mailserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
    ```
-   > `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
-   >
-   > `-B btrfs` specifies the [BTRFS][2] as the container's backingstore's file system, its layered file system enabling incremental snapshots of the container.
-   >
-   > :warning: The underlying file system of the backing store must be BTRFS to support this!
 
 2. Create, start, update the **webmail** container and name it appropriately (requiring `dbus`):
    ```shell
@@ -33,6 +28,12 @@ After LXC container creation, its hostname is set to represent the functional se
    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
+
+   > `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
+   >
+   > `-B btrfs` specifies the [BTRFS][2] as the container's backingstore's file system, its layered file system enabling incremental snapshots of the container.
+   >
+   > :warning: The underlying file system of the backing store must be BTRFS to support this!
 
 > :warning: _Commands may vary per host distribution ([Turris OS][1] is assumed here)!_
 >
