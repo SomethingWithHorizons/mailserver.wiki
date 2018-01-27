@@ -16,6 +16,7 @@ After LX container creation, the hostname is set to match the functional service
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
    `$(uname -m)` returns the CPU architecture of the system on which the command is executed, enabling automatic selection of the applicable architecture.
+
    `btrfs` has been chosen - amongst other reasons - for its support of incremental snapshots
 
    ```shell
