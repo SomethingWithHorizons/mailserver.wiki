@@ -3,7 +3,7 @@ Adding required files to let Postfix communicate with MySQL
 
 > :wrench: _Describe what we are doing here._ 
 
-## MariaDB
+## MySQL
    ```shell
    cat <<EOT >> /etc/postfix/mysql-virtual-mailbox-domains.cf
    hosts = localhost
