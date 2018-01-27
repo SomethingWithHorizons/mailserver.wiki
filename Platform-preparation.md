@@ -1,8 +1,8 @@
-This guide splits the mail system's in its three main functional services; [mailserver][5], [webmail][6], [proxy server][7]. These various subsystems require a platform to be installed on/in.
+This guide splits the mail system's in its three main functional services; [mailserver][5], [webmail][6], [proxy server][7]. These subsystems require a platform to be installed on/in. They can be implemented next to each other on a single physical computer. In some (often professional) contexts they are implemented on various different (virtualized) computers. In the context of this guide they are deployed in (kernel sharing) containers _either_ being: [LXC][1] _or_ [FreeBSD jails][2] hosting GNU/Linux (Debian Stretch), in order to save resources.
 
-They can be implemented next to each other on a single physical computer. In some (often professional) contexts they are implemented on various different (virtualized) computers.
+Once the platforms have been set up though, the functional services deployed in there are ignorant of the "world" outside of the container. From their "perspective" they simply run on GNU/Linux (Debian Stretch). Correspondingly, with the exception of the containerization itself, instructions in this guide are described (container)platform agnostic.
 
-In the context of this guide they are deployed in containers _either_ being: [LXC][1] _or_ [FreeBSD jails][2]
+In other words the guide should be usable for any platform, whether this regards LXC-containers, FreeBSD-jails, or simply a "metal" computer running GNU/Linux (Debian Stretch).
 
 > :information_source: _This guide is [Turris Omnia][3] and [FreeNAS][4] compatible (a.o.)._
 
