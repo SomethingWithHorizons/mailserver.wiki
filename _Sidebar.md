@@ -11,8 +11,8 @@
 ***
 
 3. Mail Server
-   1. [Package installation](Package-installation)
-   2. [Prepare database](Mail-server_Database-preparation)
+   1. [Package installation](Mail-server_Package-installation)
+   2. [Database preparation](Mail-server_Database-preparation)
       - [Example data](Mail-server_Create-example-data)
    4. [SMTP configuration](Mail-server_SMTP_configuration)
    5. IMAP/POP3 configuration
