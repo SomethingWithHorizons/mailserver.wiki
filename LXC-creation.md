@@ -12,7 +12,7 @@ After LXC container creation, its hostname is set to represent the functional se
    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
-   `$(uname -m)` returns the CPU architecture of the system on which the command is executed, enabling automatic selection of the applicable architecture.
+   `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
 
    `btrfs` is used for its layered file system that enables incremental snapshots of containers.
 
