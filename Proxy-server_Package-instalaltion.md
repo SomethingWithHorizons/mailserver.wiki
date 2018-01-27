@@ -3,7 +3,7 @@ The following packages must be installed:
 - **nginx** to serve HTTP(S) requests.
 - **certbot** to request and maintain certificates to secure connections.
 
-## Debian and derivatives
+## GNU/Linux (Debian Stretch)
 ```shell
 apt install -y nginx certbot
 ```
