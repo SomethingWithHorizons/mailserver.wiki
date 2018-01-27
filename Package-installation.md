@@ -6,11 +6,12 @@ DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
 apt install -y mariadb-server
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
 ```
-`DEBIAN_FRONTEND=noninteractive` to suppress interactive menu and accept defaults instead.
+> `DEBIAN_FRONTEND=noninteractive` to suppress interactive menu and accept defaults instead.
+
 > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
-
+>
 > :information_source: This guide deploys `mysql` as backend for `postfix` and `dovecot` but [other backends, possibly better fitting your personal preference or context][1], are possible too.
-
+>
 > :information_source: _MariaDB is a drop-in replacement for MySQL._
 ## freeBSD
 
