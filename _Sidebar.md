@@ -8,11 +8,12 @@
    1. Required packages
       - [Debian](Mail-server_Required-packages-Debian)
       - [FreeBSD](Mail-server_Required-packages-FreeBSD)
-   2. [Preparing database](Mail-server_Preparing-database)
-   3. [SMTP configuration](Mail-server_SMTP_configuration)
-   4. IMAP/POP3 configuration
-   5. SMTP relay authentication
-   6. Spamfiltering with rspamd
+   2. [Prepare database](Mail-server_Prepare-database)
+   3. [Create example data](Mail-server_Create-example-data)
+   4. [SMTP configuration](Mail-server_SMTP_configuration)
+   5. IMAP/POP3 configuration
+   6. SMTP relay authentication
+   7. Spamfiltering with rspamd
 4. [Webmail](Webmail)
    1. [Required packages](Webmail_Base-install)
    2. Configure webmail client
