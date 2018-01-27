@@ -9,7 +9,7 @@
       - [Debian](Mail-server_Required-packages-Debian)
       - [FreeBSD](Mail-server_Required-packages-FreeBSD)
    2. [Prepare database](Mail-server_Prepare-database)
-      - [Create example data](Mail-server_Create-example-data)
+      - [Example data](Mail-server_Create-example-data)
    4. [SMTP configuration](Mail-server_SMTP_configuration)
    5. IMAP/POP3 configuration
    6. SMTP relay authentication
