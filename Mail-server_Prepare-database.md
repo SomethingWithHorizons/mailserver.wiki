@@ -3,13 +3,12 @@
 > :wrench: _Example data (which will be used as examples in the rest of the guide)._
 >
 > :wrench: _Better title._
-## Shell
+
    ```shell
    # Start the MySQL client (no password needed)
    mysql -p
    ```
 
-## MySQL
    ```sql
    -- Create the database required
    CREATE DATABASE `mailserver`;
