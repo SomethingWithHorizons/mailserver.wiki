@@ -3,7 +3,7 @@ One of the methods of setting up the different functional services is by distrib
 
 > :warning: _[iocage][1] is assumed to be preinstalled. To install iocage follow the instructions as described on the website_.
 
-## Sell
+## Shell
 ```shell
 # Create and start the proxy server's container
 iocage create -n proxyserver -r 11.1-RELEASE ip4_addr="em0|192.168.1.10/24"
