@@ -1,4 +1,4 @@
-This guide separates the mail system's functional services (i.e. proxyserver, [mailserver], webserver). These various subsystems require a platform to be installed on/in.
+This guide separates the mail system's functional services (i.e. [mailserver][5], webmail[6], proxy server[7]). These various subsystems require a platform to be installed on/in.
 
 They can be implemented on a single physical computer. In some (often professional) contexts they are implemented on various different physical computers, or virtualized machines.
 
@@ -12,3 +12,5 @@ In the context of this guide they deployed in containers being either: [LXC][1] 
 [3]:https://omnia.turris.cz/en/
 [4]:http://www.freenas.org/
 [5]:https://github.com/SomethingWithHorizons/mailserver/wiki/Mailserver
+[6]:https://github.com/SomethingWithHorizons/mailserver/wiki/Webmail
+[7]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server
