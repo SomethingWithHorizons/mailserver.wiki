@@ -8,8 +8,6 @@ Welcome to the SWH mailserver wiki! This wiki describes how to install and confi
 
 If you have little or no experienced with creating your own servers, we advise you to stick to either of these platforms, _but this is by no means mandatory_.
 
-A choice has been made to separate the creation of the platform from the actual creation and configuration of the functional services themselves. Once the platforms have been set up, the functional services can be (and are) described more-or-less platform agnostic. 
-
 All of the pages contain the same basic structure: we open with the chapter rationale, including details about parts that might either confuse, or might differ from your preferences. Finally a set of concrete instructions (split by platform) are provided that will achieve the goal set in the chapter rationale.
 
 > :warning: _The authors of this guide do not accept any liability for any consequence of deploying what is written in this guide. I.e. **USE AT YOUR OWN RISK!**_
