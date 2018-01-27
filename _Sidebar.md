@@ -7,6 +7,9 @@
 2. [Platform preparation](Platform-preparation)
     - [LXC creation](LXC-creation)
     - [FreeBSD jail creation](FreeBSD-jail-creation)
+
+***
+
 3. [Mail Server](Mailserver)
    1. Required packages
       - [Debian](Mail-server_Required-packages_Debian)
