@@ -1,5 +1,4 @@
 The mail server as envisioned in this tutorial is built for the purpose of running your personal mail server (to host a couple of friends and/or family members or maybe even a small company). With only a limited amount of users to be served by the mail server, the related requirements are fairly forgiving correspondingly.
-> :warning: _If you are looking for an enterprise level mail server, **don't use this setup**_.
 
 ## Hardware
 - 900 MHz CPU (but any CPU will do really),
@@ -22,6 +21,8 @@ Some practical examples of hardware that should be capable of running the mail s
 - Basic understanding of GNU/Linux,
 - Basic [Bash][5] (shell) skills,
 - Basic Text editor skills (e.g. [Vim][4]).
+
+> :warning: _These requirements may or may not fit large scale operation. It has not been tested other than in a personal non-critical context. **Don't use this setup** if you are looking for an enterprise-level mail server without having thoroughly tested your setup first. The authors of this guide do not accept any liability for any consequences of deploying what is written in this guide. **USE AT YOUR OWN RISK!**_
 
 <!-- REFERENCES -->
 [1]:https://omnia.turris.cz/en/
