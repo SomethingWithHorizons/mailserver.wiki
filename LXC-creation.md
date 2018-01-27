@@ -25,7 +25,7 @@ After LX container creation, the hostname is set to match the functional service
    lxc-start -n mailserver
 
    # Update/upgrade OS and set hostname (requires dbus)
-   lxc-attach -n webmail -- sh -c "apt update -y && apt upgrade -y  && apt install -y dbus"
+   lxc-attach -n webmail -- sh -c "apt update -y && apt upgrade && apt install -y dbus"
    lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
    ```
 
@@ -35,7 +35,7 @@ After LX container creation, the hostname is set to match the functional service
    lxc-start -n webmail
 
    # Update/upgrade OS and set hostname (requires dbus)
-   lxc-attach -n webmail -- sh -c "apt update -y && apt upgrade -y  && apt install -y dbus"
+   lxc-attach -n webmail -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n webmail -- hostnamectl set-hostname webmail
    ```
 
