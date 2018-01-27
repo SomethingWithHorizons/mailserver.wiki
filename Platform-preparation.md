@@ -1,6 +1,6 @@
 The system's various subsystems require platforms to be installed on/in.
 
-Of course they can all be implemented on a single physical computer. In some (often professional) contexts they are implemented on various different physical computers, or virtualized machines.
+They can all be implemented on a single physical computer. In some (often professional) contexts they are implemented on various different physical computers, or virtualized machines.
 
 In the context of this guide they deployed in containers being either: [LXC][1] or [FreeBSD jails][2]
 
