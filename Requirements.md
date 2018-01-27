@@ -16,11 +16,7 @@ Some practical examples of hardware that should be capable of running the mail s
 - Static public IP address (not [blacklisted][6]).
 
 ## Software
-
-### Operating system
 - Operating system of choice (tested on: [Turris OS][3] and [FreeBSD][4])
-
-### Supporting tools
 - Text editor (e.g. [Vim][5]).
 - SSH client (e.g. [Putty][7]).
 - VPN Server (e.g. [OpenVPN][8]).
