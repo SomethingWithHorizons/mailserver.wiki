@@ -5,14 +5,14 @@
 > - Example data (which will be used as examples in the rest of the guide)
 
 1. Start up the client to create a MySQL connection to the server
-```shell
-mysql -p
-```
+   ```shell
+   mysql -p
+   ```
 
 2. Create a new database, we'll use `mailserver`
-```sql
-CREATE DATABASE `mailserver`;
-```
+   ```sql
+   CREATE DATABASE `mailserver`;
+   ```
 
 ```sql
 CREATE TABLE `domain` (
