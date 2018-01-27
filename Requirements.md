@@ -18,7 +18,7 @@ Some practical examples of hardware that should be capable of running the mail s
 ## Software
 
 ### Operating system
-- Operating system (e.g. [Turris OS][3] or [FreeBSD][4])
+- Operating system of choice (e.g. [Turris OS][3], [FreeBSD][4], etc.)
 
 ### Supporting tools
 - Text editor (e.g. [Vim][5]).
