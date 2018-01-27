@@ -35,6 +35,6 @@
    dbname = mailserver
    user = mailserver
    password = YOUR PASSWORD
-   query = SELECT CONCAT(`username`, '@', `domain`) FROM `account` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
+   query = SELECT '%s' FROM `account` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
    EOT
    ```
