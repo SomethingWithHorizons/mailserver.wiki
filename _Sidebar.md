@@ -11,7 +11,7 @@
 ***
 
 3. [Mail Server](Mailserver)
-   1. Package installation(Package-installation)
+   1. [Package installation](Package-installation)
       - [Debian](Mail-server_Required-packages_Debian)
       - [FreeBSD](Mail-server_Required-packages_FreeBSD)
    2. [Prepare database](Mail-server_Prepare-database)
