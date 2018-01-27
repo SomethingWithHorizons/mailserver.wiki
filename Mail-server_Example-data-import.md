@@ -1,7 +1,5 @@
-# Create example data
 > :wrench: _Explain the data added and why._
 
-## MySQL
 ```sql
 -- Create a test domain 'example.org'
 INSERT INTO `domain` (`name`) VALUES ('example.org');
