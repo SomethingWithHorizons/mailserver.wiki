@@ -1,4 +1,4 @@
-> TODO
+> ⚠️ TODO
 > - Create database
 > - Database user and permissions
 > - Explanation of the tables/structure
