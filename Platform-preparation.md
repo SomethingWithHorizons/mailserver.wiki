@@ -4,7 +4,7 @@ Once the platforms have been set up though, the functional services deployed in 
 
 In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simply a "metal" computer is used as its base, as long as it runs GNU/Linux (Debian Stretch).
 
-> :information_source: _This guide was made using [Turris Omnia][3] and [FreeNAS][4] as its its metal hosts (respectively running: [LXC][1] and FreeBSD jails][2] hosting GNU/Linux (Debian Stretch)._
+> :information_source: _This guide was made using [Turris Omnia][3] and [FreeNAS][4] as its its metal hosts (respectively running: [LXC][1] and [FreeBSD jails][2] hosting GNU/Linux ([Debian Stretch][9])._
 
 <!-- REFERNCES -->
 [1]:https://linuxcontainers.org/
@@ -15,3 +15,4 @@ In other words; this guide should be usable for any installation platform from [
 [6]:https://github.com/SomethingWithHorizons/mailserver/wiki/Webmail
 [7]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server
 [8]:Mail-server
+[9]:https://www.debian.org/
