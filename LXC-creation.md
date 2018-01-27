@@ -1,7 +1,7 @@
 # Creating LXC containers
 After LXC container creation, its hostname is set to represent the functional service that the container hosts. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working.
 
-## Procedure(s):
+## GNU/Linux:
 ```shell
 # Create and start the MAILSERVER container
 lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
