@@ -27,7 +27,7 @@ GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
 ```
 > `<MYSQL PASSWORD>` should be replaced by a strong password of your choice.
 >
-> :information_source: _Throughout the guide, <MYSQL PASSWORD> will be used whenever the password entered here is meant._
+> > :information_source: _<MYSQL PASSWORD> should be substituted with the password entered here throughout the guide._
 
 ```sql
 -- Select the `mailserver` as current database
