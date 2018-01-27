@@ -16,15 +16,11 @@ Some practical examples of hardware that should be capable of running the mail s
 - Static public IP address (not [blacklisted][6]).
 
 ## Software
-The software required to run on the server is limited to the Operating System and any tools that assist in the development of the mail server. 
 
-**For the OS** a GNU/Linux Operating System is assumed. As with most server environments, it is strongly advised to stay away from any specific distros that run a graphical desktop interface, as this takes up resources that otherwise could be spent on running the services needed for the mail server. Some suggestions on OS are: 
+### Operating system
+- Operating system (e.g. [Turris OS][3] or [FreeBSD][4])
 
-- [Turris OS][3]
-- [FreeBSD][4]
-
-**On supporting tools** the minimum required is a text editor, but tools like an SSH client and/or VPN support might provide to be invaluable to make life easier. Some suggestions on tools: 
-
+### Supporting tools
 - Text editor (e.g. [Vim][5]).
 - SSH client (e.g. [Putty][7]).
 - VPN Server (e.g. [OpenVPN][8]).
