@@ -11,6 +11,8 @@ apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-ma
 
 > :information_source: _MariaDB is a drop-in replacement for MySQL._
 
+> ℹ️ This guide deploys `mysql` as backend for `postfix` and `dovecot` but [other backends, possibly better fitting your personal preference or context][1], are possible too.
+
 
 ## freeBSD
 
@@ -36,3 +38,7 @@ make config-recursive build install clean
 sysrc dovecot_enable=YES
 service dovecot start
 ```
+
+
+<!-- REFERENCES -->
+[1]:Backends
