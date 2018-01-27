@@ -14,9 +14,9 @@ Some practical examples of hardware that should be capable of running the mail s
 ## Network
 Just as with the hardware, our demands on networking to achieve an acceptable performance are limited, but in this case, some specific preconditions need to be met in order to _functionally_ support the mail server: 
 
-- Internet connection: 50Mbit/s download, 10Mbit/s upload,
+- Stable broadband internet connection,
 - Domain name registration (e.g. `example.org`),
-- Static IP address that is not [blacklisted][6] from sending emails.
+- Static public IP address that is not [blacklisted][6] from sending emails.
 
 ## Software
 The software required to run on the server is limited to the Operating System and any tools that assist in the development of the mail server. 
