@@ -1,4 +1,4 @@
-> :wrench: _Explain the data added and why._
+> :wrench: _Explain what data is added and why we are adding it._
 
 ```sql
 -- Create a test domain 'example.org'
