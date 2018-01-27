@@ -1,5 +1,5 @@
 1. Adding required files to let Postfix communicate with MySQL
-   ```sql
+   ```shell
    cat <<EOT >> /etc/postfix/mysql-virtual-account.cf
    hosts = localhost
    dbname = mailserver
