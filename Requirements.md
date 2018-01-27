@@ -42,6 +42,6 @@ The software required to run on the server is limited to the Operating System an
 [3]:https://github.com/CZ-NIC/turris-os/releases
 [4]:https://www.freebsd.org/
 [5]:https://www.gnu.org/software/bash/
-[6]:http://www.anti-abuse.org/multi-rbl-check/
+[6]:https://mxtoolbox.com/blacklists.aspx
 [7]:https://www.chiark.greenend.org.uk/~sgtatham/putty/
 [8]:https://openvpn.net/
