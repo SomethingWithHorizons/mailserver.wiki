@@ -17,7 +17,7 @@
    CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
    GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
    ```
-> Replace `<MYSQL PASSWORD>` by a strong password of your choice.
+> `<MYSQL PASSWORD>` should be replaced by a strong password of your choice.
 >
 > :information_source: _Throughout the guide, <MYSQL PASSWORD> will be used whenever the password entered here is meant._
 
@@ -30,10 +30,8 @@
      `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
      PRIMARY KEY (`name`)
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-   ```
 
-6. Import the `account` structure
-   ```sql
+   -- Import the `account` structure
    CREATE TABLE `account` (
      `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
      `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
@@ -44,10 +42,8 @@
        FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
          ON DELETE CASCADE ON UPDATE CASCADE
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-   ```
 
-7. Import the `alias` structure
-   ```sql
+   -- Import the `alias` structure
    CREATE TABLE `alias` (
      `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
      `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
