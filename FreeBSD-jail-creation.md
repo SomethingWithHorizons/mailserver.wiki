@@ -1,8 +1,6 @@
 # Creating the Jail containers
 One of the methods of setting up the different functional services is by distributing them across jails. In this scenario, a single jail is created per functional service in the service overview (i.e. `proxy server`, `mail server`, `webmail server`):
 
-> :warning: _[iocage][1] is assumed to be preinstalled. To install iocage follow the instructions as described on the website_.
-
 ```shell
 # Create and start the proxy server's container
 iocage create -n proxyserver -r 11.1-RELEASE ip4_addr="em0|192.168.1.10/24"
