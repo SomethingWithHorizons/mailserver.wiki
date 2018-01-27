@@ -4,6 +4,8 @@
 >
 > :wrench: _Better title._
 
+   # Shell
+
    ```shell
    # Start the MySQL client (no password needed)
    mysql -p
