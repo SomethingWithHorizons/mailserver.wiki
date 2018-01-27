@@ -14,7 +14,7 @@ After LXC container creation, its hostname is set to represent the functional se
    ```
    > `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
    >
-   > `-B btrfs` specifies the [BTRFS][2] as the containers layered file system, enabling incremental snapshots of the container.
+   > `-B btrfs` specifies the [BTRFS][2] as the container's backingstore's file system, its layered file system enabling incremental snapshots of the container.
    >
    > :warning: The underlying file system of the backing store must be BTRFS to support this!
 
