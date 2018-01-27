@@ -1,9 +1,13 @@
-# Linux
-Install the required packages:
+# Installing the mailserver packages
+
+# Debian
 ```shell
-apt install -y mariadb-server postfix dovecot dovecot-lmtpd dovecot-imapd dovecot-pop3d dovecot-sieve dovecot-managesieved postfix-mysql dovecot-mysql 
+apt install -y mariadb-server
+apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
+DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
 ```
-> _NB: If you don't want to support POP3 you can omit the `dovecot-pop3d` package_
+`DEBIAN_FRONTEND=noninteractive` to suppress ncurses interactive menu and accept defaults instead.
+> :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
 
 # FreeBSD
 To have backend support for MySQL we need to compile `postfix` and `dovecot` package from ports
