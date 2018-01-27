@@ -2,7 +2,6 @@
 One of the methods of setting up the different functional services is by distributing them across LX containers. In this scenario, a single LX container is created per functional service in the service overview (i.e. proxyserver, mailserver, webserver). Note the following settings and adjust where desired:
 * `btrfs` has been chosen - amongst other reasons - for its support of incremental snapshots
 * Debian has been chosen because of personal preference, with Stretch being the latest release.
-* `$(uname -m)` returns the CPU architecture of the system on which the command is executed, enabling automatic selection of the applicable architecture
 
 After LX container creation, the hostname is set to match the functional service the LX container represents. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working. 
 
