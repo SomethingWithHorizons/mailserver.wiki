@@ -1,9 +1,10 @@
 1. [Introduction](Home)
+
    1. [Requirements](Requirements)
    2. [System overview](System-overview)
    3. [Platform preparation](Platform-preparation)
-     - [LXC creation](LXC-creation)
-     - [FreeBSD jail creation](FreeBSD-jail-creation)
+      - [LXC creation](LXC-creation)
+      - [FreeBSD jail creation](FreeBSD-jail-creation)
 
 ***
 
