@@ -28,13 +28,17 @@
    1. [Required packages](Load-balancer_Base-install)
    2. NGINX configuration
 
-6. SSL
+***
+
+6. SSL (optional)
    1. Creating SSL certificates
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
 
-7. Extras
+***
+
+7. Extras (optional)
    - SPF records
    - DKIM signing
    - DMARC setup
