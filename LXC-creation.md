@@ -17,6 +17,7 @@ After LX container creation, the hostname is set to match the functional service
    lxc-attach -n webmail -- sh -c "apt update -y && apt upgrade -y  && apt install -y dbus"
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
+   `$(uname -m)` returns the CPU architecture of the system on which the command is executed, enabling automatic selection of the applicable architecture.
 
    ```shell
    # Create the mail server's LX container
