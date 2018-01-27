@@ -4,11 +4,9 @@ After LXC container creation, its hostname is set to represent the functional se
 ## GNU/Linux
 
    ```shell
-   # Create the proxy server LX container
    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
    lxc-start -n proxyserver
    
-   # Update/upgrade OS and set hostname (requires dbus)
    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
    ```
