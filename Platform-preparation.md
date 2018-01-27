@@ -1,4 +1,4 @@
-This guide separates the mail system's functional services (i.e. [mailserver][5], [webmail][6], [proxy server][7]). These various subsystems require a platform to be installed on/in.
+This guide separates the mail system's functional services; [mailserver][5], [webmail][6], [proxy server][7]. These various subsystems require a platform to be installed on/in.
 
 They can be implemented on a single physical computer. In some (often professional) contexts they are implemented on various different physical computers, or virtualized machines.
 
