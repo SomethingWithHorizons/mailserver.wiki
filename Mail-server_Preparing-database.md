@@ -24,7 +24,9 @@
    ```sql
    -- Select the `mailserver` as current database
    USE `mailserver`;
+   ```
 
+   ```sql
    -- Import the `domain` structure
    CREATE TABLE `domain` (
      `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
