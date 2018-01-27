@@ -1,30 +1,31 @@
-> ⚠️ TODO
-> - Explanation of the tables/structure
-> - Example data (which will be used as examples in the rest of the guide)
-
-1. Start up the client to create a MySQL connection to the server
+> :wrench: _Explanation of the tables/structure._
+>
+> :wrench: _Example data (which will be used as examples in the rest of the guide)._
+>
+> :wrench: _Better title._
+## MariaDB
    ```shell
+   # Start the MySQL client (no password needed)
    mysql -p
    ```
 
-2. Create a new database, we'll use `mailserver`
    ```sql
+   # Create the database required
    CREATE DATABASE `mailserver`;
-   ```
 
-3. Create a new user which only has access to the `mailserver` database
-   ```sql
-   CREATE USER 'mailserver'@'localhost' IDENTIFIED BY 'YOUR PASSWORD';
-   GRANT ALL ON `mailserver`.* TO 'mailserver'@'localhost';
+   # Create the user that can access the database
+   CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
+   GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
    ```
+> Replace `<MYSQL PASSWORD>` by a strong password of your choice.
+>
+> :information_source: _Throughout the guide, <MYSQL PASSWORD> will be used whenever the password entered here is meant._
 
-4. Select the `mailserver` as current database
    ```sql
+   # Select the `mailserver` as current database
    USE `mailserver`;
-   ```
 
-5. Import the `domain` structure
-   ```sql
+   # Import the `domain` structure
    CREATE TABLE `domain` (
      `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
      PRIMARY KEY (`name`)
