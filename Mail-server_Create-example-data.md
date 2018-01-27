@@ -3,7 +3,7 @@
 
 ## MariaDB
 ```sql
--- Create test domain 'example.org'
+-- Create a test domain 'example.org'
 INSERT INTO `domain` (`name`) VALUES ('example.org');
 ```
 
@@ -13,6 +13,6 @@ INSERT INTO `account` (`username`, `domain`, `password`) VALUES ('john.doe', 'ex
 ```
 
 ```sql
--- Create the alias 'jane.doe@example.org' forwarding to 'john.doe@example.org'
+-- Create an alias 'jane.doe@example.org' forwarding to 'john.doe@example.org'
 INSERT INTO `alias` (`domain`, `source`, `destination`) VALUES ('example.org', 'jane.doe@example.org', 'john.doe@example.org');
 ```
