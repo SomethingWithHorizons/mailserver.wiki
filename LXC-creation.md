@@ -1,5 +1,5 @@
 # Creating LXC containers
-This guide distributes each functional service (i.e. proxyserver, mailserver, webserver). They are each deployed in their own separate container that runs Debian Stretch.
+This guide distributes each functional service (i.e. proxyserver, mailserver, webserver). They are each deployed in their own separate LXC container that runs Debian Stretch.
 
 After LX container creation, the hostname is set to match the functional service the LX container represents. This is optional, but advised as it has the benefit of making it easy to identify in what LX container one is working. 
 
