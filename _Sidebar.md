@@ -18,7 +18,7 @@
       - [Testing](Mail-server_Postfix-configuration_Testing)
    5. [Dovecot configuration](Mail-server_Dovecot-configuration)
       - [Testing](Mail-server_Dovecot-configuration_Testing)
-   6. Spamfiltering with rspamd
+   6. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
 
 4. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
