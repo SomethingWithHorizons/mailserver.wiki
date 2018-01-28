@@ -21,7 +21,7 @@ CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
 -- Give mailadmin full access to the mailserver database
 GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
 ```
-> `<MYSQL PASSWORD>` should be replaced by a STRONK password of your choice and correspondingly be substituted throughout the whole guide as such).
+> `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such).
 
 ```sql
 -- Select the `mailserver` as current database
