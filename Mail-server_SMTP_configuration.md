@@ -12,8 +12,7 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT 1 FROM `domains` WHERE `name` = '%s' LIMIT 1;
 EOF
-```
-```shell
+
 postconf virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ```
 
@@ -26,8 +25,7 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT 1 FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
 EOF
-```
-```shell
+
 postconf virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 ```
 
@@ -40,8 +38,7 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT `destination` FROM `aliases` WHERE `source` = '%s';
 EOF
-```
-```shell
+
 postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ```
 
@@ -54,7 +51,6 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT '%s' FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
 EOF
-```
-```shell
+
 postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf
 ```
