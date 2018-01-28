@@ -30,7 +30,7 @@ mail_location = maildir:%h/Maildir
 ```shell
 vim /etc/dovecot/conf.d/10-master.conf
 ```
-Add the following block within `service auth { }`
+Add the following config within `service auth { }` section
 ```
   unix_listener /var/spool/postfix/private/auth {
     mode = 0660
@@ -38,3 +38,4 @@ Add the following block within `service auth { }`
     group = postfix
   }
 ```
+***
