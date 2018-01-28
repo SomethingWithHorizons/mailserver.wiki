@@ -9,15 +9,10 @@ useradd -u 5000 -d /var/vmail vmail
 ```shell
 vim /etc/dovecot/conf.d/10-auth.conf
 ```
-- Change the following lines:
+- Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext`:
    ```
    #!include auth-system.conf.ext
    !include auth-sql.conf.ext
-   #!include auth-ldap.conf.ext
-   #!include auth-passwdfile.conf.ext
-   #!include auth-checkpassword.conf.ext
-   #!include auth-vpopmail.conf.ext
-   #!include auth-static.conf.ext
    ```
 ***
 ```shell
