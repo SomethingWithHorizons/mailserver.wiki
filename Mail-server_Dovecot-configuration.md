@@ -81,7 +81,7 @@
 
 6. Create a Dovecot-socket for Postfix to communicate with (i.e. "api"):
 
-   1. Open `/etc/dovecot/conf.d/10-mail.conf` for editing:
+   1. Open `/etc/dovecot/conf.d/10-master.conf` for editing:
 
       ```shell
       vim /etc/dovecot/conf.d/10-master.conf
