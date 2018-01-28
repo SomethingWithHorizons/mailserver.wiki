@@ -42,7 +42,7 @@ Add the following config within `service auth { }` section
 ```shell
 vim /etc/dovecot/conf.d/15-mailbox.conf
 ```
-Add the following line `auto = subscribe` to the `Trash` and `Junk` sections, this should be something like this:
+Add the following line `auto = subscribe` to the `Trash` and `Junk` sections, this should become something like this:
 ```
  mailbox Junk {
   auto = subscribe
