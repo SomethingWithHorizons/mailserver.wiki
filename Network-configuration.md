@@ -1,3 +1,7 @@
+> :wrench: Add port forwards required for PROXY server.
+>
+> :wrench: Add port forwards required for Web-mail.
+
 ## DNS
 Set-up the following DNS records at your domain registrar:
 
