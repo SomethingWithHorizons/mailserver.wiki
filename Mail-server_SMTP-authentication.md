@@ -12,7 +12,7 @@
       vim /etc/postfix/master.cf
       ```
 
-   2. Add the following config:
+   2. Add the following config just below the line: `#submission inet n       -       y       -       -       smtpd`:
       ```
       submission inet n - - - - smtpd
        -o syslog_name=postfix/submission
