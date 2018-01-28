@@ -2,13 +2,13 @@
    1. [Requirements](Requirements)
    2. [System overview](System-overview)
 
----
+***
 
 2. [Platform preparation](Platform-preparation)
    - [LXC creation](LXC-creation)
    - [FreeBSD jail creation](FreeBSD-jail-creation)
 
----
+***
 
 3. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
