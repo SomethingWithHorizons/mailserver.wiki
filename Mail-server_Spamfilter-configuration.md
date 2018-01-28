@@ -1,6 +1,6 @@
 ## spamassassin (milter)
 ```shell
-postconf smtpd_milters=unix:/spamass/spamass.sock
+postconf smtpd_milters=unix:spamass/spamass.sock
 postconf milter_connect_macros="i j {daemon_name} v {if_name} _"
 ```
 1. edit 
