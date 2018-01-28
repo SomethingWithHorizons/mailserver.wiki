@@ -49,7 +49,7 @@
       default_pass_scheme = BLF-CRYPT
 
       driver = mysql
-      connect = host=127.0.0.1 dbname=mailserver user=mailadmin password=<MYSQL PASSWORD>
+      connect = "host=127.0.0.1 dbname=mailserver user=mailadmin password=<MYSQL PASSWORD>"
       user_query = SELECT CONCAT('/var/vmail/', `domain`, '/', `username`) AS `home`, 5000 AS `uid`, 5000 AS `gid` FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
 
       password_query = SELECT \
