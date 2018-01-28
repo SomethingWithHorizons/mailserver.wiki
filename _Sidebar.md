@@ -32,6 +32,9 @@
    4. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
+
+***
+
 7. Extras
    - DKIM signing
    - DMARC setup
