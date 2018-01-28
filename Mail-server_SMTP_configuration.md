@@ -2,6 +2,7 @@ Adding information, required for Postfix to be able to communicate with MySQL, t
 
 > :wrench: _Describe what we are doing here._ 
 
+## Domain check
 ```shell
 # Check domain existence
 cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-domains.cf
