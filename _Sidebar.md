@@ -33,7 +33,8 @@
    4. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
-9. Extras (optional)
+
+9. Extras
    - DKIM signing
    - DMARC setup
    - Setting up fail2ban
