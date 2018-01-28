@@ -1,11 +1,6 @@
 ```shell
-useradd --create-home --user-group --uid 5000 --home-dir /var/vmail vmail
+useradd --uid 5000 --home-dir /var/vmail vmail
 ```
-> `-m` aka '--create-home' to create a homedir.
->
-> `-U` aka '--user-group' to also create a group with the same name.
->
-> `-d` aka '--home-dir' to define the homerd.
 
 ***
 ```shell
