@@ -3,7 +3,7 @@ Adding information, required for Postfix to be able to communicate with MySQL, t
 > :wrench: _Describe what we are doing here._ 
 
 ```shell
-cat <<EOT >> /etc/postfix/mysql-virtual-mailbox-domains.cf
+cat <<<EOT >> /etc/postfix/mysql-virtual-mailbox-domains.cf
 hosts = localhost
 dbname = mailserver
 user = mailadmin
