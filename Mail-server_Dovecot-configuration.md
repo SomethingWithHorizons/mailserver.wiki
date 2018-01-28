@@ -50,7 +50,7 @@ Add the following block to `service auth { }` section
 ```
 ***
 ```shell
-vim /etc/dovecot/conf.d/15-mailbox.conf
+vim /etc/dovecot/conf.d/15-mailboxes.conf
 ```
 Add the following line `auto = subscribe` to the `Trash` and `Junk` sections, this should become something like this:
 ```
