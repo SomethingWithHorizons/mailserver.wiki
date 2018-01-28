@@ -1,4 +1,4 @@
-:information_source: [Mail-server_Example-data-import](Mail-server_Example-data-import) required
+:warning: [Mail-server_Example-data-import](Mail-server_Example-data-import) required
 
 
 Adding information, required for Postfix to be able to communicate with MySQL, to configuration files.
