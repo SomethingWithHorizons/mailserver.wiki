@@ -41,7 +41,7 @@ CREATE TABLE `domains` (
 CREATE TABLE `users` (
   `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
-  `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
+  `password` VARCHAR(100) COLLATE utf8_unicode_ci NOT NULL,
   `uid` SMALLINT(2) UNSIGNED NOT NULL DEFAULT 5000,
   `gid` SMALLINT(2) UNSIGNED NOT NULL DEFAULT 5000,
   PRIMARY KEY (`username`, `domain`),
