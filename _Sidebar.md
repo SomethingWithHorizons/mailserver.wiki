@@ -29,9 +29,8 @@
 6. [Proxy Server](Proxy-server) (optional)
    1. [Package installation](Proxy-server_Package-installation)
    2. NGINX configuration
-7. [TLS/SSL](TLS-SSL) (optional)
-   1. Creating SSL certificates
-   2. Applying SSL certificates
+   3. Creating SSL certificates
+   4. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
 9. Extras (optional)
