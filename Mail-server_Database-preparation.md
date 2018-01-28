@@ -43,7 +43,7 @@ CREATE TABLE `users` (
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`username`, `domain`),
-  INDEX `users_domain_domains_name` (`domain`),
+  KEY `users_domain_domains_name` (`domain`),
   CONSTRAINT `users_domain_domains_name` 
     FOREIGN KEY (`domain`) REFERENCES `domains` (`name`) 
       ON DELETE CASCADE ON UPDATE CASCADE
