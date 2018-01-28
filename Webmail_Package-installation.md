@@ -17,5 +17,10 @@ pkg install nginx php72 php72-extensions php72-openssl sqlite3
 sysrc nginx_enable="YES"
 service nginx start
 ```
+```shell
+wget -O/tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
+unzip -d /usr/local/www/rainloop /tmp/rainloop.zip
+rm /tmp/rainloop.zip
+```
 
 <!-- REFERENCES -->
