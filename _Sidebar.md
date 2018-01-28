@@ -20,7 +20,8 @@
 
 4. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
-   2. Configure webmail client
+   2. [Configure webserver](Webmail_Configure-webserver)
+   3. [Configure rainloop](Webmail_Configure-rainloop)   
 
 5. [Proxy Server](Proxy-server) (optional)
    1. [Package installation](Proxy-server_Package-installation)
