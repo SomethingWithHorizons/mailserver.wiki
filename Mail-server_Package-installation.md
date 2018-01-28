@@ -15,9 +15,6 @@ apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-ma
 
 # Install the SYSLOG server
 apt install -y rsyslog
-
-# Optional: Install mutt
-apt install -y mutt
 ```
 > `DEBIAN_FRONTEND=noninteractive` suppresses interactive menus in favor of default settings.
 >
