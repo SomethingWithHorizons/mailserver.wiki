@@ -16,7 +16,8 @@
       - [Example data import](Mail-server_Example-data-import)
    4. [Postfix configuration](Mail-server_SMTP_configuration)
    5. [Dovecot configuration](Mail-server_Dovecot-configuration)
-   7. Spamfiltering with rspamd
+      - [Testing mailserver](Mail-server_Testing-mailserver)
+   6. Spamfiltering with rspamd
 
 4. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
