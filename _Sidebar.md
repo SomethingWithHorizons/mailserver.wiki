@@ -4,7 +4,6 @@
 2. [Platform preparation](Platform-preparation)
    - [LXC creation](LXC-creation)
    - [FreeBSD jail creation](FreeBSD-jail-creation)
-3. [DNS preparation](DNS-preparation)
 
 ***
 
@@ -30,7 +29,8 @@
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
-8. Extras (optional)
+8. [Network preparation](Network-preparation)
+9. Extras (optional)
    - SPF records
    - DKIM signing
    - DMARC setup
