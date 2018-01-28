@@ -5,7 +5,7 @@
 apt install -y wget unzip nginx php-fpm
 ```
 ```shell
-wget -O/tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
+wget -O /tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
 unzip -d /var/www/rainloop /tmp/rainloop.zip
 rm /tmp/rainloop.zip
 ```
@@ -18,7 +18,7 @@ sysrc nginx_enable="YES"
 service nginx start
 ```
 ```shell
-wget -O/tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
+fetch -o /tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
 unzip -d /usr/local/www/rainloop /tmp/rainloop.zip
 rm /tmp/rainloop.zip
 ```
