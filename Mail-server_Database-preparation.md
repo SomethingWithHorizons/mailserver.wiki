@@ -43,8 +43,8 @@ CREATE TABLE `user` (
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`username`, `domain`),
-  KEY `account_domain_domain_name` (`domain`),
-  CONSTRAINT `account_domain_domain_name` 
+  KEY `user_domain_domain_name` (`domain`),
+  CONSTRAINT `user_domain_domain_name` 
     FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
       ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
