@@ -1,6 +1,9 @@
 ```shell
 useradd -u 5000 -d /var/vmail vmail
 ```
+> `-u` aka '--uid' to specify a user identification number.
+>
+> `-d` aka '--home-dir' to define the homerdir path.
 
 ***
 ```shell
