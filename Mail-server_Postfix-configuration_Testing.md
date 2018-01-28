@@ -1,3 +1,6 @@
+:information_source: [Mail-server_Example-data-import](Mail-server_Example-data-import) required
+
+
 Adding information, required for Postfix to be able to communicate with MySQL, to configuration files.
 
 > :wrench: _Test in separate (optional) page_ 
