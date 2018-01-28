@@ -1,5 +1,3 @@
-> :wrench: _Error research "Jan 28 20:48:59 mailserver spamass-milter[26016]: Could not retrieve sendmail macro "i"!.  Please add it to confMILTER_MACROS_ENVFROM for better spamassassin results"_
-
 1. [Introduction](Home)
    1. [Requirements](Requirements)
    2. [System overview](System-overview)
