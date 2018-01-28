@@ -13,6 +13,9 @@ apt install -y mariadb-server
 # Install the IMAP server and its "extensions"
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
 
+# Install the SPAMFILTER server
+apt install -y rspamd
+
 # Install the SYSLOG server
 apt install -y rsyslog
 ```
