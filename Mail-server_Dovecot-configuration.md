@@ -107,6 +107,10 @@
         }
       }
       ```
+    4. Tell postfix to use dovecot-lmtp for delivery
+      ```
+      postconf virtual_transport=lmtp:unix:private/dovecot-lmtp
+      ```
 
 7. To instruct Dovecot to have a user account subscribe to a 'Junk' and 'Trash' folder when a user logs in (and create the folders should they not exist yet on the file system):
 
