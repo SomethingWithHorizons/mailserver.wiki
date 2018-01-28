@@ -27,3 +27,14 @@ Update `mail_location` parameter to:
 mail_location = maildir:%h/Maildir
 ```
 ***
+```shell
+vim /etc/dovecot/conf.d/10-master.conf
+```
+Add the following block within `service auth { }`
+```
+  unix_listener /var/spool/postfix/private/auth {
+    mode = 0660
+    user = postfix
+    group = postfix
+  }
+```
