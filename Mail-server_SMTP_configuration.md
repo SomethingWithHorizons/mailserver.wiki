@@ -80,7 +80,7 @@ postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql
 ```
 ```shell
 # TEST should be tested positive (expected output: john.doe@example.org)
-postmap -q john@example.org mysql:/etc/postfix/mysql-email2email.cf
+postmap -q john.doe@example.org mysql:/etc/postfix/mysql-email2email.cf
 # TEST should be tested negative (no output expected)
-postmap -q jane@example.org mysql:/etc/postfix/mysql-email2email.cf
+postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-email2email.cf
 ```
