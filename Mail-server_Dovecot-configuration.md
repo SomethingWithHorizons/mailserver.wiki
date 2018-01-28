@@ -97,6 +97,17 @@
       }
       ```
 
+   3. Replace the `service lmtp { }` section with:
+      ```
+      service lmtp {
+        unix_listener /var/spool/postfix/private/dovecot-lmtp {
+          group = postfix
+          mode = 0600
+          user = postfix
+        }
+      }
+      ```
+
 7. To instruct Dovecot to have a user account subscribe to a 'Junk' and 'Trash' folder when a user logs in (and create the folders should they not exist yet on the file system):
 
    1. Open `/etc/dovecot/conf.d/15-mailboxes.conf` for editing:
@@ -115,24 +126,6 @@
       mailbox Trash {
         auto = subscribe
         special_use = \Trash
-      }
-      ```
-8. Create a Dovecot-socket for Postfix to communicate with (i.e. "api"):
-
-   1. Open `/etc/dovecot/conf.d/10-master.conf` for editing:
-
-      ```shell
-      vim /etc/dovecot/conf.d/10-master.conf
-      ```
-
-   2. Replace the `service lmtp { }` section with:
-      ```
-      service lmtp {
-        unix_listener /var/spool/postfix/private/dovecot-lmtp {
-          group = postfix
-          mode = 0600
-          user = postfix
-        }
       }
       ```
 
