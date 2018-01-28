@@ -78,5 +78,5 @@ iterate_query = SELECT `username` AS `user` FROM `users`;
 ```
 > :exclamation: check if `iterate_query` is required
 
-:warning: 
 :warning:
+⚠️ :warning:
