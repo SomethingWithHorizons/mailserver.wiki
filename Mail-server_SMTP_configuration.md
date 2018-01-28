@@ -11,7 +11,8 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT 1 FROM `domains` WHERE `name` = '%s' LIMIT 1;
 EOF
-
+```
+```shell
 postconf virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 
 # TEST should be tested positive (expected output: 1)
