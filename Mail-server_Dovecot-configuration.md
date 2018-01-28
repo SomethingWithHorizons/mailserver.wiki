@@ -1,10 +1,11 @@
 ```shell
 useradd -mU -u 5000 vmail -d /var/vmail
 ```
-> `-m` to create a homedir.
-> `-U` to also create a group with the same name.
-> `-d` to define the homerd.
+> `-m` aka '--create-home' to create a homedir.
 >
+> `-U` aka '--user-group' to also create a group with the same name.
+>
+> `-d` aka '--home-dir' to define the homerd.
 
 ***
 ```shell
