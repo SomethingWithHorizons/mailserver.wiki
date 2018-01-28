@@ -3,7 +3,6 @@
    openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem
    ```
 
-
 2. Enable SSL for Dovecot
 
    1. Open `/etc/dovecot/conf.d/10-ssl.conf` for editing:
@@ -22,3 +21,12 @@
       ssl_cert = </etc/ssl/certs/mailserver.pem
       ssl_key = </etc/ssl/private/mailserver.pem
       ```
+
+3. Enable SSL for Postfix
+
+   ```shell
+   postconf smtpd_tls_security_level=may
+   postconf smtpd_tls_auth_only=yes
+   postconf smtpd_tls_cert_file=/etc/ssl/certs/mailserver.pem
+   postconf smtpd_tls_key_file=/etc/ssl/private/mailserver.pem
+   ```
