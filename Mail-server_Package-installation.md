@@ -23,7 +23,7 @@ apt install -y rsyslog
 >
 > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
 
-## freeBSD
+## FreeBSD
 
 Postfix and Dovecot need to be compiled from ports to have backend support for MySQL.
 
