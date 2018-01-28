@@ -5,7 +5,10 @@ useradd -g vmail -u 5000 vmail -d /var/vmail -m
 chown -R vmail.vmail /var/vmail
 ```
 
-edit `/etc/dovecot/conf.d/10-auth.conf`
+```shell
+vim /etc/dovecot/conf.d/10-auth.conf
+```
+Change the following lines:
 ```conf
 #!include auth-system.conf.ext
 !include auth-sql.conf.ext
