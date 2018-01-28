@@ -4,8 +4,6 @@
    ```
    > `-m` aka '--create-home' to create the `/var/vmail` directory
    >
-   > `-U` aka '--user-group' to create the `vmail` group
-   >
    > `-u` aka '--uid' to specify a user identification number.
    >
    > `-d` aka '--home-dir' to define the homerdir path.
