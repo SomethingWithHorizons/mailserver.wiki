@@ -1,4 +1,6 @@
 ## spamassassin (milter)
+> :wrench: _Error research `Jan 28 20:48:59 mailserver spamass-milter[26016]: Could not retrieve sendmail macro "i"!.  Please add it to confMILTER_MACROS_ENVFROM for better spamassassin results`_
+
 ```shell
 postconf smtpd_milters=unix:spamass/spamass.sock
 postconf milter_connect_macros="i j {daemon_name} v {if_name} _"
