@@ -1,7 +1,8 @@
-```
+```shell
+cat << 'EOF' > /etc/nginx/sites-enabled/webmail
 server {
   listen 80;
-  server_name webmail.example.org 192.168.1.127;
+  server_name webmail.example.org;
 
   root /var/www/rainloop;
   index index.php;
@@ -19,3 +20,4 @@ server {
 }
 EOF
 ```
+> Change `webmail.example.org`
