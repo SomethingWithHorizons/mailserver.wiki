@@ -14,8 +14,10 @@ EOF
 
 postconf virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 
-# if example data is installed you can verify this with
+# TEST should be tested positive (expected output: 1)
 postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
+# TEST should be tested negative (no output expected)
+postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ```
 
 ```shell
