@@ -81,7 +81,6 @@ password_query = SELECT \
         CONCAT('/var/vmail/', `domain`, '/', `username`) AS `userdb_home`, \
         `uid` AS `userdb_uid`, \
         `gid` AS `userdb_gid`, \
-        '%w' as `userdb_plain_pass` \
         FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
 
 iterate_query = SELECT `username` AS `user` FROM `users`;
