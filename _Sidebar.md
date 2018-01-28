@@ -20,6 +20,7 @@
    7. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
       - [Testing](Mail-server_Spamfilter-configuration_Testing)
    8. [Network configuration](Network-configuration)
+   9. SPF records
 
 5. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
@@ -34,7 +35,6 @@
       - NGINX/Proxyserver
       - Mailserver
 9. Extras (optional)
-   - SPF records
    - DKIM signing
    - DMARC setup
    - Setting up fail2ban
