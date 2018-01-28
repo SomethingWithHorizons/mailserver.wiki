@@ -1,6 +1,6 @@
 The envisioned mail server module requires SMTP server (to be able to send and receive e-mails), database (for domain, user and alias management), and IMAP server (to provide user clients with access to the stored e-mail) packages to be installed.
 
-> :information_source: _This guide deploys MySQL as back-end for postfix and dovecot, but [other back-ends][1] are possible too._
+> :information_source: _This guide deploys MariaDB (which is a drop-in replacement for MySQL) as back-end for postfix and dovecot, but [other back-ends][1] are possible too._
 
 ## GNU/Linux (Debian Stretch)
 ```shell
@@ -14,8 +14,6 @@ apt install -y mariadb-server
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
 ```
 > `DEBIAN_FRONTEND=noninteractive` suppresses interactive menus in favor of default settings.
->
-> `mariadb-server` is a drop-in replacement of MySQL
 >
 > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
 
