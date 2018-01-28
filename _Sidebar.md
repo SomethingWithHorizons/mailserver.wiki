@@ -19,7 +19,7 @@
    7. Spamfiltering with rspamd
 
 4. [Webmail](Webmail)
-   1. [Package installation](Webmail_Base-install)
+   1. [Package installation](Webmail_Package-installation)
    2. Configure webmail client
 
 5. [Proxy Server](Proxy-server) (optional)
