@@ -13,12 +13,12 @@
       vim /etc/dovecot/conf.d/10-auth.conf
       ```
 
-    3 Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext`:
-    ```
-   #!include auth-system.conf.ext
-   !include auth-sql.conf.ext
-   ```
-***
+   3 Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext`:
+     ```
+     #!include auth-system.conf.ext
+     !include auth-sql.conf.ext
+     ```
+3. Mekker
 ```shell
 vim /etc/dovecot/conf.d/auth-sql.conf.ext
 ```
