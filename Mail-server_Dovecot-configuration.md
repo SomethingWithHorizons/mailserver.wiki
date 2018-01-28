@@ -59,10 +59,7 @@
               `uid` AS `userdb_uid`, \
               `gid` AS `userdb_gid`, \
               FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
-
-      iterate_query = SELECT `username` AS `user` FROM `users`;
       ```
-      > :exclamation: check if `iterate_query` is required
 
 
 5. Tell Dovecot where to find the maildirs:
