@@ -1,16 +1,20 @@
-```shell
-useradd -u 5000 -d /var/vmail vmail
-```
-> `-u` aka '--uid' to specify a user identification number.
->
-> `-d` aka '--home-dir' to define the homerdir path.
-
-***
-```shell
-vim /etc/dovecot/conf.d/10-auth.conf
-```
-- Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext`:
+1. Create user, group and a homedir:
+   ```shell
+   useradd -u 5000 -d /var/vmail vmail
    ```
+   > `-u` aka '--uid' to specify a user identification number.
+   >
+   > `-d` aka '--home-dir' to define the homerdir path.
+
+2. Change authentication system from system to SQL stored credentials:
+
+   1. Open the file for editing:
+      ```shell
+      vim /etc/dovecot/conf.d/10-auth.conf
+      ```
+
+    3 Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext`:
+    ```
    #!include auth-system.conf.ext
    !include auth-sql.conf.ext
    ```
