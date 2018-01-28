@@ -29,38 +29,38 @@ USE `mailserver`;
 ```
 
 ```sql
--- Create the `domain` structure
-CREATE TABLE `domain` (
+-- Create the `domains` structure
+CREATE TABLE `domains` (
   `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
   PRIMARY KEY (`name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ```
 
 ```sql
--- Create the `user` structure
-CREATE TABLE `user` (
+-- Create the `users` structure
+CREATE TABLE `users` (
   `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`username`, `domain`),
-  KEY `user_domain_domain_name` (`domain`),
-  CONSTRAINT `user_domain_domain_name` 
-    FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
+  KEY `users_domain_domains_name` (`domain`),
+  CONSTRAINT `users_domain_domains_name` 
+    FOREIGN KEY (`domain`) REFERENCES `domains` (`name`) 
       ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ```
 
 ```sql
--- Create the `alias` structure
-CREATE TABLE `alias` (
+-- Create the `aliases` structure
+CREATE TABLE `aliases` (
   `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   `source` VARCHAR(253) COLLATE utf8_unicode_ci NOT NULL,
   `destination` VARCHAR(253) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`id`),
-  KEY `alias_domain_domain_name` (`domain`),
-  CONSTRAINT `alias_domain_domain_name` 
-    FOREIGN KEY (`domain`) REFERENCES `domain` (`name`) 
+  KEY `aliases_domain_domains_name` (`domain`),
+  CONSTRAINT `aliases_domain_domains_name` 
+    FOREIGN KEY (`domain`) REFERENCES `domains` (`name`) 
       ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ```
