@@ -43,7 +43,6 @@ CREATE TABLE `users` (
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`username`, `domain`),
-  KEY `domain` (`domain`),
   CONSTRAINT `users_domain_domains_name` 
     FOREIGN KEY (`domain`) REFERENCES `domains` (`name`) 
       ON DELETE CASCADE ON UPDATE CASCADE
@@ -58,7 +57,6 @@ CREATE TABLE `aliases` (
   `source` VARCHAR(253) COLLATE utf8_unicode_ci NOT NULL,
   `destination` VARCHAR(253) COLLATE utf8_unicode_ci NOT NULL,
   PRIMARY KEY (`id`),
-  KEY `domain` (`domain`),
   CONSTRAINT `aliases_domain_domains_name` 
     FOREIGN KEY (`domain`) REFERENCES `domains` (`name`) 
       ON DELETE CASCADE ON UPDATE CASCADE
