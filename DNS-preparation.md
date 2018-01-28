@@ -1,1 +1,1 @@
-DE EN ES
+DE-EN-ES
