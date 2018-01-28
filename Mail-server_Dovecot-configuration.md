@@ -20,6 +20,16 @@ vim /etc/dovecot/conf.d/10-auth.conf
    ```
 ***
 ```shell
+vim /etc/dovecot/conf.d/auth-sql.conf.ext
+```
+Enable the `prefetech` section
+```
+userdb {
+  driver = prefetch
+}
+```
+***
+```shell
 vim /etc/dovecot/conf.d/10-mail.conf
 ```
 Update `mail_location` parameter to:
