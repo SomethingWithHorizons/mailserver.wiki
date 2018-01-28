@@ -2,7 +2,7 @@
 
 ```shell
 # Install the http(web)server with PHP support
-apt install -y wget unzip nginx php-fpm
+apt install -y wget unzip nginx php-fpm php-curl php-dom
 ```
 ```shell
 wget -O /tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
