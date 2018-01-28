@@ -9,18 +9,18 @@
 
 4. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
-   1. [Generate SSL certificates](Mail-server_Generate-SSL-certificates)
+   1. [Generate SSL certificates](Mail-server_Generate-SSL-certificates) :construction:
    2. [Database preparation](Mail-server_Database-preparation)
-      - [Example data import](Mail-server_Example-data-import)
-   4. [Postfix configuration](Mail-server_SMTP_configuration)
-      - [Testing](Mail-server_Postfix-configuration_Testing)
-   5. [Dovecot configuration](Mail-server_Dovecot-configuration)
-      - [Testing](Mail-server_Dovecot-configuration_Testing)
-   6. [SMTP authentication](Mail-server_SMTP-authentication)
-   7. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
-      - [Testing](Mail-server_Spamfilter-configuration_Testing)
-   8. [Network configuration](Network-configuration)
-   9. SPF records
+      - [Example data import](Mail-server_Example-data-import) :construction:
+   4. [Postfix configuration](Mail-server_SMTP_configuration) :construction:
+      - [Testing](Mail-server_Postfix-configuration_Testing) :construction:
+   5. [Dovecot configuration](Mail-server_Dovecot-configuration) :construction:
+      - [Testing](Mail-server_Dovecot-configuration_Testing) :construction:
+   6. [SMTP authentication](Mail-server_SMTP-authentication) :construction:
+   7. [Spamfilter configuration](Mail-server_Spamfilter-configuration) :construction:
+      - [Testing](Mail-server_Spamfilter-configuration_Testing) :construction:
+   8. [Network configuration](Network-configuration) :construction:
+   9. SPF records :construction:
 5. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
    2. [Configure webserver](Webmail_Configure-webserver)
