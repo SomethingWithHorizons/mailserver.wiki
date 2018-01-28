@@ -1,0 +1,1 @@
+Visit `http://webmail.example.org/?admin`. The default login is `admin`/`12345`.
