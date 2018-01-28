@@ -13,7 +13,7 @@
       vim /etc/dovecot/conf.d/10-auth.conf
       ```
 
-   2. (temporary) enable plaintext authentication
+   2. (temporary) enable plaintext authentication (until we've implemented SSL)
       ```
       disable_plaintext_auth = no
       ```
