@@ -16,6 +16,11 @@ postconf milter_connect_macros="i j {daemon_name} v {if_name} _"
       ```
       CRON=1
       ```
+   4. Add `spamass-milter` to the `debian-spamd` group
+      ```shell
+      adduser spamass-milter debian-spamd
+      ``` 
+      > :exclamation: probably not required
 2. Start SpamAssassin
    ```shell
    systemctl enable spamassassin
