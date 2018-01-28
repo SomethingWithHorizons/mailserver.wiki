@@ -1,5 +1,6 @@
 Adding information, required for Postfix to be able to communicate with MySQL, to configuration files.
 
+> :wrench: _Test in separate (optional) page_ 
 > :wrench: _Describe what we are doing here._ 
 
 ## Domain existence check
