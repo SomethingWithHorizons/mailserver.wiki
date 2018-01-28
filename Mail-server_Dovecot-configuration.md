@@ -63,14 +63,14 @@ default_pass_scheme = BLF-CRYPT
 
 driver = mysql
 connect = host=127.0.0.1 dbname=mailserver user=mailadmin password=<MYSQL PASSWORD>
-user_query = SELECT PRINTF('/data/%%s/%%s/%%s', `namespace`, `domain`, `username`) AS `home`, `uid` AS `uid`, `gid` AS `gid` FROM `account` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
+user_query = SELECT CONCAT('/var/vmail/', `domain`, '/', `username`) AS `home`, 5000 AS `uid`, 5000 AS `gid` FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
 
 password_query = SELECT \
-        PRINTF('%%s@%%s', `username`, `domain`) AS `user`, \
+        CONCAT(`username`, '@', `domain`) AS `user`, \
         `password` AS `password`, \
-        PRINTF('/data/%%s/%%s/%%s', `namespace`, `domain`, `username`) AS `userdb_home`, \
+        CONCAT('/var/vmail/', `domain`, '/', `username`) AS `userdb_home`, \
         `uid` AS `userdb_uid`, \
         `gid` AS `userdb_gid`, \
         '%w' as `userdb_plain_pass` \
-        FROM `account` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
+        FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
 ```
