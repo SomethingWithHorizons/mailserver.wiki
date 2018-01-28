@@ -1,5 +1,5 @@
 ```shell
-useradd --uid 5000 --home-dir /var/vmail vmail
+useradd -u 5000 -d /var/vmail vmail
 ```
 
 ***
