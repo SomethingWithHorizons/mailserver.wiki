@@ -1,5 +1,5 @@
 ```shell
-useradd -mU -u 5000 vmail -d /var/vmail
+useradd --create-home --user-group --uid 5000 --home-dir /var/vmail vmail
 ```
 > `-m` aka '--create-home' to create a homedir.
 >
