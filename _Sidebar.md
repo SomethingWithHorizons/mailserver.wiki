@@ -12,7 +12,7 @@
 
 ***
 
-3. [Mail server](Mail-server)
+4. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
@@ -22,22 +22,22 @@
       - [Testing](Mail-server_Dovecot-configuration_Testing)
    6. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
 
-4. [Webmail](Webmail)
+5. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
    2. [Configure webserver](Webmail_Configure-webserver)
    3. [Configure rainloop](Webmail_Configure-rainloop)   
 
-5. [Proxy Server](Proxy-server) (optional)
+6. [Proxy Server](Proxy-server) (optional)
    1. [Package installation](Proxy-server_Package-installation)
    2. NGINX configuration
 
-6. [TLS/SSL](TLS-SSL) (optional)
+7. [TLS/SSL](TLS-SSL) (optional)
    1. Creating SSL certificates
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
 
-7. Extras (optional)
+8. Extras (optional)
    - SPF records
    - DKIM signing
    - DMARC setup
