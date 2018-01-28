@@ -14,8 +14,8 @@
    1. [Package installation](Mail-server_Package-installation)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
-   4. [SMTP configuration](Mail-server_SMTP_configuration)
-   5. IMAP/POP3 configuration
+   4. [Postfix configuration](Mail-server_SMTP_configuration)
+   5. [Dovecot configuration](Mail-server_IMAP-configuration)
    6. SMTP relay authentication
    7. Spamfiltering with rspamd
 
