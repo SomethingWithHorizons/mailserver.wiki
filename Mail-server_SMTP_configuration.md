@@ -23,6 +23,7 @@ postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ```
 
+## User check
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-maps.cf
 hosts = localhost
@@ -31,11 +32,15 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT 1 FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
 EOF
-
+```
+```shell
 postconf virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
-
-# if example data is installed you can verify this with
+```
+```shell
+# TEST should be tested positive (expected output: 1)
 postmap -q john.doe@example.org mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
+# TEST should be tested negative (no output expected)
+postmap -q john.doe@example.com mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 ```
 
 ```shell
