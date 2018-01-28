@@ -13,7 +13,12 @@
       vim /etc/dovecot/conf.d/10-auth.conf
       ```
 
-   2. Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext` by respectively adding and removing the '#' (pound character):
+   2. (temporary) enable plaintext authentication
+      ```
+      disable_plaintext_auth = no
+      ```
+
+   3. Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext` by respectively adding and removing the '#' (pound character):
       ```
       #!include auth-system.conf.ext
       !include auth-sql.conf.ext
