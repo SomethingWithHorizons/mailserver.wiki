@@ -29,7 +29,7 @@
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
-8. [Network preparation](Network-preparation)
+8. [Network configuration](Network-configuration)
 9. Extras (optional)
    - SPF records
    - DKIM signing
