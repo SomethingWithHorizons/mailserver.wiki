@@ -111,24 +111,6 @@
       postconf virtual_transport=lmtp:unix:private/dovecot-lmtp
       ```
 
-6. Enable SSL
-   1. Open `/etc/dovecot/conf.d/10-ssl.conf` for editing:
-
-      ```shell
-      vim /etc/dovecot/conf.d/10-ssl.conf
-      ```
-
-   2. Set SSL to `required`:
-      ```
-      ssl = required
-      ```
-
-   3. Set the temporary self-signed certificates
-      ```
-      ssl_cert = </etc/ssl/certs/ssl-cert-snakeoil.pem
-      ssl_key = </etc/ssl/private/ssl-cert-snakeoil.key
-      ```
-
 7. To instruct Dovecot to have a user account subscribe to a 'Junk' and 'Trash' folder when a user logs in (and create the folders should they not exist yet on the file system):
 
    1. Open `/etc/dovecot/conf.d/15-mailboxes.conf` for editing:
