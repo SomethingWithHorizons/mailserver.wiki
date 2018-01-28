@@ -9,6 +9,7 @@
 
 4. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
+   1. [Generating SSL certificates](Mail-server_Generating-ssl-certificates)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
    4. [Postfix configuration](Mail-server_SMTP_configuration)
