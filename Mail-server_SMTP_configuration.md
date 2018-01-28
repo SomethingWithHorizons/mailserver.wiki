@@ -3,13 +3,13 @@ Adding information, required for Postfix to be able to communicate with MySQL, t
 > :wrench: _Describe what we are doing here._ 
 
 ```shell
-cat << 'EOF' >> /etc/postfix/mysql-virtual-mailbox-domains.cf
+cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-domains.cf
 hosts = localhost
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT 1 FROM `domains` WHERE `name` = '%s' LIMIT 1;
-EOT
+EOF
 
 postconf virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 
@@ -18,13 +18,13 @@ postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ```
 
 ```shell
-cat <<EOT >> /etc/postfix/mysql-virtual-mailbox-maps.cf
+cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-maps.cf
 hosts = localhost
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT 1 FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
-EOT
+EOF
 
 postconf virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 
@@ -33,13 +33,13 @@ postmap -q john.doe@example.org mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 ```
 
 ```shell
-cat <<EOT >> /etc/postfix/mysql-virtual-alias-maps.cf
+cat << 'EOF' > /etc/postfix/mysql-virtual-alias-maps.cf
 hosts = localhost
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT `destination` FROM `aliases` WHERE `source` = '%s';
-EOT
+EOF
 
 postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 
@@ -48,13 +48,13 @@ postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ```
 
 ```shell
-cat <<EOT >> /etc/postfix/mysql-email2email.cf
+cat << 'EOF' > /etc/postfix/mysql-email2email.cf
 hosts = localhost
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT '%s' FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
-EOT
+EOF
 
 postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf
 
