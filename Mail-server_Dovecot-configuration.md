@@ -46,7 +46,7 @@
    2. Add the following lines to the end of the file
 
       ```
-      default_pass_scheme = BLF-CRYPT
+      default_pass_scheme = SHA512-CRYPT
 
       driver = mysql
       connect = "host=127.0.0.1 dbname=mailserver user=mailadmin password=<MYSQL PASSWORD>"
