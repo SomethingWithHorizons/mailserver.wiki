@@ -4,17 +4,13 @@ The envisioned mail server module requires SMTP server (to be able to send and r
 
 ## GNU/Linux (Debian Stretch)
 ```shell
-# Install the SMTP server and its "extensions"
-DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
-
-# Install the DATABASE server
-apt install -y mariadb-server
-
-# Install the IMAP server and its "extensions"
-apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
-
-# Install the SYSLOG server
-apt install -y rsyslog
+DEBIAN_FRONTEND=noninteractive apt install -y rsyslog gnupg \
+  # Install the SMTP server and its "extensions"
+  postfix postfix-mysql \
+  # Install the DATABASE server
+  mariadb-server \
+  # Install the IMAP server and its "extensions"
+  dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql 
 ```
 
 ```shell
