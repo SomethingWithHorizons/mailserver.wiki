@@ -8,7 +8,7 @@ Adding information, required for Postfix to be able to communicate with MySQL, t
 ```shell
 # Check domain existence
 cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-domains.cf
-hosts = localhost
+hosts = 127.0.0.1
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
@@ -28,7 +28,7 @@ postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ## User existence check
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-maps.cf
-hosts = localhost
+hosts = 127.0.0.1
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
@@ -48,7 +48,7 @@ postmap -q john.doe@example.com mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 ## Alias check
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-virtual-alias-maps.cf
-hosts = localhost
+hosts = 127.0.0.1
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
@@ -68,7 +68,7 @@ postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ## Catchall
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-email2email.cf
-hosts = localhost
+hosts = 127.0.0.1
 dbname = mailserver
 user = mailadmin
 password = <MYSQL PASSWORD>
