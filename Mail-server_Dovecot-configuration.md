@@ -101,9 +101,9 @@
       ```
       service lmtp {
         unix_listener /var/spool/postfix/private/dovecot-lmtp {
-          group = postfix
-          mode = 0600
+          mode = 0660
           user = postfix
+          group = postfix
         }
       }
       ```
