@@ -6,16 +6,7 @@
    postconf smtpd_sasl_auth_enable=yes
    ```
 
-2. Enable encryption
-
-   ```shell
-   postconf smtpd_tls_security_level=may
-   postconf smtpd_tls_auth_only=yes
-   postconf smtpd_tls_cert_file=/etc/ssl/certs/ssl-cert-snakeoil.pem
-   postconf smtpd_tls_key_file=/etc/ssl/private/ssl-cert-snakeoil.key
-   ```
-
-3. Configure `submission` port
+2. Configure `submission` port
    1. Edit `/etc/postfix/master.cf`
       ```shell
       vim /etc/postfix/master.cf
