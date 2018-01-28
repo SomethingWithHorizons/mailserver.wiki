@@ -4,12 +4,12 @@ useradd -g vmail -u 5000 vmail -d /var/vmail -m
 
 chown -R vmail.vmail /var/vmail
 ```
-
+***
 ```shell
 vim /etc/dovecot/conf.d/10-auth.conf
 ```
 - Change the following lines:
-   ```conf
+   ```
    #!include auth-system.conf.ext
    !include auth-sql.conf.ext
    #!include auth-ldap.conf.ext
@@ -18,3 +18,10 @@ vim /etc/dovecot/conf.d/10-auth.conf
    #!include auth-vpopmail.conf.ext
    #!include auth-static.conf.ext
    ```
+***
+```shell
+vim /etc/dovecot/conf.d/auth-sql.conf.ext
+```
+```
+mail_location = maildir:%h/Maildir
+```
