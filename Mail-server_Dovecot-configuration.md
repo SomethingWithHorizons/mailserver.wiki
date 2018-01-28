@@ -37,7 +37,7 @@
 
 4. Inform Dovecot about how to see whether a user exist, and if so to fetch its settings (uid, gid, homedir etc.):
 
-   1. Open `/etc/dovecot/conf.d/auth-sql.conf.ext` for editing:
+   1. Open `/etc/dovecot/dovecot-sql.conf.ext` for editing:
 
       ```shell
       vim /etc/dovecot/dovecot-sql.conf.ext
