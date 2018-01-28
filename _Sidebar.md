@@ -14,6 +14,7 @@
 
 4. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
+      - [Rspamd compilation](Mail-server_Package-installation_Rspamd-complication)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
    4. [Postfix configuration](Mail-server_SMTP_configuration)
