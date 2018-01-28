@@ -1,4 +1,4 @@
-> :warning: [Mail-server_Example-data-import](Mail-server_Example-data-import) required
+> :warning: _[Example data](Mail-server_Example-data-import) required!_
 
 ```shell
 # TEST should be tested positive (expected output: 1)
