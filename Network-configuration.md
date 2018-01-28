@@ -9,7 +9,6 @@ Set-up the following DNS records at your domain registrar:
 | smtp    | CNAME | mail                  |
 | webmail | CNAME | mail                  |
 
-
 ## Firewall
 Make sure the following `TCP` ports are open/forwarded to `mailserver`:
 - 25 (SMTP - Incoming)
