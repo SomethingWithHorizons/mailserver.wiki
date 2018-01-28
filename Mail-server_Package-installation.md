@@ -15,15 +15,9 @@ apt install -y mariadb-server
 
 # Install the IMAP server and its "extensions"
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
-```
 
-```shell
-wget -O- https://rspamd.com/apt-stable/gpg.key | apt-key add -
-echo "deb http://rspamd.com/apt-stable/ stretch main" > /etc/apt/sources.list.d/rspamd.list
-
-apt update
-
-apt install -y rspamd
+# Install the spamfilter service
+apt install -y spamassassin spamass-milter
 ```
 > `DEBIAN_FRONTEND=noninteractive` suppresses interactive menus in favor of default settings.
 >
