@@ -2,7 +2,7 @@ Adding information, required for Postfix to be able to communicate with MySQL, t
 
 > :wrench: _Describe what we are doing here._ 
 
-## Domain check
+## Domain existence check
 ```shell
 # Check domain existence
 cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-domains.cf
@@ -23,7 +23,7 @@ postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ```
 
-## User check
+## User existence check
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-maps.cf
 hosts = localhost
@@ -43,6 +43,7 @@ postmap -q john.doe@example.org mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 postmap -q john.doe@example.com mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 ```
 
+## Alias check
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-virtual-alias-maps.cf
 hosts = localhost
@@ -51,11 +52,15 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT `destination` FROM `aliases` WHERE `source` = '%s';
 EOF
-
+```
+```shell
 postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf
-
-# if example data is installed you can verify this with
+```
+```shell
+# TEST should be tested positive (expected output: john.doe@example.org)
 postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf
+# TEST should be tested negative (no output expected)
+postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ```
 
 ```shell
