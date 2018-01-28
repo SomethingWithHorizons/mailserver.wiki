@@ -13,17 +13,19 @@
       vim /etc/dovecot/conf.d/10-auth.conf
       ```
 
-   3 Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext`:
-     ```
-     #!include auth-system.conf.ext
-     !include auth-sql.conf.ext
-     ```
-3. Mekker
-```shell
-vim /etc/dovecot/conf.d/auth-sql.conf.ext
-```
-Enable the `prefetech` section
-```
+   2. Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext`:
+      ```
+      #!include auth-system.conf.ext
+      !include auth-sql.conf.ext
+      ```
+
+3. Toggle [prefetch][1] method to enable lookup of a user and the corresponding password in one command:
+
+   ```shell
+   vim /etc/dovecot/conf.d/auth-sql.conf.ext
+   ```
+   Enable the `prefetech` section
+   ```
 userdb {
   driver = prefetch
 }
@@ -86,3 +88,7 @@ password_query = SELECT \
 iterate_query = SELECT `username` AS `user` FROM `users`;
 ```
 > :exclamation: check if `iterate_query` is required
+
+
+<!-- REFERENCES -->
+[1]:https://wiki2.dovecot.org/UserDatabase/Prefetch
