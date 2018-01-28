@@ -7,7 +7,6 @@
 2. [Platform preparation](Platform-preparation)
    - [LXC creation](LXC-creation)
    - [FreeBSD jail creation](FreeBSD-jail-creation)
-
 3. [DNS preparation](DNS-preparation)
 
 ***
@@ -22,22 +21,18 @@
    5. [Dovecot configuration](Mail-server_Dovecot-configuration)
       - [Testing](Mail-server_Dovecot-configuration_Testing)
    6. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
-
 5. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
    2. [Configure webserver](Webmail_Configure-webserver)
    3. [Configure rainloop](Webmail_Configure-rainloop)   
-
 6. [Proxy Server](Proxy-server) (optional)
    1. [Package installation](Proxy-server_Package-installation)
    2. NGINX configuration
-
 7. [TLS/SSL](TLS-SSL) (optional)
    1. Creating SSL certificates
    2. Applying SSL certificates
       - NGINX/Proxyserver
       - Mailserver
-
 8. Extras (optional)
    - SPF records
    - DKIM signing
