@@ -8,6 +8,8 @@
    - [LXC creation](LXC-creation)
    - [FreeBSD jail creation](FreeBSD-jail-creation)
 
+3. [DNS preparation](DNS-preparation)
+
 ***
 
 3. [Mail server](Mail-server)
