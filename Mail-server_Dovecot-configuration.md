@@ -1,6 +1,6 @@
 1. Create user, group and a homedir:
    ```shell
-   useradd -mU -u 5000 -d /var/vmail vmail
+   useradd -m -u 5000 -d /var/vmail vmail
    ```
    > `-m` aka '--create-home' to create the `/var/vmail` directory
    >
