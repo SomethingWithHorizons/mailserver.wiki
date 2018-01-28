@@ -65,7 +65,7 @@ postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ```
 
-## email2email
+## Catchall
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-email2email.cf
 hosts = localhost
