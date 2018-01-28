@@ -1,4 +1,4 @@
-Adding required files to let Postfix communicate with MySQL
+Adding information required for Postfix to be able to communicate with MariaDB to configuration files.
 
 > :wrench: _Describe what we are doing here._ 
 
