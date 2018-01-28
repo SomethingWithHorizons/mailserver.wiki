@@ -1,8 +1,8 @@
 ## GNU/Linux (Debian Stretch)
 
 ```shell
-# Install the http(web)server
-apt install -y nginx php-fpm sqlite3 wget
+# Install the http(web)server with PHP support
+apt install -y wget nginx php-fpm
 ```
 
 ## FreeBSD
