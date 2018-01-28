@@ -9,4 +9,5 @@ INSERT INTO `users` (`username`, `domain`, `password`) VALUES ('john.doe', 'exam
 
 -- Create an ALIAS 'jane.doe@example.org' forwarding to 'john.doe@example.org'
 INSERT INTO `aliases` (`domain`, `source`, `destination`) VALUES ('example.org', 'jane.doe@example.org', 'john.doe@example.org');
+INSERT INTO `aliases` (`domain`, `source`, `destination`) VALUES ('example.org', '@example.org', 'john.doe@example.org');
 ```
