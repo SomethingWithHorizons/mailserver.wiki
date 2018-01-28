@@ -37,8 +37,8 @@ CREATE TABLE `domain` (
 ```
 
 ```sql
--- Create the `account` structure
-CREATE TABLE `account` (
+-- Create the `user` structure
+CREATE TABLE `user` (
   `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
   `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
   `password` VARCHAR(72) COLLATE utf8_unicode_ci NOT NULL,
