@@ -6,6 +6,7 @@ The envisioned mail server module requires SMTP server (to be able to send and r
 ```shell
 # Install tooling
 apt install -y rsyslog gnupg
+
 # Install the SMTP server and its "extensions"
 DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
 
