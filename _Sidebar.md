@@ -15,7 +15,7 @@
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
    4. [Postfix configuration](Mail-server_SMTP_configuration)
-   5. [Dovecot configuration](Mail-server_IMAP-configuration)
+   5. [Dovecot configuration](Mail-server_Dovecot-configuration)
    6. SMTP relay authentication
    7. Spamfiltering with rspamd
 
