@@ -1,6 +1,11 @@
 ```shell
 useradd -mU -u 5000 vmail -d /var/vmail
 ```
+> `-m` to create a homedir.
+> `-U` to also create a group with the same name.
+> `-d` to define the homerd.
+>
+
 ***
 ```shell
 vim /etc/dovecot/conf.d/10-auth.conf
