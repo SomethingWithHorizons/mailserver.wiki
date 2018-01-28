@@ -2,7 +2,7 @@
 
 ```shell
 # Install the http(web)server
-apt install -y nginx
+apt install -y nginx php-fpm sqlite3
 ```
 
 ## FreeBSD
