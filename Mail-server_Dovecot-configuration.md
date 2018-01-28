@@ -57,7 +57,7 @@
               `password`, \
               CONCAT('/var/vmail/', `domain`, '/', `username`) AS `userdb_home`, \
               `uid` AS `userdb_uid`, \
-              `gid` AS `userdb_gid`, \
+              `gid` AS `userdb_gid` \
               FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
       ```
 
