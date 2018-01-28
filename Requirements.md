@@ -22,7 +22,7 @@ Some practical examples of hardware that should be capable of running the mail s
 - Basic [Bash][5] (shell) skills,
 - Basic Text editor skills (e.g. [Vim][4]).
 
-> :warning: _These requirements may or may not fit large scale operation. It has not been tested other than in a personal non-critical context. **Don't use this setup** if you are looking for an enterprise-level mail server without having thoroughly tested your setup first.
+> :warning: _These requirements may or may not fit large scale operation. It has not been tested other than in a personal non-critical context. **Don't use this setup** if you are looking for an enterprise-level mail server without having thoroughly tested your setup first._
 
 <!-- REFERENCES -->
 [1]:https://omnia.turris.cz/en/
