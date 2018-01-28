@@ -65,6 +65,7 @@ postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ```
 
+## email2email
 ```shell
 cat << 'EOF' > /etc/postfix/mysql-email2email.cf
 hosts = localhost
@@ -73,9 +74,13 @@ user = mailadmin
 password = <MYSQL PASSWORD>
 query = SELECT '%s' FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
 EOF
-
+```
+```shell
 postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf
-
-# if example data is installed you can verify this with
+```
+```shell
+# TEST should be tested positive (expected output: john.doe@example.org)
 postmap -q john@example.org mysql:/etc/postfix/mysql-email2email.cf
+# TEST should be tested negative (no output expected)
+postmap -q jane@example.org mysql:/etc/postfix/mysql-email2email.cf
 ```
