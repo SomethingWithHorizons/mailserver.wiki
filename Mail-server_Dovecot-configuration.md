@@ -15,12 +15,7 @@
       vim /etc/dovecot/conf.d/10-auth.conf
       ```
 
-   2. (temporary) enable plaintext authentication (until we've implemented SSL)
-      ```
-      disable_plaintext_auth = no
-      ```
-
-   3. Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext` by respectively adding and removing the '#' (pound character):
+   2. Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext` by respectively adding and removing the '#' (pound character):
       ```
       #!include auth-system.conf.ext
       !include auth-sql.conf.ext
@@ -114,6 +109,24 @@
     4. Tell postfix to use dovecot-lmtp for delivery
       ```
       postconf virtual_transport=lmtp:unix:private/dovecot-lmtp
+      ```
+
+6. Enable SSL
+   1. Open `/etc/dovecot/conf.d/10-ssl.conf` for editing:
+
+      ```shell
+      vim /etc/dovecot/conf.d/10-ssl.conf
+      ```
+
+   2. Set SSL to `required`:
+      ```
+      ssl = required
+      ```
+
+   3. Set the temporary self-signed certificates
+      ```
+      ssl_cert = </etc/ssl/certs/ssl-cert-snakeoil.pem
+      ssl_key = </etc/ssl/private/ssl-cert-snakeoil.key
       ```
 
 7. To instruct Dovecot to have a user account subscribe to a 'Junk' and 'Trash' folder when a user logs in (and create the folders should they not exist yet on the file system):
