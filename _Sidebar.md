@@ -17,6 +17,7 @@
    5. [Dovecot configuration](Mail-server_Dovecot-configuration)
       - [Testing](Mail-server_Dovecot-configuration_Testing)
    6. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
+      - [Testing](Mail-server_Spamfilter-configuration_Testing)
 5. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
    2. [Configure webserver](Webmail_Configure-webserver)
