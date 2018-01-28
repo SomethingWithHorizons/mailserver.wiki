@@ -8,6 +8,8 @@ apt install -y wget unzip nginx php-fpm php-curl php-dom
 wget -O /tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
 unzip -d /var/www/rainloop /tmp/rainloop.zip
 rm /tmp/rainloop.zip
+
+chown -R www-data:www-data /var/www/rainloop
 ```
 
 ## FreeBSD
@@ -21,6 +23,8 @@ service nginx start
 fetch -o /tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
 unzip -d /usr/local/www/rainloop /tmp/rainloop.zip
 rm /tmp/rainloop.zip
+
+chown -R www:www /usr/local/www/rainloop
 ```
 
 <!-- REFERENCES -->
