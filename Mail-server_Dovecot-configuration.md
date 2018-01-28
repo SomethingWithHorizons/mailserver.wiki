@@ -22,6 +22,8 @@ vim /etc/dovecot/conf.d/10-auth.conf
 ```shell
 vim /etc/dovecot/conf.d/10-mail.conf
 ```
-    ```
-    mail_location = maildir:%h/Maildir
-    ```
+Update `mail_location` parameter to:
+```
+mail_location = maildir:%h/Maildir
+```
+***
