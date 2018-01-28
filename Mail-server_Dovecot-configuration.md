@@ -50,11 +50,11 @@
 
       driver = mysql
       connect = "host=127.0.0.1 dbname=mailserver user=mailadmin password=<MYSQL PASSWORD>"
-      user_query = SELECT CONCAT('/var/vmail/', `domain`, '/', `username`) AS `home`, 5000 AS `uid`, 5000 AS `gid` FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
+      user_query = SELECT CONCAT('/var/vmail/', `domain`, '/', `username`) AS `home`, `uid`, `gid` FROM `users` WHERE `username` = '%n' AND `domain` = '%d' LIMIT 1;
 
       password_query = SELECT \
               CONCAT(`username`, '@', `domain`) AS `user`, \
-              `password` AS `password`, \
+              `password`, \
               CONCAT('/var/vmail/', `domain`, '/', `username`) AS `userdb_home`, \
               `uid` AS `userdb_uid`, \
               `gid` AS `userdb_gid`, \
