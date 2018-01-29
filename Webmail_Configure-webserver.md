@@ -1,8 +1,11 @@
 ```shell
+# Disable the nginx installed default vhost
+unlink /etc/nginx/sites-enabled/default
+
 cat << 'EOF' > /etc/nginx/sites-enabled/webmail
 server {
-  listen 80;
-  server_name webmail.example.org;
+  listen 80 default_server;
+  server_name _;
 
   root /var/www/rainloop;
   index index.php;
