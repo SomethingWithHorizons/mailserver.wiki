@@ -1,8 +1,15 @@
-**Provide the [functional subsystems][10] with a platform to be installed on.** They can be implemented next to each other on a single physical computer. In some (often professional) contexts they are implemented on various different (virtualized) computers.
+<!-- GOAL: Bold one-liner describing the aim of the procedure -->
+**Provide the [functional subsystems][10] with a platform to be installed on.**
 
-In this guide they are deployed in kernel sharing containers in order to save resources, running a GNU/Linux ([Debian Stretch][9]) instance as their operating system. Also each container's hostname is set corresponding to the functional service that it represents. The latter is optional but advised for easy identification.
+<!-- RATIONALE: 1) context, 2) reason, 3) nuances (in that order!) -->
+ The subsystems can be implemented next to each other on a single physical computer. On the other end of the spectrum, some (often professional) stakeholders prefer to implemented them on various redundant load-balanced scalable virtualized distributed systems. Possibilities are virtually (pun not intended) limitless.
+ In this guide the subsystems are deployed in kernel sharing containers in favor of resource efficiency (Remember? Personal e-mail server).
+ However this is not mandatory. Should other options be available, than this part of the guide can simply be skipped, as long as they run GNU/Linux (Debian Stretch) which is assumed by this guide to be the functional OS for the subsystems.
 
-> :information_source: _Writing this guide both a [Turris Omnia][3] and a [FreeNAS][4] device were used for "metal hosts". They respectively offered [LXC][1] and [Iocage jails][2] as their native containerization platforms which will therefore both be described. It is up to you to choose what system you want to use. Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked GNU/Linux (Debian Stretch) machine. Correspondingly, with the exception of the containerization itself, instructions in this guide are described deployment-platform agnostic. In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simple "metal" computers are used for deployment, as long as they run GNU/Linux (Debian Stretch)._
+> :information_source: _Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked GNU/Linux (Debian Stretch) machine. Correspondingly, with the exception of the containerization itself, instructions in this guide are described deployment-platform agnostic. In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simple "metal" computers are used for deployment, as long as they run GNU/Linux (Debian Stretch)._
+
+<!-- STORY: The procedure in narrative form  -->
+Both procedures for [LXC][1] and [Iocage jails][2] are described below. EIther should be used, depending on personal preference or on system availability (the first is Linux based while the latter is tied to FreeBSD). In both cases the containers themselves (as opposed to their hosts) are build from a GNU/Linux [Debian Stretch][9] template. Also each container's hostname is set corresponding to the functional service that it represents. The latter is optional but advised for easy identification.
 
 ## LXC Containerization
 ```shell
@@ -32,13 +39,13 @@ lxc-start -n proxyserver
 lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
 lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 ```
-   > `$(uname -m)` returns the CPU architecture of the system on which the it issued, enabling automatic architecture selection.
+   > `brtfs` makes 'lxc-snapshot' and 'lxc-clone' use [BTRFS][12]' layered file system options to enable incremental container snapshots.
+   > > :warning: _An underlying BTRFS file system is required for BTRFS backing store functionality!_
+   > >
+   > > :information_source: _To make snapshots issue: `lxc-snapshot -n <container>`._
    >
-   > `-B btrfs` specifies [BTRFS][12] as the container's backing store's file system, enabling incremental container snapshots.
+   > `$(uname -m)` returns the CPU architecture of the system to enable automatic architecture selection for this command.
 
-> :warning: _An underlying BTRFS file system is required for BTRFS backing store functionality!_
->
-> :information_source: _To make snapshots issue: `lxc-snapshot -n <container>`._
 
 
 ## Iocage containerization
