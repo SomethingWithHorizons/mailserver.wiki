@@ -6,9 +6,8 @@
 
 ![Top level system overview](https://media.discordapp.net/attachments/404696756840824832/406218268656009217/unknown.png)
 
-
-- Mailserver: Send, receive and store e-mail, 
-- Webmail: Front-end offering end-users a webinterface to their e-mail,
-- Proxy server: Centrally maintain SSL certificates (a.o. things) for the servers on the network.
+- Mailserver: Sends, receives and stores e-mail. 
+- Webmail: Provides end-users with a webinterface to e-mail.
+- Proxy server: Maintains SSL certificates, so servers have a central place to pull the certificates from.
 
 
