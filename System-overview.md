@@ -1,6 +1,6 @@
 > :warning: _**WORK IN PROGRESS!**_ This page is under construction and requires heavy revision!
 >
-> :wrench: Replace System overview image by a correct/enhanced version.
+> :wrench: Replace system overview image by a correct/enhanced version.
 >
 > :wrench: Fact-check the summed up functions (possibly extend them with more details):
 
