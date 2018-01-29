@@ -6,10 +6,10 @@
  In this guide the subsystems are deployed in kernel sharing containers in favor of resource efficiency (Remember? Personal e-mail server).
  However this is not mandatory. Should other options be available, than this part of the guide can simply be skipped, as long as they run GNU/Linux (Debian Stretch) which is assumed by this guide to be the functional OS for the subsystems.
 
-> :information_source: _Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked GNU/Linux (Debian Stretch) machine. Correspondingly, with the exception of the containerization itself, instructions in this guide are described deployment-platform agnostic. In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simple "metal" computers are used for deployment, as long as they run GNU/Linux (Debian Stretch)._
+> :information_source: _Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic._
 
 <!-- STORY: The procedure in narrative form  -->
-Both procedures for [LXC][1] and [Iocage jails][2] are described below. EIther should be used, depending on personal preference or on system availability (the first is Linux based while the latter is tied to FreeBSD). In both cases the containers themselves (as opposed to their hosts) are build from a GNU/Linux [Debian Stretch][9] template. Also each container's hostname is set corresponding to the functional service that it represents. The latter is optional but advised for easy identification.
+Both containerization procedures for [LXC][1] and [Iocage jails][2] are described below. Either should be used, depending on personal preference / system availability (the first is Linux based while the latter is tied to FreeBSD). In both cases the containers themselves (as opposed to their hosts) are build from a GNU/Linux [Debian Stretch][9] template. Also each container's hostname is set corresponding to the functional service that it represents. The latter is optional but advised for easy identification.
 
 ## LXC Containerization
 ```shell
