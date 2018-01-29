@@ -7,7 +7,7 @@ Set-up the following DNS record at your domain registrar:
 | --------|:-----:| ---------------------:|
 | @       | TXT   | v=spf1 mx -all        |
 
-> :information_source: _The SPF record above tells that we use version `1` of the `SPF`, that only the resolved `MX` address is allowed to send e-mails and that everything else should be blocked (`-all`)_
+> :information_source: _The SPF record above tells that we use version `1` of `SPF`, that only the resolved `MX` address is allowed to send e-mails and that everything else should be blocked (`-all`)_
 
 All available options are explained over [here][1]
 
