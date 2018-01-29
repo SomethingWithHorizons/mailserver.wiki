@@ -7,4 +7,4 @@ postconf milter_protocol=6
 postconf milter_mail_macros="i {mail_addr} {client_addr} {client_name} {auth_authen}"
 ```
 
-[1]:Spamassassin
+[1]:Mail-server_Spamfilter-configuration_Spamassassin
