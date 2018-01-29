@@ -2,9 +2,7 @@
 
 In this guide they are deployed in kernel sharing containers in order to save resources, running a GNU/Linux ([Debian Stretch][9]) instance as their operating system. Also each container's hostname is set corresponding to the functional service that it represents. The latter is optional but advised for easy identification.
 
-Writing this guide both a [Turris Omnia][3] and a [FreeNAS][4] device were used for "metal hosts". They respectively offered [LXC][1] and [Iocage jails][2] as their native containerization platforms which will therefore both be described. It is up to you to choose what system you want to use.
-
-> :information_source: _Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked GNU/Linux (Debian Stretch) machine. Correspondingly, with the exception of the containerization itself, instructions in this guide are described deployment-platform agnostic. In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simple "metal" computers are used for deployment, as long as they run GNU/Linux (Debian Stretch)._
+> :information_source: _Writing this guide both a [Turris Omnia][3] and a [FreeNAS][4] device were used for "metal hosts". They respectively offered [LXC][1] and [Iocage jails][2] as their native containerization platforms which will therefore both be described. It is up to you to choose what system you want to use. Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked GNU/Linux (Debian Stretch) machine. Correspondingly, with the exception of the containerization itself, instructions in this guide are described deployment-platform agnostic. In other words; this guide should be usable for any installation platform from [chapter three onward][8], whether LXC-containers, FreeBSD-jails, or simple "metal" computers are used for deployment, as long as they run GNU/Linux (Debian Stretch)._
 
 ## LXC Containerization
 ```shell
