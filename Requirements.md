@@ -1,14 +1,14 @@
-This guide aims to create a _personal_ mail server to simply host a couple of friends and/or family members (a _small_ company at most). With only a limited amount of users to be served the server requirements are not very demanding:
+As this guide aims to create a _personal_ mail server to simply host a couple of friends and/or family members (a _small_ company at most) the server requirements are not very demanding:
 
 ## Knowledge / skill
 - Basic understanding of [GNU/Linux][10],
 - Basic CLI skills (e.g. [Bash][5]),
-- Basic Text editor skills (e.g. [Vim][4]).
+- Basic Text editor skills (e.g. [Vim][4] or [Nano][9]).
 
 ## Hardware
 - Any modern CPU,
 - 1   GB RAM,
-- 30  GB storage space (depending on the amount that is expected to be stored),
+- 30  GB storage space (i.e. e-mail/attachment storage),
 - 10/100/1000 Mbit/s Ethernet port.
 
 E.g. a [Turris Omnia][1] or a [Rasperry Pi 2][2] system. 
@@ -22,7 +22,8 @@ E.g. a [Turris Omnia][1] or a [Rasperry Pi 2][2] system.
 - Domain name registration (e.g. `example.org`),
 - Static public IP address that is not [blacklisted][6].
 
-> :warning: _**Don't use this setup** if you are looking for a mission-critical enterprise-level mail server! These requirements have not been tested other than in a small-scale personal context!_
+> :warning: _**Don't use this setup** if you are looking for a mission-critical enterprise-level mail server!
+
 
 <!-- REFERENCES -->
 [1]:https://omnia.turris.cz/en/
