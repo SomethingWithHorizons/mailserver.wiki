@@ -1,16 +1,20 @@
-> :warning: _This guide is still work-in-progress! DO NOT USE OPERATIONALLY!_
+Welcome to the SWH mailserver wiki!
 
+This wiki describes how to install and configure a fully functional personal e-mail server using Free and Open Source Software ([FOSS][1]). Completing it should provide you with a system that should be able to host a couple of your friends and/or family members, or maybe even a small company.
 
-Welcome to the SWH mailserver wiki! This wiki describes how to install and configure a fully functional [FOSS][1] e-mail server. The instructions on this wiki have been executed using the following two platforms: 
+The instructions described in this wiki have been executed using the following platforms:
 
 1. [Turris Omnia][2] in combination with [LXC][3] hosting [Debian Stretch][4] instances.
 2. [FreeNAS][7] in combination with [iocage][6] hosting [FreeBSD 11.1-RELEASE][5] instances.
 
-If you have little or no experienced with creating your own servers, we advise you to stick to either of these platforms, _but this is by no means mandatory_.
+If you have little or no experience with creating your own servers, its advisable to stay close to was used to write this guide (to prevent unexpected quirks of your specific context) and stick to either of these platforms, but this is by no means mandatory nor necessary if you know what you are doing.
 
-All of the pages contain the same basic structure: we open with the chapter rationale, including details about parts that might either confuse, or might differ from your preferences. Finally a set of concrete instructions (split by platform) are provided that will achieve the goal set in the chapter rationale.
+The instruction pages follow a simple structure: They start with the goal of the page and its rationale, possibly followed by explanations of parts that may be confusing, ending with the set of concrete instructions to execute in order to achieve the goal set in the chapter rationale.
 
-> :warning: _The authors of this guide do not accept any liability for any consequence of deploying what is written in this guide. I.e. **USE AT YOUR OWN RISK!**_
+> :warning: _**WORK IN PROGRESS** This guide contains untested draft pages, includes mistakes, and is still subject to heavy change!_
+>
+> :warning: _**USE AT YOUR OWN RISK!** This guide comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law. The authors of this guide do not accept any liability for any possible consequence of deploying what is written in this guide!_
 
 
 <!-- REFERENCES -->
