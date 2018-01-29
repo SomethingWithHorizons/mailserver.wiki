@@ -1,4 +1,4 @@
-The functional subsystems require a platform to be installed on. They can be implemented next to each other on a single physical computer. In some (often professional) contexts they are implemented on various different (virtualized) computers. In the context of this guide they are deployed in (kernel sharing) containers in order to save resources.
+The [functional subsystems][10] require a platform to be installed on. They can be implemented next to each other on a single physical computer. In some (often professional) contexts they are implemented on various different (virtualized) computers. In the context of this guide they are deployed in (kernel sharing) containers in order to save resources.
 
 Once the platforms have been set up though, the functional services deployed in there are ignorant of the fact that they are being hosted in a containerized fashion. From their "perspective" they simply run on a networked GNU/Linux (Debian Stretch) machine. Correspondingly, with the exception of the containerization itself, instructions in this guide are described deployment-platform agnostic.
 
@@ -16,3 +16,4 @@ In other words; this guide should be usable for any installation platform from [
 [7]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server
 [8]:Mail-server
 [9]:https://www.debian.org/
+[10]:System-overview
