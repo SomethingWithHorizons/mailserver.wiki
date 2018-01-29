@@ -1,4 +1,4 @@
-This guide splits up the mail server system in three subsystems. Each represents a functional service. A [mailserver][5] to send/receive and store e-mail, a [webmail server][6] to serve a front-end client to end-users, [proxy server][7] to centrally maintain SSL certificates (a.o. things) for the various servers on the network.
+This guide splits the mail server system into three subsystems. Each represents a functional service: A [mailserver][5] to send receive and store e-mail, a [webmail][6] to provide end-users with a webinterface, [proxy server][7] to centrally maintain SSL certificates.
 
 These subsystems require a platform to be installed on. They can be implemented next to each other on a single physical computer. In some (often professional) contexts they are implemented on various different (virtualized) computers. In the context of this guide they are deployed in (kernel sharing) containers in order to save resources.
 
