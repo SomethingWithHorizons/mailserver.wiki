@@ -13,7 +13,7 @@ The instruction pages follow a simple structure: They start with the goal of the
 
 > :warning: _**WORK IN PROGRESS** This guide contains untested draft pages, includes mistakes, and is still subject to heavy change!_
 >
-> :warning: _**USE AT YOUR OWN RISK!** This guide comes with ABSOLUTELY NO WARRANTY, to the extent
+> :warning: _**USE AT YOUR OWN RISK** This guide comes with ABSOLUTELY NO WARRANTY, to the extent
 permitted by applicable law. The authors of this guide do not accept any liability for any possible consequence of deploying what is written in this guide!_
 
 
