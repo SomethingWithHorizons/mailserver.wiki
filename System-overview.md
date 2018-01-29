@@ -3,6 +3,6 @@
 :wrench: **CHECK** Is the following correct?
 - Mailserver: Send, receive and store e-mail, 
 - Web server: Front-end client offering end-users webmail access,
-- Proxy server: Centrally maintain SSL certificates (a.o. things) for the various servers on the network.
+- Proxy server: Centrally maintain SSL certificates (a.o. things) for the servers on the network.
 
 > :warning: _**WORK IN PROGRESS!**_ This page is under construction and requires heavy revision!
