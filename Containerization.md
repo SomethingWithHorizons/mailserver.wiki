@@ -9,7 +9,7 @@
 > :information_source: _Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic._
 
 <!-- STORY: The procedure in narrative form  -->
-Both containerization procedures for [LXC][1] and [Iocage jails][2] are described below. Either should be used, depending on personal preference / system availability (the first is Linux based while the latter is tied to FreeBSD). In both cases the containers themselves (as opposed to their hosts) are build from a GNU/Linux [Debian Stretch][9] template. Also each container's hostname is set corresponding to the functional service that it represents. The latter is optional but advised for easy identification.
+Both containerization procedures for [LXC][1] and [Iocage jails][2] are described below. Either should be used, depending on personal preference / system availability (the first is Linux based while the latter is tied to FreeBSD). In both cases the containers themselves (as opposed to their hosts) are build from a GNU/Linux [Debian Stretch][9] template and started after installation. Then the Apt repository is updated to the latest package information, the template packages are upgraded to their latest version and `dbus` gets installed. Lastly the container's hostname is set corresponding to the functional service that it represents (which required the dbus package to be installed). The hostname-change is optional but advised for easy identification.
 
 ## LXC Containerization
 ```shell
