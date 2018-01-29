@@ -20,7 +20,7 @@
    7. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
       - [Testing](Mail-server_Spamfilter-configuration_Testing)
    8. [Network configuration](Network-configuration)
-   9. SPF records
+   9. [SPF records](Mail-server_SPF-records)
 5. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
    2. [Configure webserver](Webmail_Configure-webserver)
