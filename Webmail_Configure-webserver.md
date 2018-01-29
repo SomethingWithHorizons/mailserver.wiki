@@ -23,4 +23,3 @@ server {
 }
 EOF
 ```
-> Change `webmail.example.org`
