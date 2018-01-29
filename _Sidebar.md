@@ -18,7 +18,7 @@
       - [Testing](Mail-server_Dovecot-configuration_Testing)
    6. [SMTP authentication](Mail-server_SMTP-authentication)
    7. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
-      - [Rspamd](Mail-server_Spamfilter-configuration_Rspamd) (recommended)
+      - [Rspamd](Mail-server_Spamfilter-configuration_Rspamd) (preferred)
       - [Spamassassin](Mail-server_Spamfilter-configuration_Spamassassin)
       - [Testing](Mail-server_Spamfilter-configuration_Testing)
    8. [Network configuration](Network-configuration)
