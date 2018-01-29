@@ -22,7 +22,7 @@ E.g. a [Turris Omnia][1] or a [Rasperry Pi 2][2] system.
 - Domain name registration (e.g. `example.org`),
 - Static public IP address that is not [blacklisted][6].
 
-> :warning: _**DON'T USE THIS SETUP** for mission-critical or enterprise-level mail servers!_
+> :warning: _**CAUTION** Do not use this setup mission-critical or enterprise-level mail servers!_
 
 
 <!-- REFERENCES -->
