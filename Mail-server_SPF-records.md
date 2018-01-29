@@ -1,10 +1,14 @@
 The _Sender Policy Framework_ (SPF) is an open standard specifying a technical method to prevent sender address forgery. 
 
 ## DNS configuration
-Set-up the following DNS record at your domain registrar, The syntax is explained over [here][1]:
+Set-up the following DNS record at your domain registrar:
 
 | Domain  | Type  | Content               |
 | --------|:-----:| ---------------------:|
 | @       | TXT   | v=spf1 mx -all        |
+
+> :information_source: _The SPF record above tells that we use version `1` of the `SPF`, that only the `MX` server/IP is allowed to send e-mails and that everything else should be blocked (`-all`)_
+
+All available options are explained over [here][1]
 
 [1]:http://www.openspf.org/SPF_Record_Syntax
