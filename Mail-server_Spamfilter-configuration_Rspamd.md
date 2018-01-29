@@ -1,4 +1,4 @@
-> :warning: _Only available for the *x86/amd64* architecture. Please use [Spamassassin][1] if you've a different architecture._
+> :warning: _Only available for the *x86/amd64* architecture. Please use [Spamassassin][1] if you're on a different architecture._
 
 ```shell
 postconf smtpd_milters=inet:127.0.0.1:11332
