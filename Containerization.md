@@ -13,10 +13,12 @@ The subsystems can be implemented next to each other on a single physical comput
 
 <!-- PROCEDURE -->
 ## LXC Containerization
-<!-- STORY: The procedure in narrative form  -->
+
+<!-- PROCEDURE IN NARRATIVE FORM -->
 The containers are build from a GNU/Linux [Debian Stretch][9] template and started after installation. Then the Apt repository is updated to the latest package information, the template packages are upgraded to their latest version and `dbus` gets installed. Lastly the container's hostname is set corresponding to the functional service that it represents (which required the dbus package to be installed).
 > :information_source: _The hostname-change is optional but advised for easy identification._
 
+<!-- PROCEDURE STEP-BY-STEP -->
 ```shell
 # Create and start the MAILSERVER container
 lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
