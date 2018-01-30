@@ -1,4 +1,4 @@
-1. 
+1. This:
    ```shell
    # Generate self-signed certificate
    openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 365 -nodes -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem
