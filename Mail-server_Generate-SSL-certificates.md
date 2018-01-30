@@ -10,12 +10,10 @@
 
    1. Set 'SSL' to 'required':
       
-      > IMPORTANT SETTING {
-      > ...
-      >   ssl = no
-      >   ssl = required
-      > ...
-      > }
+      ```diff
+      + ssl = no
+      - ssl = required
+      ```
 
    2. Set the temporary self-signed certificates:
       ```diff
