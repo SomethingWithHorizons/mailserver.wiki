@@ -11,6 +11,7 @@ The subsystems can be implemented next to each other on a single physical comput
  However this is not mandatory. Should other options be available, than this part of the guide can simply be skipped, as long as they run GNU/Linux (Debian Stretch) which is assumed by this guide to be the functional OS for the subsystems. Two containerization procedures are described below; one for deploying [LXC][1] and one for deploying [Iocage jails][2]. Either should be used, depending on personal preference / system availability (the first is Linux based while the latter is tied to FreeBSD).
 > :information_source: _Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic._
 
+<!-- PROCEDURE -->
 ## LXC Containerization
 <!-- STORY: The procedure in narrative form  -->
 The containers are build from a GNU/Linux [Debian Stretch][9] template and started after installation. Then the Apt repository is updated to the latest package information, the template packages are upgraded to their latest version and `dbus` gets installed. Lastly the container's hostname is set corresponding to the functional service that it represents (which required the dbus package to be installed).
