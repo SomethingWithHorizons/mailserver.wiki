@@ -9,9 +9,12 @@
 
    1. set 'SSL' to 'required':
       ```diff
-      ~~~~ /etc/dovecot/conf.d/10-ssl.conf ~~~~
-      - ssl = no
-      + ssl = required
+      IMPORTANT SETTING {
+      ...
+      -   ssl = no
+      +   ssl = required
+      ...
+      }
       ```
    2. Set the temporary self-signed certificates:
       ```diff
