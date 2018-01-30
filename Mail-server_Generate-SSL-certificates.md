@@ -11,8 +11,8 @@
    1. Set 'SSL' to 'required':
       
       ```diff
-      + ssl = no
-      - ssl = required
+      - ssl = no
+      + ssl = required
       ```
 
    2. Set the temporary self-signed certificates:
