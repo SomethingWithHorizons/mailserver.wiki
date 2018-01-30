@@ -2,7 +2,7 @@
 **Provide the [functional subsystems][10] with a platform to be installed on.**
 
 <!-- CONTEXT -->
-The subsystems can be implemented next to each other on a single physical computer. On the other end of the spectrum, some (often professional) stakeholders prefer to implemented them on various redundant load-balanced scalable virtualized distributed systems. Possibilities are virtually (pun not intended) limitless.
+The [functional subsystems][10] can be implemented next to each other on a single physical computer. On the other end of the spectrum, some (often professional) stakeholders prefer to implemented them on various redundant load-balanced scalable virtualized distributed systems. Possibilities are virtually (pun not intended) limitless.
 
 <!-- RATIONALE -->
  In this guide the subsystems are deployed in kernel sharing containers in favor of resource efficiency (personal e-mail server).
