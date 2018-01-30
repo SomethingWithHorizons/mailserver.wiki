@@ -14,9 +14,10 @@
       ```
 
    2. Set SSL to `required`:
-      > ```
-      > ssl = required
-      > ```
+      
+      ```
+      ssl = required
+      ```
 
    3. Set the temporary self-signed certificates
       > ```
