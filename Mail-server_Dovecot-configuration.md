@@ -19,6 +19,8 @@
       ```diff
       - !include auth-system.conf.ext
       + #!include auth-system.conf.ext
+      ```
+      ```diff
       - #!include auth-sql.conf.ext
       + !include auth-sql.conf.ext
       ```
