@@ -11,7 +11,7 @@
    1. [Generate SSL certificates](Mail-server_Generate-SSL-certificates)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
-   4. [Postfix configuration](Mail-server_SMTP_configuration)
+   4. [Postfix configuration](Mail-server_Postfix-configuration)
       - [Testing](Mail-server_Postfix-configuration_Testing)
    5. [Dovecot configuration](Mail-server_Dovecot-configuration)
       - [Testing](Mail-server_Dovecot-configuration_Testing)
