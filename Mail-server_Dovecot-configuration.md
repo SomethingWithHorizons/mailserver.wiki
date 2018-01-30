@@ -86,24 +86,26 @@
       vim /etc/dovecot/conf.d/10-master.conf
       ```
 
-   2. Add the following block to `service auth { }` section:
+   2. Add the following block to ` }` section:
 
-      ```
-      unix_listener /var/spool/postfix/private/auth {
-        mode = 0660
-        user = postfix
-        group = postfix
+      ```diff
+      service auth {
+      +   unix_listener /var/spool/postfix/private/auth {
+      +     mode = 0660
+      +     user = postfix
+      +     group = postfix
+      +   }
       }
       ```
 
-   3. Replace the `service lmtp { }` section with:
-      ```
+   3. Add the followinbg to the `service lmtp { }` section with:
+      ```diff
       service lmtp {
-        unix_listener /var/spool/postfix/private/dovecot-lmtp {
-          mode = 0660
-          user = postfix
-          group = postfix
-        }
+      +   unix_listener /var/spool/postfix/private/dovecot-lmtp {
+      +     mode = 0660
+      +     user = postfix
+      +     group = postfix
+      +   }
       }
       ```
     4. Tell postfix to use dovecot-lmtp for delivery
