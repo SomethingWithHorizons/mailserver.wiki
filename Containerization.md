@@ -5,7 +5,7 @@
 The subsystems can be implemented next to each other on a single physical computer. On the other end of the spectrum, some (often professional) stakeholders prefer to implemented them on various redundant load-balanced scalable virtualized distributed systems. Possibilities are virtually (pun not intended) limitless.
 
 <!-- RATIONALE -->
- In this guide the subsystems are deployed in kernel sharing containers in favor of resource efficiency (Personal e-mail server).
+ In this guide the subsystems are deployed in kernel sharing containers in favor of resource efficiency (personal e-mail server).
 
 <!-- NUANCE -->
  However this is not mandatory. Should other options be available, than this part of the guide can simply be skipped, as long as they run GNU/Linux (Debian Stretch) which is assumed by this guide to be the functional OS for the subsystems. Two containerization procedures are described below; one for deploying [LXC][1] and one for deploying [Iocage jails][2]. Either should be used, depending on personal preference / system availability (the first is Linux based while the latter is tied to FreeBSD).
