@@ -1,5 +1,5 @@
 1. Generate self-signed certificate
-   ```shell
+   ```ShellSession
    openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 365 -nodes -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem
 
    chmod 640 /etc/ssl/private/mailserver.pem
@@ -25,7 +25,7 @@
 
 3. Enable SSL for Postfix
 
-   ```shell
+   ```ShellSession
    postconf smtpd_tls_security_level=may
    postconf smtpd_tls_auth_only=yes
    postconf smtpd_tls_cert_file=/etc/ssl/certs/mailserver.pem
