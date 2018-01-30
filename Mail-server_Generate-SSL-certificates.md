@@ -7,7 +7,7 @@
 
 2. Edit the file `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL for Dovecot:
 
-   1. set 'SSL' to 'required':
+   1. Set 'SSL' to 'required':
       ```diff
       IMPORTANT SETTING {
       ...
