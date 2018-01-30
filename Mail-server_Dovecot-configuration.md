@@ -123,13 +123,13 @@
 
    2. Add `auto = subscribe` to the `Trash` and `Junk` sections:
 
-      ```
+      ```diff
       mailbox Junk {
-        auto = subscribe
+      +  auto = subscribe
         special_use = \Junk
       }
       mailbox Trash {
-        auto = subscribe
+      +  auto = subscribe
         special_use = \Trash
       }
       ```
