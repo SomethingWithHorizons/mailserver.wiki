@@ -8,13 +8,13 @@
 2. Edit the file `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL for Dovecot:
 
    1. set 'SSL' to 'required':
-      ```
+      ```diff
       ~~~~ /etc/dovecot/conf.d/10-ssl.conf ~~~~
       <..>
-      ssl = required
+      - ssl = no
+      + ssl = required
       <..>
       ```
-
    2. Set the temporary self-signed certificates:
       ```
       ssl_cert = </etc/ssl/certs/mailserver.pem
