@@ -14,9 +14,10 @@
       + ssl = required
       ```
    2. Set the temporary self-signed certificates:
-      ```
-      ssl_cert = </etc/ssl/certs/mailserver.pem
-      ssl_key = </etc/ssl/private/mailserver.pem
+      ```diff
+      ~~~~ /etc/dovecot/conf.d/10-ssl.conf ~~~~
+      + ssl_cert = </etc/ssl/certs/mailserver.pem
+      + ssl_key = </etc/ssl/private/mailserver.pem
       ```
 
 3. Enable SSL for Postfix
