@@ -16,9 +16,11 @@
       ```
 
    2. Disable `auth-system.conf.ext` and enable `auth-sql.conf.ext` by respectively adding and removing the '#' (pound character):
-      ```
-      #!include auth-system.conf.ext
-      !include auth-sql.conf.ext
+      ```diff
+      - !include auth-system.conf.ext
+      - #!include auth-sql.conf.ext
+      + #!include auth-system.conf.ext
+      + !include auth-sql.conf.ext
       ```
 
 3. Toggle [prefetch][1] method to enable lookup of a user and the corresponding password in one command:
