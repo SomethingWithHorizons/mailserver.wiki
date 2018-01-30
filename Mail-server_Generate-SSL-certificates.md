@@ -9,7 +9,7 @@
 
    1. set 'SSL' to 'required':
       ```diff
-      # Edit the file /etc/dovecot/conf.d/10-ssl.conf to enable SSL for Dovecot
+      ~~~ /etc/dovecot/conf.d/10-ssl.conf ~~~
       IMPORTANT SETTING {
       ...
       -   ssl = no
