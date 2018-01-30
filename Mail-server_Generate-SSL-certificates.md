@@ -5,25 +5,18 @@
    chmod 640 /etc/ssl/private/mailserver.pem
    ```
 
-2. Enable SSL for Dovecot
+2. Edit the file `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL for Dovecot:
 
-   1. Open `/etc/dovecot/conf.d/10-ssl.conf` for editing:
-
-      ```shell
-      vim /etc/dovecot/conf.d/10-ssl.conf
-      ```
-
-   2. Set SSL to `required`:
-      
+   1. set 'SSL' to 'required':
       ```
       ssl = required
       ```
 
-   3. Set the temporary self-signed certificates
-      > ```
-      > ssl_cert = </etc/ssl/certs/mailserver.pem
-      > ssl_key = </etc/ssl/private/mailserver.pem
-      > ```
+   2. Set the temporary self-signed certificates:
+      ```
+      ssl_cert = </etc/ssl/certs/mailserver.pem
+      ssl_key = </etc/ssl/private/mailserver.pem
+      ```
 
 3. Enable SSL for Postfix
 
