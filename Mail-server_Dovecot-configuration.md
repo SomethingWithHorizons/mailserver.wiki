@@ -126,11 +126,11 @@
       ```diff
       mailbox Junk {
       +  auto = subscribe
-        special_use = \Junk
+         special_use = \Junk
       }
       mailbox Trash {
       +  auto = subscribe
-        special_use = \Trash
+         special_use = \Trash
       }
       ```
 
