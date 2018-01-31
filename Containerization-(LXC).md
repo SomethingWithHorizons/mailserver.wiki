@@ -1,5 +1,5 @@
-<!-- GOAL ONE-LINER (bold) describing the aim of the procedure -->
-**Provide the [functional subsystems][3] with a platform to be installed on.**
+<!-- GOAL ONE-LINER -->
+This procedure provides the [functional subsystems][3] with virtual platforms to be installed on.**
 
 <!-- RATIONALE -->
 The [functional subsystems][3] can be implemented next to each other on a single physical computer. On the other end of  the spectrum, some (often professional) stakeholders prefer to implemented them on various redundant load-balanced scalable virtualized distributed systems. Possibilities are virtually (pun not intended) limitless.
