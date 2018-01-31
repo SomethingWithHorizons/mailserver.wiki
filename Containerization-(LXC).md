@@ -14,7 +14,7 @@ Functional services deployed in containers are ignorant of the fact that they ar
 <!-- NARRATIVE FORM -->
 The containers are build from a GNU/Linux [Debian Stretch][2] template and started after installation. Then the Apt repository is updated to the latest package information, the template packages are upgraded to their latest version and `dbus` gets installed. Lastly the container's hostname is set corresponding to the functional service that it represents (which required the dbus package to be installed).
 
-> :information_source: Technically the hostname-change is optional but advised nevertheless for easy identification.
+> :information_source: Technically the hostname-change is optional but advised for easy identification.
 
 <!-- STEP BY STEP -->
 ```shell
@@ -44,10 +44,10 @@ lxc-start -n proxyserver
 lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
 lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 ```
-> `brtfs` specifies [BTRFS][4] as the backing store's file-system, enabling incremental `lxc-snapshot -n <container>`.
-> > :warning: Requires the underlying file-system of the host to be BTRFS formatted!
+> `brtfs` specifies [BTRFS][4] as the backing store, enabling incremental `lxc-snapshot -n <container>`.
+> > :warning: Requires the underlying host file-system to be BTRFS formatted!
 >
-> `$(uname -m)` returns the CPU architecture of the system, automatically "selecting" the right architecture.
+> `$(uname -m)` returns the CPU architecture, and thus automatically "selects" the right architecture.
 
 
 
