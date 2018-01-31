@@ -1,1 +1,1 @@
-[:link: Webmail](https://en.wikipedia.org/wiki/Webmail)
+[Webmail :link:](https://en.wikipedia.org/wiki/Webmail)
