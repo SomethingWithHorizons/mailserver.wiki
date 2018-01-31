@@ -4,7 +4,7 @@
 
 ***
 
-1. [Containerization](Containerization-(LXC)
+1. [Containerization](Containerization-(LXC))
 
 2. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
