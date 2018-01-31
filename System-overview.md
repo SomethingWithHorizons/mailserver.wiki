@@ -6,6 +6,6 @@ This guide splits the mail server system into three subsystems, each representin
 ![Top level system overview](https://media.discordapp.net/attachments/404696756840824832/406218268656009217/unknown.png)
 
 <!-- REFERNCES -->
-[1]:https://github.com/SomethingWithHorizons/mailserver/wiki/Mailserver
-[2]:https://github.com/SomethingWithHorizons/mailserver/wiki/Webmail
-[3]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server
+[1]:Mail-server
+[2]:Webmail
+[3]:Proxy-server
