@@ -8,7 +8,7 @@ The [functional subsystems][3] can be implemented next to each other on a single
 <!-- NUANCE -->
 Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic.
 
-> :bulb: This page can be skipped should another platform be preferred. The rest of the guide is applicable, as long as it is applied on a [Debian 9 (Stretch)][2], or a Debian derivative, equipped system.
+> :bulb: This page can be skipped should another platform be preferred. The rest of the guide is applicable as long as it is applied on a [Debian 9 (Stretch)][2], or derivative, equipped system.
 ## Procedure
 <!-- NARRATIVE FORM -->
 The containers are build from a GNU/Linux [Debian Stretch][2] template and started after installation. Then the Apt repository is updated to the latest package information, the template packages are upgraded to their latest version and `dbus` gets installed. Lastly the container's hostname is set corresponding to the functional service that it represents (which required 'dbus' to be installed).
