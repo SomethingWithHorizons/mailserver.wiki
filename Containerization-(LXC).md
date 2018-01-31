@@ -8,7 +8,7 @@ The [functional subsystems][3] can be implemented next to each other on a single
 <!-- NUANCE -->
 Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic.
 
-> :bulb: This page can simply be skipped should other platforms be preferred (as long as they run [GNU/Linux - Debian Stretch][2], or at least a Debian derivative is this is assumed to be the functional OS).
+> :bulb: This page can simply be skipped should another platforms be preferred (as long as it runs [Debian 9 (Stretch)][2], or at least a Debian derivative is this is assumed by this guide).
 
 ## Procedure
 <!-- PROCEDURE IN NARRATIVE FORM -->
