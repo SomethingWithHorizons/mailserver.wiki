@@ -22,7 +22,7 @@ E.g. a [RaspberryPi 2 :link:][2] system.
 - Domain name registration (e.g. `example.org`),
 - Static public IP address that is not [blacklisted :link:][6].
 
-> :warning: **CAUTION** Do not use this setup mission-critical or enterprise-level mail servers (it my technically work, but it is not tested as such)!
+> :warning: **CAUTION** Do not use this setup as a enterprise-level mission-critical e-mail server (it my technically work, but it is not tested as such)!
 
 
 <!-- REFERENCES -->
