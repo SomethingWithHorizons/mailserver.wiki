@@ -1,9 +1,1 @@
 [:link: Webmail](https://en.wikipedia.org/wiki/Webmail)
-
-> :warning: _**WORK IN PROGRESS!**_ This page is under construction and requires heavy revision!
-<!-- REPLACE IMAGE BY A CORRECT/MORE-CLEAR VERSION -->
-<!-- GOAL ONE-LINER (bold) describing the aim of the subsystem -->
-<!-- CONTEXT -->
-<!-- RATIONALE -->
-<!-- NUANCE -->
-<!-- REFERENCES -->
