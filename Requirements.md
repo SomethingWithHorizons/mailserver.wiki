@@ -3,7 +3,7 @@ As this guide aims to create a _personal_ mail server to simply host a couple of
 ## Knowledge / skill
 - Basic understanding of [GNU/Linux :link:][10],
 - Basic CLI skills (e.g. [Bash :link:][5]),
-- Basic Text editor skills (e.g. [Vim :link:][4] or [Nano :link:][9]).
+- Basic Text editor skills (e.g. [Vim :link:][5]).
 
 ## Hardware
 - Any modern CPU,
@@ -11,11 +11,11 @@ As this guide aims to create a _personal_ mail server to simply host a couple of
 - 30  GB storage space (i.e. e-mail/attachment storage),
 - 10/100/1000 Mbit/s Ethernet port.
 
-E.g. a [Turris Omnia :link:][1] or a [Rasperry Pi 2 :link:][2] system. 
+E.g. a [RaspberryPi 2 :link:][2] system. 
 
 ## Software
-- Operating system (e.g. [Turris OS][3] or [FreeBSD][4]),
-- Text editor (e.g. [Vim :link:][5] or [Nano :link:][9]).
+- Operating system (e.g. [Turris OS :link:][3]),
+- Text editor (e.g. [Vim :link:][5]).
 
 ## Network
 - Stable broadband internet connection,
