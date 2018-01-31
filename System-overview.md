@@ -1,4 +1,4 @@
-> :warning: _**WORK IN PROGRESS!**_ This page is under construction and requires heavy revision!
+> :warning: **WORK IN PROGRESS!** This page is under construction and requires heavy revision!
 <!-- REPLACE IMAGE BY A CORRECT/MORE-CLEAR VERSION -->
 
 This guide splits the mail server system into three subsystems, each representing a functional service: A [mailserver][1] to send receive and store e-mail, a [webmail][2] to provide end-users with a webinterface, [proxy server][3] to centrally maintain SSL certificates.
