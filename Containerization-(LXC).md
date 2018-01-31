@@ -8,7 +8,7 @@ The [functional subsystems][3] can be implemented next to each other on a single
 <!-- NUANCE -->
 Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic.
 
-> :bulb: This page can simply be skipped should another platforms be preferred (as long as it runs [Debian 9 (Stretch)][2], or at least a Debian derivative is this is assumed by this guide).
+> :bulb: This page can simply be skipped should another platform be preferred. As long as it runs [Debian 9 (Stretch)][2], or at least a Debian derivative (as is this is assumed by this guide), the rest of the guide should be perfectly applicable.
 
 ## Procedure
 <!-- NARRATIVE FORM -->
@@ -44,7 +44,8 @@ lxc-start -n proxyserver
 lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
 lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 ```
-> `brtfs` specifies [BTRFS][4] as the backing store's file-system, enabling incremental snapshots (`lxc-snapshot -n <container>`).
+> `brtfs` specifies [BTRFS][4] as the backing store's file-system, enabling incremental `lxc-snapshot -n <container>`.
+> > :warning: Requires the underlying file-system of the host to be BTRFS formatted!
 >
 > `$(uname -m)` returns the CPU architecture of the system, automatically "selecting" the right architecture.
 
