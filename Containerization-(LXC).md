@@ -47,7 +47,7 @@ lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 > `brtfs` specifies [BTRFS][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
 > > :warning: Requires the underlying host file-system to be BTRFS formatted!
 >
-> `$(uname -m)` returns the CPU architecture, to automatically "select" it as such.
+> `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
 
 
 
