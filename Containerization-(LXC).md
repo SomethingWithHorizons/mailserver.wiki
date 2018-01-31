@@ -1,5 +1,5 @@
 <!-- GOAL ONE-LINER -->
-This procedure provides the [functional subsystems][3] with virtual platforms to be installed on.**
+This procedure provides the [functional subsystems][3] with virtual platforms to be installed on.
 
 <!-- RATIONALE -->
 The [functional subsystems][3] can be implemented next to each other on a single physical computer. On the other end of  the spectrum, some (often professional) stakeholders prefer to implemented them on various redundant load-balanced scalable virtualized distributed systems. Possibilities are virtually (pun not intended) limitless.
@@ -8,7 +8,7 @@ The [functional subsystems][3] can be implemented next to each other on a single
 <!-- NUANCE -->
 Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic.
 
-> :bulb: This page can simply be skipped should other options be preferred (as long as they run [GNU/Linux - Debian Stretch][2], or at least a Debian derivative is this is assumed to be the functional OS).
+> :bulb: This page can simply be skipped should other platforms be preferred (as long as they run [GNU/Linux - Debian Stretch][2], or at least a Debian derivative is this is assumed to be the functional OS).
 
 ## Procedure
 <!-- PROCEDURE IN NARRATIVE FORM -->
