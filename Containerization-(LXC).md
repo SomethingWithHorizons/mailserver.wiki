@@ -44,10 +44,10 @@ lxc-start -n proxyserver
 lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
 lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 ```
-> `brtfs` specifies [BTRFS][4] as the backing store, enabling incremental `lxc-snapshot -n <container>`.
+> `brtfs` specifies [BTRFS][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
 > > :warning: Requires the underlying host file-system to be BTRFS formatted!
 >
-> `$(uname -m)` returns the CPU architecture, and thus automatically "selects" the right architecture.
+> `$(uname -m)` returns the CPU architecture, to automatically "select" it as such.
 
 
 
