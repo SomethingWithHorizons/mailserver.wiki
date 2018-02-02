@@ -1,6 +1,24 @@
-The envisioned mail server module requires SMTP server (to be able to send and receive e-mails), database (for domain, user and alias management), and IMAP server (to provide user clients with access to the stored e-mail) packages to be installed.
+<!-- GOAL ONE-LINER -->
+Install the majority of the packages required for the mail server to perform its task.
 
-> :information_source: _This guide deploys MariaDB (drop-in replacement for MySQL) as a back-end for postfix and dovecot, but [other back-ends][1] are possible too._
+<!-- RATIONALE -->
+The mail server first and foremost requires an SMTP server to be able to send and receive e-mails. Second it needs a database to store and maintain domains users and their aliases. Finally it an IMAP server is required to provide user clients (Thunderbird,  Rainloop, etc.) access to the e-mails stored on the file-system of the server.
+
+<!-- NUANCE -->
+The [FOSS][2] domain offers various package alternatives to choose from. Several popular postfix package exist, as do various [database systems][1] (strictly speaking a database is not even needed, as data could also be stored in plain text-files). As expected, several IMAP server packages are offered in the repositories too.
+:information_source: This guide deploys MariaDB as its database. This is a fork of MySQL and can be used as a drop-in replacement (and swapped at will).
+
+## Procedure
+<!-- NARRATIVE FORM -->
+
+<!-- STEP BY STEP -->
+
+
+
+
+
+
+
 
 ## GNU/Linux (Debian Stretch)
 ```shell
@@ -51,3 +69,4 @@ service dovecot start
 
 <!-- REFERENCES -->
 [1]:Backends
+[2]:https://en.wikipedia.org/wiki/Free_and_open-source_software
