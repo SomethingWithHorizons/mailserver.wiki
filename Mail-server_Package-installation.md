@@ -6,6 +6,7 @@ The mail server first and foremost requires an SMTP server to be able to send an
 
 <!-- NUANCE -->
 The [FOSS][2] domain offers various package alternatives to choose from. Several popular postfix package exist, as do various [database systems][1] (strictly speaking a database is not even needed, as data could also be stored in plain text-files). As expected, several IMAP server packages are offered in the repositories too.
+
 :information_source: This guide deploys MariaDB as its database. This is a fork of MySQL and can be used as a drop-in replacement (and swapped at will).
 
 ## Procedure
