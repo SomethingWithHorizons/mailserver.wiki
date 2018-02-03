@@ -2,58 +2,65 @@
   - Beter dekkende term voor de essentie van deze procedure (postfix configuratie gebeurd overal / is niet de essentie)
 -->
 
-<!-- ONLINER -->
-Create configuration files holding the information for postfix to use MySQL.
+<!-- GOAL ONE-LINER -->
+Create a subset of configuration files required for SMTP server (Postfix).
 
-## Domain existence check
-```shell
-# Check domain existence
-cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-domains.cf
-hosts = 127.0.0.1
-dbname = mailserver
-user = mailadmin
-password = <MYSQL PASSWORD>
-query = SELECT 1 FROM `domains` WHERE `name` = '%s' LIMIT 1;
-EOF
+<!-- RATIONALE -->
+These configuration files enable Postfix to connect to MySQL in order to retrieve information about valid domains, users and aliases. 
 
-postconf virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
-```
+<!-- NUANCE -->
 
-## User existence check
-```shell
-cat << 'EOF' > /etc/postfix/mysql-virtual-mailbox-maps.cf
-hosts = 127.0.0.1
-dbname = mailserver
-user = mailadmin
-password = <MYSQL PASSWORD>
-query = SELECT 1 FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
-EOF
+## Procedure
+<!-- NARRATIVE FORM -->
+<!-- STEP BY STEP -->
 
-postconf virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
-```
+1. Create and edit the domain retrieval configuration file `/etc/postfix/mysql-virtual-mailbox-domains.cf` 
 
-## Alias check
-```shell
-cat << 'EOF' > /etc/postfix/mysql-virtual-alias-maps.cf
-hosts = 127.0.0.1
-dbname = mailserver
-user = mailadmin
-password = <MYSQL PASSWORD>
-query = SELECT `destination` FROM `aliases` WHERE `source` = '%s';
-EOF
+   ```diff
+   + hosts = 127.0.0.1
+   + dbname = mailserver
+   + user = mailadmin
+   + password = <MYSQL PASSWORD>
+   + query = SELECT 1 FROM `domains` WHERE `name` = '%s' LIMIT 1;
+   ```
 
-postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf
-```
+2. Create and edit the user retrieval configuration file `/etc/postfix/mysql-virtual-mailbox-maps.cf` 
 
-## Catchall
-```shell
-cat << 'EOF' > /etc/postfix/mysql-email2email.cf
-hosts = 127.0.0.1
-dbname = mailserver
-user = mailadmin
-password = <MYSQL PASSWORD>
-query = SELECT '%s' FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
-EOF
+   ```diff
+   + hosts = 127.0.0.1
+   + dbname = mailserver
+   + user = mailadmin
+   + password = <MYSQL PASSWORD>
+   + query = SELECT 1 FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
+   ```
 
-postconf virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf
-```
+3. Create and edit the aliases retrieval configuration file `/etc/postfix/mysql-virtual-alias-maps.cf`
+
+   ```diff
+   + hosts = 127.0.0.1
+   + dbname = mailserver
+   + user = mailadmin
+   + password = <MYSQL PASSWORD>
+   + query = SELECT `destination` FROM `aliases` WHERE `source` = '%s';
+   ```
+
+
+4. Create and edit the email to email configuration file `/etc/postfix/mysql-email2email.cf`
+
+   ```diff
+   + hosts = 127.0.0.1
+   + dbname = mailserver
+   + user = mailadmin
+   + password = <MYSQL PASSWORD>
+   + query = SELECT '%s' FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
+   ```
+
+5. Effectuate the created configuration files in Postfix: 
+
+   ```shell
+   postconf -e "virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf"
+   postconf -e "virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf"
+   postconf -e "virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf"
+   ```
+
+<!-- REFERENCES -->
