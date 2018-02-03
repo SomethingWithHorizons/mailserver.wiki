@@ -34,9 +34,9 @@ Configure Postfix to use Dovecot as its authorization mechanism.
 
 2. Make Postfix use Dovecot for authentication:
    ```shell
-   postconf smtpd_sasl_type=dovecot
-   postconf smtpd_sasl_path=private/auth
-   postconf smtpd_sasl_auth_enable=yes
+   postconf -e "smtpd_sasl_type=dovecot"
+   postconf -e "smtpd_sasl_path=private/auth"
+   postconf -e "smtpd_sasl_auth_enable=yes"
    ```
 
 3. Edit `/etc/postfix/master.cf`:
