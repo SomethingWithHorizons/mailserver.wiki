@@ -6,7 +6,7 @@
 Server side filtering with Sieve
 
 <!-- RATIONALE -->
-Will move mails with the `X-Spam` header, which is added by spamfilter, to `Junk` folder.
+Will move mails with the `X-Spam` header, which is added by [spamfilter][1], to `Junk` folder.
 
 <!-- NUANCE -->
 
@@ -65,3 +65,4 @@ Will move mails with the `X-Spam` header, which is added by spamfilter, to `Junk
    ```
 
 <!-- REFERENCES -->
+[1]:Mail-server_Spamfilter-configuration
