@@ -67,5 +67,12 @@ Configure how dovecot will store the received e-mails.
    }
    ```
 
+8. Restart Postfix and Dovecot: 
+
+   ```shell
+   service dovecot restart
+   service postfix restart
+   ```
+
 <!-- REFERENCES -->
 [1]:https://wiki2.dovecot.org/UserDatabase/Prefetch
