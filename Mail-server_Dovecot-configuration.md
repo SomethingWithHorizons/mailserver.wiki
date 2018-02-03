@@ -1,3 +1,15 @@
+<!-- NOTES 
+  - Notes here
+-->
+
+<!-- GOAL ONE-LINER -->
+<!-- RATIONALE -->
+<!-- NUANCE -->
+
+## Procedure
+<!-- NARRATIVE FORM -->
+<!-- STEP BY STEP -->
+
 1. Create user, group and a homedir:
    ```shell
    useradd -m -u 5000 -d /var/vmail vmail
