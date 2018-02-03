@@ -91,3 +91,7 @@
       +  -o receive_override_options=no_header_body_checks
       cleanup   unix  n       -       y       -       0       cleanup
       ```
+   3. Restart postfix to apply changes
+      ```shell
+      service postfix restart
+      ```
