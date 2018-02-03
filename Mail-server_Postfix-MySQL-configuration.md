@@ -1,10 +1,9 @@
-<!-- NOTES -->
-Beter dekkende term voor de essentie van deze procedure (postfix configuratie gebeurd overal / is niet de essentie)
+<!-- NOTES
+  - Beter dekkende term voor de essentie van deze procedure (postfix configuratie gebeurd overal / is niet de essentie)
+-->
 
-
-Adding information, required for Postfix to be able to communicate with MySQL, to configuration files.
-
-
+<!-- ONLINER -->
+Create configuration files holding the information for postfix to use MySQL.
 
 ## Domain existence check
 ```shell
