@@ -12,7 +12,10 @@
    apt install libnet-dns-perl libmail-spf-perl pyzor razor
 
    # optional packages to enable better scanning of attached archive files
-   apt install arj bzip2 cabextract cpio file gzip lha nomarch pax unrar-free unzip unzoo zip zoo
+   apt install arj bzip2 cabextract cpio file gzip nomarch pax unrar-free unzip unzoo zip zoo
+
+   # non-free packages
+   apt install lha 
    ```
 
 3. Add clamav user to the amavis group and vice versa in order for Clamav to have access to scan files:
