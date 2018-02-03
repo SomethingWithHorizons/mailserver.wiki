@@ -23,6 +23,7 @@ These configuration files enable Postfix to connect to MySQL in order to retriev
    + password = <MYSQL PASSWORD>
    + query = SELECT 1 FROM `domains` WHERE `name` = '%s' LIMIT 1;
    ```
+   `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
 2. Create the user configuration file `/etc/postfix/mysql-virtual-mailbox-maps.cf` 
 
@@ -33,6 +34,7 @@ These configuration files enable Postfix to connect to MySQL in order to retriev
    + password = <MYSQL PASSWORD>
    + query = SELECT 1 FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
    ```
+   `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
 3. Create the aliases configuration file `/etc/postfix/mysql-virtual-alias-maps.cf`
 
@@ -43,6 +45,7 @@ These configuration files enable Postfix to connect to MySQL in order to retriev
    + password = <MYSQL PASSWORD>
    + query = SELECT `destination` FROM `aliases` WHERE `source` = '%s';
    ```
+   `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
 4. Create the email to email configuration file `/etc/postfix/mysql-email2email.cf`
 
@@ -53,6 +56,7 @@ These configuration files enable Postfix to connect to MySQL in order to retriev
    + password = <MYSQL PASSWORD>
    + query = SELECT '%s' FROM `users` WHERE `username` = '%u' AND `domain` = '%d' LIMIT 1;
    ```
+   `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
 5. Effectuate the created configuration files in Postfix: 
 
@@ -63,3 +67,4 @@ These configuration files enable Postfix to connect to MySQL in order to retriev
    ```
 
 <!-- REFERENCES -->
+[1]:Mail-server_Database-preparation
