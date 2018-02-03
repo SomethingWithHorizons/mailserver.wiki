@@ -56,7 +56,7 @@
    postconf -e "content_filter = smtp-amavis:[127.0.0.1]:10024"
    ```
 
-   1. Edit `/etc/postfix/master.cf` and add the following to the end of the file:
+   1. Edit `/etc/postfix/master.cf` and add the following to the **end** of the file:
    ```diff
    smtp-amavis     unix    -       -       -       -       2       smtp
            -o smtp_data_done_timeout=1200
