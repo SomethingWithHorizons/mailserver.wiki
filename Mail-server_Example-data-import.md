@@ -28,4 +28,5 @@ INSERT INTO `mailserver`.`aliases` (`domain`, `source`, `destination`) VALUES ('
 INSERT INTO `mailserver`.`aliases` (`domain`, `source`, `destination`) VALUES ('example.org', '@example.org', 'jack.doe@example.org');
 ```
 
+> :information_source: `Query OK` implies that the data is correctly inserted.
 <!-- REFERENCES -->
