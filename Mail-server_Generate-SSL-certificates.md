@@ -58,3 +58,10 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
    postconf -e "smtpd_tls_key_file=/etc/ssl/private/mailserver.pem"
    ```
    `-e` explicates the edit to ensure the configuration change is not accidentally interpreted by the shell.
+
+4. Restart Postfix and Dovecot: 
+
+   ```shell
+   service postfix restart
+   service dovecot restart
+   ```
