@@ -33,7 +33,7 @@ Server side filtering with Sieve
    + sieve_after = /etc/dovecot/sieve-after
    ```
 
-3. Create `sieve-after` directory
+3. Create `sieve-after` directory:
 
    ```shell
    mkdir /etc/dovecot/sieve-after
