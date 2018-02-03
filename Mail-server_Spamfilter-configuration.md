@@ -50,3 +50,8 @@
    # restart amavis
    service amavis restart
    ```
+
+6. Tell Postfix to use amavis
+   ```shell
+   postconf content_filter=smtp-amavis:[127.0.0.1]:10024
+   ```
