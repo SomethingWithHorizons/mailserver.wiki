@@ -1,3 +1,7 @@
+<!-- NOTES 
+  - Notes here
+-->
+
 <!-- GOAL ONE-LINER -->
 <!-- RATIONALE -->
 <!-- NUANCE -->
