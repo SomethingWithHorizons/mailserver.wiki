@@ -1,3 +1,21 @@
+<!-- NOTES 
+  - Notes here
+-->
+
+<!-- GOAL ONE-LINER -->
+Configure Postfix to use Dovecot as its authorization mechanism.
+
+<!-- RATIONALE -->
+<!-- NUANCE -->
+
+## Procedure
+<!-- NARRATIVE FORM -->
+  <!--
+    Configure `submission` port
+  -->
+
+<!-- STEP BY STEP -->
+
 1. Make Postfix use Dovecot for authentication
 
    ```shell
@@ -6,13 +24,9 @@
    postconf smtpd_sasl_auth_enable=yes
    ```
 
-2. Configure `submission` port
-   1. Edit `/etc/postfix/master.cf`
-      ```shell
-      vim /etc/postfix/master.cf
-      ```
+2. Edit `/etc/postfix/master.cf`:
 
-   2. Add the following configuration settings just below the line that starts with: `#submission`:
+Add the following configuration settings just below the line that starts with: `#submission`:
       ```
       submission inet n - - - - smtpd
        -o syslog_name=postfix/submission
