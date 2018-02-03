@@ -21,3 +21,15 @@
    adduser clamav amavis
    adduser amavis clamav
    ```
+
+4. The use of razor and pyzormust be enabled by
+   ```shell
+   su - amavis -s /bin/bash
+   razor-admin -create
+   razor-admin -register
+   ```
+   1. Test if pyzor works
+      > :wrench: _Move to Testing_
+      ```shell   
+      echo "test" | spamassassin -D pyzor 2>&1 
+      ```
