@@ -57,14 +57,14 @@
    ```
 
    1. Edit `/etc/postfix/master.cf` and add the following to the **end** of the file:
-   ```diff
-   smtp-amavis     unix    -       -       -       -       2       smtp
+      ```diff
+      smtp-amavis     unix    -       -       -       -       2       smtp
            -o smtp_data_done_timeout=1200
            -o smtp_send_xforward_command=yes
            -o disable_dns_lookups=yes
            -o max_use=20
 
-   127.0.0.1:10025 inet    n       -       -       -       -       smtpd
+      127.0.0.1:10025 inet    n       -       -       -       -       smtpd
            -o content_filter=
            -o local_recipient_maps=
            -o relay_recipient_maps=
@@ -83,4 +83,4 @@
            -o smtpd_client_connection_count_limit=0
            -o smtpd_client_connection_rate_limit=0
            -o receive_override_options=no_header_body_checks,no_unknown_recipient_checks
-      ```
+         ```
