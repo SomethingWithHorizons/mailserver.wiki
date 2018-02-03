@@ -1,5 +1,5 @@
 <!-- GOAL ONE-LINER -->
-Install the majority of the packages required for the mail server to perform its task.
+Install the packages required for the mail server to perform its task.
 
 <!-- RATIONALE -->
 The mail server first and foremost requires an SMTP server to be able to send and receive e-mails. Second it needs a database to store and maintain domains users and their aliases. Finally it an IMAP server is required to provide user clients (Thunderbird,  Rainloop, etc.) access to the e-mails stored on the file-system of the server.
