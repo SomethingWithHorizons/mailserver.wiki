@@ -18,17 +18,21 @@ Configure Postfix to use Dovecot as its authorization mechanism.
 
 1. Edit `/etc/dovecot/conf.d/10-master.conf`:
    ```diff
-   service auth {
-   +   unix_listener /var/spool/postfix/private/auth {
-   +     mode = 0660
-   +     user = postfix
-   +     group = postfix
-   +   }
-   }
+     service auth {
+     ...
+
+     # Postfix smtp-auth
+     #unix_listener /var/spool/postfix/private/auth {
+     #  mode = 0666
+     #}
+   + unix_listener /var/spool/postfix/private/auth {
+   +   mode = 0660
+   +   user = postfix
+   +   group = postfix
+   + }
    ```
 
-2. Make Postfix use Dovecot for authentication
-
+2. Make Postfix use Dovecot for authentication:
    ```shell
    postconf smtpd_sasl_type=dovecot
    postconf smtpd_sasl_path=private/auth
@@ -36,7 +40,6 @@ Configure Postfix to use Dovecot as its authorization mechanism.
    ```
 
 3. Edit `/etc/postfix/master.cf`:
-
    ```diff
      #submission inet n       -       y       -       -       smtpd
      #  -o syslog_name=postfix/submission
