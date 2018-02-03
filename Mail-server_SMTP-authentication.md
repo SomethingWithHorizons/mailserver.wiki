@@ -27,3 +27,14 @@
        -o smtpd_client_restrictions=permit_sasl_authenticated,reject
        -o smtpd_recipient_restrictions=reject_non_fqdn_recipient,reject_unknown_recipient_domain,permit_sasl_authenticated,reject
       ```
+
+
+   ```diff
+   service auth {
+   +   unix_listener /var/spool/postfix/private/auth {
+   +     mode = 0660
+   +     user = postfix
+   +     group = postfix
+   +   }
+   }
+   ```
