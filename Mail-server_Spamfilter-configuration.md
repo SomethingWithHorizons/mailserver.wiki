@@ -53,5 +53,5 @@
 
 6. Tell Postfix to use amavis
    ```shell
-   postconf -e "content_filter = smtp-amavis:[127.0.0.1]:10024"
+   postconf content_filter = smtp-amavis:[127.0.0.1]:10024
    ```
