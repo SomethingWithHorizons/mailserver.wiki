@@ -61,7 +61,6 @@ Configure Postfix to use Dovecot as its authorization mechanism.
    +   -o smtpd_sasl_local_domain=$myhostname
    +   -o smtpd_client_restrictions=permit_sasl_authenticated,reject
    +   -o smtpd_recipient_restrictions=reject_non_fqdn_recipient,reject_unknown_recipient_domain,permit_sasl_authenticated,reject
-     #smtps     inet  n       -       y       -       -       smtpd
    ```
 
 3. Restart Dovecot and Postfix: 
