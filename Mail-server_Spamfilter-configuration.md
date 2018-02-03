@@ -83,4 +83,11 @@
            -o smtpd_client_connection_count_limit=0
            -o smtpd_client_connection_rate_limit=0
            -o receive_override_options=no_header_body_checks,no_unknown_recipient_checks
-         ```
+      ```
+   2. Also add the following two lines immediately below the "pickup" transport service in `/etc/postfix/master.cf`:
+      ```diff
+      pickup    unix  n       -       y       60      1       pickup
+      +  -o content_filter=
+      +  -o receive_override_options=no_header_body_checks
+      cleanup   unix  n       -       y       -       0       cleanup
+      ```
