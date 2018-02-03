@@ -46,3 +46,7 @@
    + @bypass_spam_checks_maps = (
    +    \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
    ```
+   ```shell
+   # restart amavis
+   service amavis restart
+   ```
