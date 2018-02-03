@@ -31,6 +31,8 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<MYSQL PASSWORD>');
    ```
    > `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such).
+   >
+   > :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
 
 4. Create the `domains` table:
    ```sql
@@ -57,7 +59,7 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
 
 6. Create the `aliases` table:
    ```sql
-   CREATE TABLE `aliases` (
+   CREATE TABLE `mailserver`.`aliases` (
      `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
      `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
      `source` VARCHAR(253) COLLATE utf8_unicode_ci NOT NULL,
@@ -68,3 +70,6 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
          ON DELETE CASCADE ON UPDATE CASCADE
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
+
+<!-- REFERENCES -->
+[1]:https://en.wikipedia.org/wiki/Alphanumeric
