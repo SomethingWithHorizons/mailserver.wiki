@@ -7,7 +7,7 @@
 
 1. [Mail server](Mail-server)
    1. [Package installation](Mail-server_Package-installation)
-   1. [Generate SSL certificates](Mail-server_Generate-SSL-certificates)
+   1. [SSL certificate configuration](Mail-server_SSL-certificate-configuration)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
    4. [Postfix-MySQL config](Mail-server_Postfix-MySQL-configuration)
