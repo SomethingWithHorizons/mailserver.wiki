@@ -25,8 +25,10 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    ``` 
 3. Create the user and authorize user for database access:
    ```sql
-   CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
+   CREATE USER 'mailadmin'@'localhost';
    GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
+
+   SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<MYSQL PASSWORD>');
    ```
    > `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such).
 
