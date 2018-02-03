@@ -3,6 +3,7 @@
 ```shell
 # TEST should be tested positive (expected output: 1)
 postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
+
 # TEST should be tested negative (no output expected)
 postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ```
@@ -11,6 +12,7 @@ postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
 ```shell
 # TEST should be tested positive (expected output: 1)
 postmap -q john.doe@example.org mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
+
 # TEST should be tested negative (no output expected)
 postmap -q john.doe@example.com mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 ```
@@ -19,6 +21,7 @@ postmap -q john.doe@example.com mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf
 ```shell
 # TEST should be tested positive (expected output: john.doe@example.org)
 postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf
+
 # TEST should be tested negative (no output expected)
 postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ```
@@ -27,6 +30,7 @@ postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-maps.cf
 ```shell
 # TEST should be tested positive (expected output: john.doe@example.org)
 postmap -q john.doe@example.org mysql:/etc/postfix/mysql-email2email.cf
+
 # TEST should be tested negative (no output expected)
 postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-email2email.cf
 ```
