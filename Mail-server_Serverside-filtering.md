@@ -39,4 +39,14 @@ Server side filtering with Sieve
    mkdir /etc/dovecot/sieve-after
    ```
 
+4. Create `/etc/dovecot/sieve-after/spam-to-folder.sieve`:
+
+   ```diff
+   + require ["fileinto","mailbox"];
+
+   + if header :contains ["X-Spam"] "Yes" {
+   +   fileinto :create "Junk";
+   +   stop;
+   + }
+   ```
 <!-- REFERENCES -->
