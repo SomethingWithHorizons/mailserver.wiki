@@ -49,4 +49,16 @@ Server side filtering with Sieve
    +   stop;
    + }
    ```
+
+5. Convert .sieve file to .svbin:
+
+   ```shell
+   sievec /etc/dovecot/sieve-after/spam-to-folder.sieve
+   ```
+
+6. Restart Dovecot service:
+
+   ```shell
+   service dovecot restart
+   ```
 <!-- REFERENCES -->
