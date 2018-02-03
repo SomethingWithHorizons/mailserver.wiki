@@ -16,6 +16,7 @@
    6. [Dovecot-storage config](Mail-server_Dovecot-storage-configuration)
       - [Testing](Mail-server_Dovecot-configuration_Testing)
    7. [SMTP authentication](Mail-server_SMTP-authentication)
+      - [Testing](Mail-server_SMTP-authentication_Testing)
    9. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
       - [Testing](Mail-server_Spamfilter-configuration_Testing)
    9. [Serverside filtering](Mail-server_Serverside-filtering)
