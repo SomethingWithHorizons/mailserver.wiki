@@ -28,6 +28,7 @@ Server side filtering with Sieve
      #sieve_after =
      #sieve_after2 =
      #sieve_after2 = (etc...)
+   + sieve_after = /etc/dovecot/sieve-after
    ```
 
 
