@@ -2,36 +2,35 @@
 Setup the MariaDB database and its table-structure.
 
 <!-- RATIONALE -->
-The database will be used by the SMTP server (Postfix) and IMAP server (Dovecot) to retrieve domain-, user-, and alias information from.
-
-<!-- NUANCE -->
-
-## Procedure
-<!-- NARRATIVE FORM -->
-Three tables are created: `domains`, `users`, `aliases`, the tables are created in relation to each other as depicted in the UML figure below: 
+The database will be used by the SMTP server (Postfix) and IMAP server (Dovecot) to retrieve domain-, user-, and alias information from. Three tables are created: `domains`, `users`, `aliases`, the tables are created in relation to each other as depicted in the UML figure below: 
 
 ![image](https://user-images.githubusercontent.com/6718345/35768447-302d2a70-08fc-11e8-855b-6360f7281d45.png)
 
 The created relations are not mandatory for Postfix or Dovecot, but to increase database maintainability. E.g. removing an entry from one table will automatically remove related entries from other tables. 
 
+<!-- NUANCE -->
+
+## Procedure
+<!-- NARRATIVE FORM -->
+
 <!-- STEP BY STEP -->
-1. Start the MySQL shell.
+1. Start the MySQL shell:
    ```shell
    mysql
    ```
 
-2. Create the database required.
+2. Create the database required:
    ```sql
    CREATE DATABASE `mailserver`;
    ``` 
-3. Create the user and authorize user for database access.
+3. Create the user and authorize user for database access:
    ```sql
    CREATE USER 'mailadmin'@'localhost' IDENTIFIED BY '<MYSQL PASSWORD>';
    GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
    ```
    > `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such).
 
-4. Create the `domains` table
+4. Create the `domains` table:
    ```sql
    CREATE TABLE `mailserver`.`domains` (
      `name` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL COMMENT 'The name of the domain you want to receive email for',
@@ -39,7 +38,7 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
-5. Create the `users` table
+5. Create the `users` table:
    ```sql
    CREATE TABLE `mailserver`.`users` (
      `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
@@ -54,7 +53,7 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
-6. Create the `aliases` table
+6. Create the `aliases` table:
    ```sql
    CREATE TABLE `aliases` (
      `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
