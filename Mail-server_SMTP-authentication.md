@@ -27,6 +27,7 @@ Configure Postfix to use Dovecot as its authorization mechanism.
 2. Edit `/etc/postfix/master.cf`:
 
 Add the following configuration settings below the line that starts with: `#submission`:
+
       ```
       submission inet n - - - - smtpd
        -o syslog_name=postfix/submission
