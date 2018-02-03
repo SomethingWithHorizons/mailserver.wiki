@@ -61,6 +61,12 @@ Tell Dovecot to use the SQL-stored passwords instead of system credentials: Togg
 
    `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][2].
 
+4. Restart Dovecot: 
+
+   ```shell
+   service dovecot restart
+   ```
+
 
 <!-- REFERENCES -->
 [1]:https://wiki2.dovecot.org/UserDatabase/Prefetch
