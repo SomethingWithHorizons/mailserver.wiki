@@ -12,7 +12,7 @@
       - [Example data import](Mail-server_Example-data-import)
    4. [Postfix-MySQL config](Mail-server_Postfix-MySQL-configuration)
       - [Testing](Mail-server_Postfix-configuration_Testing)
-   5. [Dovecot configuration](Mail-server_Dovecot-configuration)
+   5. [Dovecot-MySQL config](Mail-server_Dovecot-MySQL-configuration)
       - [Testing](Mail-server_Dovecot-configuration_Testing)
    6. [SMTP authentication](Mail-server_SMTP-authentication)
    7. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
