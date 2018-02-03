@@ -20,5 +20,15 @@ Server side filtering with Sieve
    +   mail_plugins = $mail_plugins sieve
      }
    ```
+2. Edit `/etc/dovecot/conf.d/90-sieve.conf`:
+   ```diff
+     # Identical to sieve_before, only the specified scripts are executed after the
+     # user's script (only when keep is still in effect!). Multiple script
+     # locations can be specified by appending an increasing number.
+     #sieve_after =
+     #sieve_after2 =
+     #sieve_after2 = (etc...)
+   ```
+
 
 <!-- REFERENCES -->
