@@ -1,6 +1,10 @@
+<!-- NOTES -->
+Beter dekkende term voor de essentie van deze procedure (postfix configuratie gebeurd overal / is niet de essentie)
+
+
 Adding information, required for Postfix to be able to communicate with MySQL, to configuration files.
 
-> :wrench: _Describe what we are doing here._ 
+
 
 ## Domain existence check
 ```shell
