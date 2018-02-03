@@ -2,10 +2,10 @@
 
 ```shell
 # TEST should be tested positive (expected output: 1)
-postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
+test 1 -eq `postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf` && echo PASSED || echo FAILED
 
 # TEST should be tested negative (no output expected)
-postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf
+test -z `postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf` && echo PASSED || echo FAILED
 ```
 
 ## User existence check
