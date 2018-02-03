@@ -1,7 +1,9 @@
 ```shell
 # Disable the nginx installed default vhost
 unlink /etc/nginx/sites-enabled/default
+```
 
+```shell
 cat << 'EOF' > /etc/nginx/sites-enabled/webmail
 server {
   listen 80 default_server;
