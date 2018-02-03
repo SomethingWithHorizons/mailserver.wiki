@@ -13,7 +13,7 @@
    4. [Postfix-MySQL config](Mail-server_Postfix-MySQL-configuration)
       - [Testing](Mail-server_Postfix-configuration_Testing)
    5. [Dovecot-MySQL config](Mail-server_Dovecot-MySQL-configuration)
-   6. [Dovecot storage config](Mail-server_Dovecot-storage-configuration)
+   6. [Dovecot-storage config](Mail-server_Dovecot-storage-configuration)
       - [Testing](Mail-server_Dovecot-configuration_Testing)
    7. [SMTP authentication](Mail-server_SMTP-authentication)
    8. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
