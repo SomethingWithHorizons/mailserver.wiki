@@ -38,3 +38,10 @@
    +   }
    }
    ```
+
+3. Restart Dovecot and Postfix: 
+
+   ```shell
+   service dovecot restart
+   service postfix restart
+   ```
