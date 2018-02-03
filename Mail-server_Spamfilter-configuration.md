@@ -33,3 +33,16 @@
       ```shell   
       echo "test" | spamassassin -D pyzor 2>&1 
       ```
+
+5. Activate spam and antivirus detection in Amavis by editing `/etc/amavis/conf.d/15-content_filter_mode`:
+   ```diff
+   - #@bypass_virus_checks_maps = (
+   - #   \%bypass_virus_checks, \@bypass_virus_checks_acl, \$bypass_virus_checks_re);
+   + @bypass_virus_checks_maps = (
+   +    \%bypass_virus_checks, \@bypass_virus_checks_acl, \$bypass_virus_checks_re);
+
+   - #@bypass_spam_checks_maps = (
+   - #   \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
+   + @bypass_spam_checks_maps = (
+   +    \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
+   ```
