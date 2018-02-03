@@ -40,4 +40,4 @@
    - Setting up fail2ban
    - Client configuration
      1. [Mutt](Extras_client-configuration_Mutt)
-     2. [Thunder bird]()
+     2. Thunderbird
