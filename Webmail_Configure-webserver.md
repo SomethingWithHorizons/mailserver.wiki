@@ -10,7 +10,7 @@ Nginx requires specific settings to match Rainloop's way of working.
 
 ## Procedure
 <!-- NARRATIVE FORM -->
-Have Nginx not refer to the default "It works" directory / page. Provide Nginx with a configuration file to: have it listen on port 80 for all addresses, set the root for the hosted files looking for index or index.php files, make it look in specific places and return a 404 message if unsuccessful, and have PHP deal with the .php scripts found:
+Have Nginx not refer to the default "It works" directory / page. Provide Nginx with a configuration file to: have it listen on port 80 for all addresses, set the root for the hosted files looking for index or index.php files, make it look in specific places and return a 404 message if unsuccessful, and have PHP deal with the .php scripts found.
 
 <!-- STEP BY STEP -->
 
