@@ -40,7 +40,7 @@ Since this guide uses containerization, the procedure below includes an optional
 
    # Configure /etc/hosts file to resolve our test domain names to our mail server
    echo "<MAIL SERVER IP>     example.org" >> /etc/hosts
-   echo "<MAIL SERVER IP>     unknowndomain.org >> /etc/hosts
+   echo "<MAIL SERVER IP>     unknowndomain.org" >> /etc/hosts
    ```
 
    `<MAIL SERVER IP>` needs to be replaced with the local IP address of the **mail server** that we are about to test!
@@ -90,6 +90,16 @@ Since this guide uses containerization, the procedure below includes an optional
    ```mysql
    INSERT INTO `mailserver`.`aliases` (`domain`, `source`, `destination`) VALUES ('example.org', '@example.org', 'jack.doe@example.org');
    ```
+   > :information_source: _This step is not mandatory, but can prevent confusion when repeating any of the tests in this guide at a later stage._
+
+7. **On the mail server**, remove the entries added earlier in `/etc/hosts`:
+
+   ```diff
+   ...
+   - <MAIL SERVER IP>     example.org
+   - <MAIL SERVER IP>     unknowndomain.org
+   ``` 
+
    > :information_source: _This step is not mandatory, but can prevent confusion when repeating any of the tests in this guide at a later stage._
 
 <!-- REFERENCES -->
