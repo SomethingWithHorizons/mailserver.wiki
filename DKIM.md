@@ -31,7 +31,24 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      Socket                  local:/var/run/opendkim/opendkim.sock
    ```
 
-3. Generate DKIM key:
+3. Create the following files:
+   ```shell
+   mkdir -p /etc/opendkim
+   touch /etc/opendkim/KeyTable /etc/opendkim/SigningTable
+   ```
+
+4. Tell postfix to use opendkim: 
+   ```shell
+   postconf -e "milter_protocol = 2"
+   postconf -e "milter_default_action = accept"
+   postconf -e "smtpd_milters = inet:localhost:8892"
+   postconf -e "non_smtpd_milters = inet:localhost:8892"
+   
+   # restart postfix
+   service postfix restart
+   ```
+
+5. Generate DKIM key (this step can be repeated for every domain you own):
    ```shell
    # create storage location of keys
    mkdir -p /etc/opendkim/keys/example.org
@@ -44,19 +61,15 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    chown opendkim:opendkim mail.private
    ```
 
-4. Create mapping within `/etc/opendkim/KeyTable`: 
+6. Append mapping information within `/etc/opendkim/KeyTable`: 
    ```diff
    + mail._domainkey.example.org example.org:mail:/etc/opendkim/keys/example.org/mail.private
    ```
 
-5. Create signing table within `/etc/opendkim/SigningTable`:
+7. Append signing information within `/etc/opendkim/SigningTable`:
     ```diff
    + *@example.org mail._domainkey.example.org
    ```
 
-6. Tell postfix to use opendkim: 
-   ```shell
-   postconf -e "milter_protocol = 2"
-   postconf -e "milter_default_action = accept"
-   postconf -e "smtpd_milters = inet:localhost:8892"
-   postconf -e "non_smtpd_milters = inet:localhost:8892"
+6. Configure DNS:
+   
