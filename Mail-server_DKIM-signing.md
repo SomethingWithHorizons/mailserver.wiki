@@ -88,6 +88,6 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
 
    | Domain          | Type | Content               |
    | ----------------|:----:| ---------------------:|
-   | mail._domainkey | TXT  | v=DKIM1; h=sha256; k=rsa; s=email; p=MIICIjANBgkqhkiG9w0BAQEFAAOCA... |
+   | mail._domainkey | TXT  | v=DKIM1; h=sha256; k=rsa; s=email; p=MIICIjANB... |
 
    :information_source: Copy the the text between `( )` of `/etc/opendkim/keys/example.org/mail.txt`. Remove all `"` and whitespaces/linebreaks.
