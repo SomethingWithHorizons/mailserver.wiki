@@ -33,4 +33,8 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```diff
    + mail._domainkey.example.org example.org:mail:/etc/opendkim/keys/example.org/mail.private
    ```
- 
+
+5. Create signing table within `/etc/opendkim/SigningTable`:
+    ```diff
+   + *@example.org mail._domainkey.example.org
+   ```
