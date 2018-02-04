@@ -4,3 +4,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```shell
    apt install opendkim opendkim-tools
    ```
+
+2. Edit `/etc/opendkim.conf`:
+   ```diff
+   ```
