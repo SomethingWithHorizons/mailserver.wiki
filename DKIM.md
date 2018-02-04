@@ -30,7 +30,6 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      #
    - #Socket                  inet:8892@localhost
    + Socket                  inet:8892@localhost
-     Socket                  local:/var/run/opendkim/opendkim.sock
    ```
 
 3. Create the following files:
