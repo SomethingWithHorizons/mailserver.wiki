@@ -7,8 +7,13 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
 
 2. Generate DKIM key:
    ```shell
+   # create storage location of keys
    mkdir -p /etc/opendkim/keys/example.org
    cd /etc/opendkim/keys/example.org
 
+   # generate the actual key
    opendkim-genkey --restrict --bits=4096 --selector=mail --domain=example.org
+
+   # restrict private key to opendkim user/group
+   chown opendkim:opendkim mail.private
    ```
