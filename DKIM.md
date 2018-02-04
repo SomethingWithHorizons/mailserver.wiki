@@ -7,6 +7,14 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
 
 2. Edit `/etc/opendkim.conf`:
    ```diff
+     # Sign for example.com with key in /etc/dkimkeys/dkim.key using
+     # selector '2007' (e.g. 2007._domainkey.example.com)
+     #Domain                 example.com
+     #KeyFile                /etc/dkimkeys/dkim.key
+     #Selector               2007
+   + KeyTable                refile:/etc/opendkim/KeyTable
+   + SigningTable            refile:/etc/opendkim/SigningTable
+ 
      # Socket smtp://localhost
      #
      # ##  Socket socketspec
@@ -21,14 +29,6 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      #Socket                  inet:8892@localhost
      Socket                  local:/var/run/opendkim/opendkim.sock
    + Socket inet:8892@localhost
-
-     # Sign for example.com with key in /etc/dkimkeys/dkim.key using
-     # selector '2007' (e.g. 2007._domainkey.example.com)
-     #Domain                 example.com
-     #KeyFile                /etc/dkimkeys/dkim.key
-     #Selector               2007
-   + KeyTable                refile:/etc/opendkim/KeyTable
-   + SigningTable            refile:/etc/opendkim/SigningTable
    ```
 
 3. Generate DKIM key:
