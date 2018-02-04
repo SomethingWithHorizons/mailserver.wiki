@@ -12,7 +12,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 ## Procedure
 <!-- NARRATIVE FORM -->
 
-  <!-- describe the function of the various packages in the whole system -->
+  <!-- Describe the function of each packages within the whole system -->
 
 <!-- STEP BY STEP -->
 ## GNU/Linux (Debian Stretch)
