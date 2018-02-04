@@ -92,7 +92,7 @@ Since this guide uses containerization, the procedure below includes an optional
    ```
    > :information_source: _This step is not mandatory, but can prevent confusion when repeating any of the tests in this guide at a later stage._
 
-7. **On the mail server**, remove the entries added earlier in `/etc/hosts`:
+7. **On the test server**, remove the entries added earlier in `/etc/hosts`:
 
    ```diff
    ...
