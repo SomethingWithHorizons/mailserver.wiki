@@ -76,7 +76,7 @@ Since this guide uses containerization, the procedure below includes an optional
    swaks --to unknownuser@example.org --from invalid@user.test | grep "550 5.1.1 <catchall@example.org>: Recipient address rejected: User unknown in virtual mailbox table" && echo "PASSED" || echo "FAILED"
    ```
 
-5. **On the mail server**, check the mail.log for correct processing of aliases
+5. **On the mail server**, check the mail.log for correct processing of aliases:
 
    ```shell
    # Check to see whether the catch-all example is correctly redirected - PASSED reflects correct operation
@@ -86,7 +86,7 @@ Since this guide uses containerization, the procedure below includes an optional
    cat mail.log | grep "to=<john.doe@example.org>, orig_to=<jane.doe@example.org>" && echo "PASSED" || echo "FAILED"
    ```
 
-6. **On the mail server**, restore the catch-all entry
+6. **On the mail server**, restore the catch-all entry:
    ```mysql
    INSERT INTO `mailserver`.`aliases` (`domain`, `source`, `destination`) VALUES ('example.org', '@example.org', 'jack.doe@example.org');
    ```
