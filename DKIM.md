@@ -7,6 +7,21 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
 
 2. Edit `/etc/opendkim.conf`:
    ```diff
+     # Socket smtp://localhost
+     #
+     # ##  Socket socketspec
+     # ##
+     # ##  Names the socket where this filter should listen for milter connections
+     # ##  from the MTA.  Required.  Should be in one of these forms:
+     # ##
+     # ##  inet:port@address           to listen on a specific interface
+     # ##  inet:port                   to listen on all interfaces
+     # ##  local:/path/to/socket       to listen on a UNIX domain socket
+     #
+     #Socket                  inet:8892@localhost
+     Socket                  local:/var/run/opendkim/opendkim.sock
+   + Socket inet:8892@localhost
+
      # Sign for example.com with key in /etc/dkimkeys/dkim.key using
      # selector '2007' (e.g. 2007._domainkey.example.com)
      #Domain                 example.com
