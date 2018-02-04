@@ -72,7 +72,9 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
 
 6. Configure DNS:
-
+   | Domain          | Type | Content               |
+   | ----------------|:----:| ---------------------:|
+   | mail._domainkey | TXT  | 10 mail               |
 
 
 7. Restart OpenDKIM:
