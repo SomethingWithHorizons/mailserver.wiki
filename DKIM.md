@@ -78,14 +78,13 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    + *@example.org mail._domainkey.example.org
    ```
 
-6. Configure DNS:
+8. Restart OpenDKIM:
+   ```shell
+   service opendkim restart
+   ```
+
+9. Configure DNS:
 
    | Domain          | Type | Content               |
    | ----------------|:----:| ---------------------:|
    | mail._domainkey | TXT  | 10 mail               |
-
-
-7. Restart OpenDKIM:
-   ```shell
-   service opendkim restar
-   ```
