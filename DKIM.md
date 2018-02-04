@@ -1,11 +1,13 @@
 DKIM is an Internet Standard that enables a person or organisation to associate a domain name with an email message. This, in effect, serves as a method of claiming responsibility for a message. At its core, DKIM is powered by asymmetric cryptography. The sender's Mail Transfer Agent (MTA) signs every outgoing message with a private key. The recipient retrieves the public key from the sender's DNS records and verifies if the message body and some of the header fields were not altered since the message signing took place.
 
 1. Install OpenDKIM + Tools:
+
    ```shell
    apt install opendkim opendkim-tools
    ```
 
 2. Edit `/etc/opendkim.conf`:
+
    ```diff
      # Sign for example.com with key in /etc/dkimkeys/dkim.key using
      # selector '2007' (e.g. 2007._domainkey.example.com)
@@ -32,12 +34,14 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
 
 3. Create the following files:
+
    ```shell
    mkdir -p /etc/opendkim
    touch /etc/opendkim/KeyTable /etc/opendkim/SigningTable
    ```
 
 4. Tell postfix to use opendkim: 
+
    ```shell
    postconf -e "milter_protocol = 2"
    postconf -e "milter_default_action = accept"
@@ -49,6 +53,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
 
 5. Generate DKIM key (this step can be repeated for every domain you own):
+
    ```shell
    # create storage location of keys
    mkdir -p /etc/opendkim/keys/example.org
@@ -62,16 +67,19 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
 
 6. Append mapping information within `/etc/opendkim/KeyTable`: 
+
    ```diff
    + mail._domainkey.example.org example.org:mail:/etc/opendkim/keys/example.org/mail.private
    ```
 
 7. Append signing information within `/etc/opendkim/SigningTable`:
+
     ```diff
    + *@example.org mail._domainkey.example.org
    ```
 
 6. Configure DNS:
+
    | Domain          | Type | Content               |
    | ----------------|:----:| ---------------------:|
    | mail._domainkey | TXT  | 10 mail               |
