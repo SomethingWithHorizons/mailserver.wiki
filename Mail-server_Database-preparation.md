@@ -19,7 +19,7 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    mysql
    ```
 
-2. Create the database required:
+2. Create the database:
    ```sql
    CREATE DATABASE `mailserver`;
    ``` 
