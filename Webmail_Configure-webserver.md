@@ -42,7 +42,7 @@ Have Nginx not refer to the default "It works" directory / page. Provide Nginx w
    }
    EOF
    ```
-3. Restart Nginx
+3. Restart Nginx:
    ```shell
    service nginx restart
    ```
