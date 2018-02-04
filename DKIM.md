@@ -5,6 +5,17 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    apt install opendkim opendkim-tools
    ```
 
+2. Edit `/etc/opendkim.conf`:
+   ```diff
+     # Sign for example.com with key in /etc/dkimkeys/dkim.key using
+     # selector '2007' (e.g. 2007._domainkey.example.com)
+     #Domain                 example.com
+     #KeyFile                /etc/dkimkeys/dkim.key
+     #Selector               2007
+   + KeyTable                refile:/etc/opendkim/KeyTable
+   + SigningTable            refile:/etc/opendkim/SigningTable
+   ```
+
 2. Generate DKIM key:
    ```shell
    # create storage location of keys
