@@ -26,9 +26,9 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      # ##  inet:port                   to listen on all interfaces
      # ##  local:/path/to/socket       to listen on a UNIX domain socket
      #
-     #Socket                  inet:8892@localhost
-     Socket                  local:/var/run/opendkim/opendkim.sock
+   - #Socket                  inet:8892@localhost
    + Socket                  inet:8892@localhost
+     Socket                  local:/var/run/opendkim/opendkim.sock
    ```
 
 3. Generate DKIM key:
@@ -53,3 +53,10 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
     ```diff
    + *@example.org mail._domainkey.example.org
    ```
+
+6. Tell postfix to use opendkim: 
+   ```shell
+   postconf -e "milter_protocol = 2"
+   postconf -e "milter_default_action = accept"
+   postconf -e "smtpd_milters = inet:localhost:8892"
+   postconf -e "non_smtpd_milters = inet:localhost:8892"
