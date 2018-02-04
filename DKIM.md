@@ -20,5 +20,9 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
 3. Generate DKIM key:
    ```shell
+   # Create and enter random generated tmp directory
+   cd $(mktemp -d)
+  
+   # Generate key
    opendkim-genkey --bits=4096 --selector=mail --domain=example.org --restrict
    ```
