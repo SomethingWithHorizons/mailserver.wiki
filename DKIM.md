@@ -5,6 +5,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    apt install opendkim opendkim-tools
    ```
 
-2. Edit `/etc/opendkim.conf`:
-   ```diff
+2. Add extra `dkim` table to MySQL:
+   ```sql
+
    ```
