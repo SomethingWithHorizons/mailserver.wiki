@@ -5,11 +5,12 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    apt install opendkim opendkim-tools
    ```
 
-2. Generate DKIM key:
+2. Create directoy `mkdir /etc/opendkim/keys`
    ```shell
-   # Create and enter random generated tmp directory
-   cd `mktemp -d`
-  
-   # Generate key
+   mkdir -p /etc/opendkim/keys
+   ```
+
+3. Generate DKIM key:
+   ```shell
    opendkim-genkey --bits=4096 --selector=mail --domain=example.org --restrict
    ```
