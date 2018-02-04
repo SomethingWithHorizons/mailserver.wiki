@@ -15,7 +15,6 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
   <!-- Describe the function of each packages within the whole system -->
 
 <!-- STEP BY STEP -->
-## GNU/Linux (Debian Stretch)
 ```shell
 # Install tooling
 apt install -y rsyslog gnupg wget swaks openssl
