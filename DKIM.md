@@ -18,3 +18,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
          ON DELETE CASCADE ON UPDATE CASCADE
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
+3. Generate DKIM key:
+   ```shell
+   opendkim-genkey --bits=4096 --selector=mail --domain=example.org --restrict
+   ```
