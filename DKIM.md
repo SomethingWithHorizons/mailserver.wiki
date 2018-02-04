@@ -72,4 +72,10 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
 
 6. Configure DNS:
-   
+
+
+
+7. Restart OpenDKIM:
+   ```shell
+   service opendkim restar
+   ```
