@@ -16,7 +16,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    + SigningTable            refile:/etc/opendkim/SigningTable
    ```
 
-2. Generate DKIM key:
+3. Generate DKIM key:
    ```shell
    # create storage location of keys
    mkdir -p /etc/opendkim/keys/example.org
@@ -28,3 +28,9 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    # restrict private key to opendkim user/group
    chown opendkim:opendkim mail.private
    ```
+
+4. Create mapping within `/etc/opendkim/KeyTable`: 
+   ```diff
+   + mail._domainkey.example.org example.org:mail:/etc/opendkim/keys/example.org/mail.private
+   ```
+ 
