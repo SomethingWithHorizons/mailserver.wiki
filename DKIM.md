@@ -28,7 +28,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      #
      #Socket                  inet:8892@localhost
      Socket                  local:/var/run/opendkim/opendkim.sock
-   + Socket inet:8892@localhost
+   + Socket                  inet:8892@localhost
    ```
 
 3. Generate DKIM key:
