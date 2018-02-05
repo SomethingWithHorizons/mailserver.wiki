@@ -7,7 +7,6 @@
 ***
 
 1. [Mail server](Mail-server)
-   1. [Functional overview](Mail-server_Functional-overview)
    1. [Package installation](Mail-server_Package-installation)
    1. [SSL certificate config](Mail-server_SSL-certificate-configuration)
    2. [Database preparation](Mail-server_Database-preparation)
