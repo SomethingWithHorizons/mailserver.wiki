@@ -15,10 +15,10 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 ## Procedure
 <!-- NARRATIVE FORM -->
 <!-- STEP BY STEP -->
-0. Clear the mail related log files
+0. Clear the mail related log files (prevents false positive test results later):
 
    ```shell
-   # Clear the mail related log files (prevents false positive test results later)
+   # Clear the mail related log files
    echo " " > /var/log/mail.log
    echo " " > /var/log/mail.err
    echo " " > /var/log/mail.info
