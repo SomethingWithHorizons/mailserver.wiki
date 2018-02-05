@@ -17,7 +17,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 <!-- STEP BY STEP -->
 ```shell
 # Install tooling
-apt install -y rsyslog gnupg wget swaks openssl
+apt install -y rsyslog wget
 
 # Install the SMTP server and its "extensions"
 DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
