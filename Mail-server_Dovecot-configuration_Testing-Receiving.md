@@ -15,7 +15,7 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 ## Procedure
 <!-- NARRATIVE FORM -->
 <!-- STEP BY STEP -->
-0. Clear the mail related log files (prevents false positive test results later):
+0. Clear the mail related log files to prevent possible false positive test results later:
 
    ```shell
    # Clear the mail related log files
@@ -46,11 +46,11 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 2. Check the mail.log whether the aliases correctly got processed:
 
    ```shell
-   # Check to see whether the catch-all example is correctly redirected - PASSED reflects correct operation
-   grep "to=<jack.doe@example.org>, orig_to=<catchall@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
-
-   # Check if the specific alias example is correctly redirected - PASSED reflects correct operation
+   # Test whether specific aliasses correctly got resolved (in step 1)
    grep "to=<john.doe@example.org>, orig_to=<jane.doe@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
+
+   # Test whether known catch-all aliases correctly got resolved (in step 1)
+   grep "to=<jack.doe@example.org>, orig_to=<catchall@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
    ```
 
 
