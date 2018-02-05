@@ -6,7 +6,7 @@
 Verify whether dovecot has been correctly configured for retrieving mail.
 
 <!-- RATIONALE -->
-After configuring dovecot, the mail server should be capable of receiving e-mails. In order to verify the configuration, `swaks` is used to mimic an external SMTP server sending an email _towards the mail server under test_. By mimicking an external SMTP server, a variety of happy flow and error flow scenarios can be explicitly tested.
+After configuring dovecot, the mail server should be capable of receiving e-mails. In order to verify the configuration, [swaks][2] is used to mimic an external SMTP server sending an email _towards the mail server under test_. By mimicking an external SMTP server, a variety of happy flow and error flow scenarios can be explicitly tested.
 
 
 <!-- NUANCE -->
@@ -73,3 +73,4 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
 <!-- REFERENCES -->
 [1]:Mail-server_Example-data-import
+[2]:
