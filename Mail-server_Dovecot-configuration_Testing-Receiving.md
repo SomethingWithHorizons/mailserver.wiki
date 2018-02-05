@@ -22,10 +22,10 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
    # Test whether e-mails to a known-user/unknown-domain combination get rejected
    swaks --to john.doe@unknowndomain.org --from user@domain.test --server <MAIL SERVER IP> | grep "454 4.7.1 <john.doe@unknowndomain.org>: Relay access denied" && echo "PASSED" || echo "FAILED"
 
-   # Test whether e-mails addressed to a known, specific, alias gets accepted
+   # Test whether e-mails addressed to a known, specific, alias get accepted
    swaks --to jane.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "5250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
 
-   # Test whether e-mails to a known, specific, catchall alias
+   # Test whether e-mails to a known, specific, catchall alias get accepted
    swaks --to catchall@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "5250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
 
    # Send a test e-mail to a known user for a known domain - PASSED reflects correct operation
