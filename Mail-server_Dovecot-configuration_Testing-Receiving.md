@@ -53,10 +53,9 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
    grep "to=<jack.doe@example.org>, orig_to=<catchall@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
    ```
 
-3. Remove the catch-all alias from the MySQL database:
-
-4. Execute the following SMTP protocol test: 
-   ```mysql
+3. Execute the following SMTP protocol test: 
+   ```mysql 
+   -- Remove the catch-all alias from the MySQL database:
    DELETE FROM aliases WHERE source='@example.org';
    ```
 
