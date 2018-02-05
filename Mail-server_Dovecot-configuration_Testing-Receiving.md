@@ -36,7 +36,7 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
    ```
 
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
-   > :warning: **WARNING**: Don't use localhost (127.0.0.1), as this changes the way the mail server will respond!
+   > :warning: **WARNING**: Don't use localhost (127.0.0.1), as this changes the server feedback!
 
 2. Check the mail.log for correct processing of aliases:
 
@@ -63,7 +63,7 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
    ```
 
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
-   > :warning: **WARNING**: Don't use localhost (127.0.0.1), as this changes the way the mail server will respond!
+   > :warning: **WARNING**: Don't use localhost (127.0.0.1), as this changes the server feedback!
 
 5. Restore the catch-all entry:
 
