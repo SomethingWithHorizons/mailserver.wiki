@@ -19,6 +19,9 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 1. Execute the following SMTP protocol tests (`PASSED` reflects correct operation):
 
    ```shell
+   # Test whether e-mails to a known user / known domain combination gets accepted
+   swaks --to john.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+
    # Test whether e-mails to a known user/unknown domain combination get rejected
    swaks --to john.doe@unknowndomain.org --from user@domain.test --server <MAIL SERVER IP> | grep "454 4.7.1 <john.doe@unknowndomain.org>: Relay access denied" && echo "PASSED" || echo "FAILED"
 
@@ -27,9 +30,6 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
    # Test whether e-mails to a known, catchall alias get accepted
    swaks --to catchall@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
-
-   # Test whether e-mails to a known user / known domain combination gets accepted
-   swaks --to john.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
    ```
 
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
