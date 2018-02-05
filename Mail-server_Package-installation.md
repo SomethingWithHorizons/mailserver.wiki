@@ -16,9 +16,6 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 
 <!-- STEP BY STEP -->
 ```shell
-# Install wget to to download files from HTTP(s) websites
-apt install -y wget
-
 # Install openssl for generating self-signed certificate
 apt install -y openssl
 
