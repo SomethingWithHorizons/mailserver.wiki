@@ -15,6 +15,14 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 ## Procedure
 <!-- NARRATIVE FORM -->
 <!-- STEP BY STEP -->
+0. Clear the mail related log files
+
+   ```shell
+   # Clear the mail related log files (prevents false positive test results later)
+   echo " " > /var/log/mail.log
+   echo " " > /var/log/mail.err
+   echo " " > /var/log/mail.info
+   ```
 
 1. Execute the following SMTP protocol tests (`PASSED` reflects correct operation):
 
