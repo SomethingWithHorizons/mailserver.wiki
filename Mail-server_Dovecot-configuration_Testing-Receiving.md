@@ -6,7 +6,7 @@
 Verify whether dovecot has been correctly configured for retrieving mail.
 
 <!-- RATIONALE -->
-After configuring dovecot, the mail server should be capable of receiving e-mails. In order to verify the configuration, [swaks][2] is used to mimic an external SMTP server sending an email _towards the mail server under test_. By mimicking an external SMTP server, a variety of happy flow and error flow scenarios can be explicitly tested.
+After configuring dovecot, the mail server should be capable of receiving e-mails. In order to verify the configuration, [swaks][2] is used to mimic an external SMTP server by sending emails. By mimicking an external SMTP server, a variety of happy flow and error flow scenarios can be explicitly tested.
 
 
 <!-- NUANCE -->
@@ -16,23 +16,23 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 <!-- NARRATIVE FORM -->
 <!-- STEP BY STEP -->
 
-1. Execute the following SMTP protocol tests:
+1. Execute the following SMTP protocol tests (PASSED reflects correct operation):
 
    ```shell
-   # Send a test e-mail to a known user for an unknown domain - PASSED reflects correct operation
-   swaks --to john.doe@unknowndomain.org --from invalid@domain.test --server <MAIL SERVER IP> | grep "454 4.7.1 <john.doe@unknowndomain.org>: Relay access denied" && echo "PASSED" || echo "FAILED"
+   # Test whether an e-mail to a known-user/unknown-domain combination gets rejected
+   swaks --to john.doe@unknowndomain.org --from user@domain.test --server <MAIL SERVER IP> | grep "454 4.7.1 <john.doe@unknowndomain.org>: Relay access denied" && echo "PASSED" || echo "FAILED"
 
-   # Send a test e-mail that is addressed to a specific alias - PASSED reflects correct operation
-   swaks --to jane.doe@example.org --from valid@alias.test --server <MAIL SERVER IP> | grep "5250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+   # Test whether an e-mail that is addressed to a known and specific alias gets accepted - PASSED reflects correct operation
+   swaks --to jane.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "5250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
 
    # Send a test e-mail that will be resolved by the catchall - PASSED reflects correct operation
-   swaks --to catchall@example.org --from valid@catchall.test --server <MAIL SERVER IP> | grep "5250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+   swaks --to catchall@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "5250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
 
    # Send a test e-mail to a known user for a known domain - PASSED reflects correct operation
-   swaks --to john.doe@example.org --from valid@useranddomain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+   swaks --to john.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
 
    # Send a test e-mail to a valid alias for a known domain - PASSED reflects correct operation
-   swaks --to jane.doe@example.org --from valid@alias.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+   swaks --to jane.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
    ```
 
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
