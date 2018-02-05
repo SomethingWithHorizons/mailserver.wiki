@@ -1,9 +1,10 @@
+[Mailserver][1]: Subsystem consists of the following functional components:
+
 ![Mailserver overview image Sm0k0ut](http://www.techcentral.ie/wp-content/uploads/2014/05/open_source_logo_web.jpg)
 
-[Mailserver][1]: Subsystem consists of the following functional components:
-  - [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers electronic mail.
-  - [Dovecot][3]: Free and open-source IMAP and POP3 server for Linux/UNIX-like systems, written primarily with security in mind.
-  - [MariaDB][4]: <!-- explanation here -->
+- [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers electronic mail.
+- [Dovecot][3]: Free and open-source IMAP and POP3 server for Linux/UNIX-like systems, written primarily with security in mind.
+- [MariaDB][4]: <!-- explanation here -->
 
 <!-- REFERENCES -->
 [1]:https://en.wikipedia.org/wiki/Email#Servers_and_client_applications
