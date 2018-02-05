@@ -46,20 +46,19 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 2. Check the mail.log whether the aliases correctly got processed:
 
    ```shell
-   # Test whether the known, specific, alias correctly got resolved (in step 1)
+   # Test whether the known, specific, alias correctly got resolved (during step 1 execution)
    grep "to=<john.doe@example.org>, orig_to=<jane.doe@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
 
-   # Test whether the known catch-all alias correctly got resolved (in step 1)
+   # Test whether the known catch-all alias correctly got resolved (during step 1 execution)
    grep "to=<jack.doe@example.org>, orig_to=<catchall@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
    ```
 
-3. Remove the catch-all from the MySQL database:
+3. Remove the catch-all alias from the MySQL database:
 
+4. Execute the following SMTP protocol test: 
    ```mysql
    DELETE FROM aliases WHERE source='@example.org';
    ```
-
-4. Execute the following SMTP protocol test: 
 
    ```shell
    # Send a test mail to an unknown user on a valid domain - PASSED reflects correct operation
