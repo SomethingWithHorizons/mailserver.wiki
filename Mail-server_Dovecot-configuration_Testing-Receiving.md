@@ -28,16 +28,16 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
    ```shell
    # Test whether e-mails to a known user / known domain combination gets accepted
-   swaks --to john.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+   swaks --to john.doe@example.org --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
 
    # Test whether e-mails to a known user/unknown domain combination get rejected
-   swaks --to john.doe@unknowndomain.org --from user@domain.test --server <MAIL SERVER IP> | grep "454 4.7.1 <john.doe@unknowndomain.org>: Relay access denied" && echo "PASSED" || echo "FAILED"
+   swaks --to john.doe@unknowndomain.org --server <MAIL SERVER IP> | grep "454 4.7.1 <john.doe@unknowndomain.org>: Relay access denied" && echo "PASSED" || echo "FAILED"
 
    # Test whether e-mails addressed to a known, specific, alias get accepted
-   swaks --to jane.doe@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+   swaks --to jane.doe@example.org --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
 
    # Test whether e-mails to a known, catchall alias get accepted
-   swaks --to catchall@example.org --from user@domain.test --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
+   swaks --to catchall@example.org --server <MAIL SERVER IP> | grep "250 2.0.0 Ok: queued as" && echo "PASSED" || echo "FAILED"
    ```
 
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
@@ -53,23 +53,23 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
    grep "to=<jack.doe@example.org>, orig_to=<catchall@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
    ```
 
-3. Execute the following SMTP protocol test: 
+3. Cover the remaining SMTP protocol test scenario, that can not be executed having a catch all alias active:
+
    ```mysql 
-   -- Remove the catch-all alias from the MySQL database:
+   -- Remove the catch-all alias from the MySQL database
    DELETE FROM aliases WHERE source='@example.org';
    ```
 
    ```shell
-   # Send a test mail to an unknown user on a valid domain - PASSED reflects correct operation
-   swaks --to unknownuser@example.org --from invalid@user.test --server <MAIL SERVER IP> | grep "550 5.1.1 <catchall@example.org>: Recipient address rejected: User unknown in virtual mailbox table" && echo "PASSED" || echo "FAILED"
+   # Test whether e-mails to an unknown user/known domain get rejected
+   swaks --to unknownuser@example.org --server <MAIL SERVER IP> | grep "550 5.1.1 <catchall@example.org>: Recipient address rejected: User unknown in virtual mailbox table" && echo "PASSED" || echo "FAILED"
    ```
 
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
    > :warning: **WARNING**: Don't use localhost (127.0.0.1), as this changes the server feedback!
 
-5. Restore the catch-all entry:
-
    ```mysql
+   -- Restore the catch-all entry:
    INSERT INTO `mailserver`.`aliases` (`domain`, `source`, `destination`) VALUES ('example.org', '@example.org', 'jack.doe@example.org');
    ```
 
