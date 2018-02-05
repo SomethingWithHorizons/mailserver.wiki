@@ -20,7 +20,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 apt install -y wget
 
 # Install openssl for generating self-signed certificate
-apt install openssl
+apt install -y openssl
 
 # Install the SMTP server and its "extensions"
 DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
