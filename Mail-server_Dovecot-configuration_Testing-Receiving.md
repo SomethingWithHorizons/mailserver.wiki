@@ -39,10 +39,10 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
    ```shell
    # Check to see whether the catch-all example is correctly redirected - PASSED reflects correct operation
-   cat mail.log | grep "to=<jack.doe@example.org>, orig_to=<catchall@example.org>" && echo "PASSED" || echo "FAILED"
+   grep "to=<jack.doe@example.org>, orig_to=<catchall@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
 
    # Check if the specific alias example is correctly redirected - PASSED reflects correct operation
-   cat mail.log | grep "to=<john.doe@example.org>, orig_to=<jane.doe@example.org>" && echo "PASSED" || echo "FAILED"
+   grep "to=<john.doe@example.org>, orig_to=<jane.doe@example.org>" /var/log/mail.log && echo "PASSED" || echo "FAILED"
    ```
 
 
