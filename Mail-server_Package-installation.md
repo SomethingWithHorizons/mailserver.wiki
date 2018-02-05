@@ -16,8 +16,11 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 
 <!-- STEP BY STEP -->
 ```shell
-# Install tooling
-apt install -y wget openssl
+# Install wget to to download files from HTTP(s) websites
+apt install -y wget
+
+# Install openssl for generating self-signed certificate
+apt install openssl
 
 # Install the SMTP server and its "extensions"
 DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
