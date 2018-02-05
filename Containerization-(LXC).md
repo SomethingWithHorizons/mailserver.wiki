@@ -22,7 +22,7 @@ lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname
 lxc-start -n mailserver
 
 # Update / install dbus and set hostname accordingly
-lxc-attach -n mailserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
+lxc-attach -n mailserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
 lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
 ```
 ```shell
@@ -31,7 +31,7 @@ lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -
 lxc-start -n webmail
 
 # Update / install dbus and set hostname accordingly
-lxc-attach -n webmail -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
+lxc-attach -n webmail -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
 lxc-attach -n webmail -- hostnamectl set-hostname webmail
 ```
 ```shell
@@ -40,15 +40,13 @@ lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(unam
 lxc-start -n proxyserver
 
 # Update / install dbus and set hostname accordingly
-lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus"
+lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
 lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 ```
 > `brtfs` specifies [BTRFS :link:][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
 > > :warning: Requires the underlying host file-system to be BTRFS formatted!
 >
 > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
-
-
 
 <!-- REFERENCES -->
 [1]:https://linuxcontainers.org/
