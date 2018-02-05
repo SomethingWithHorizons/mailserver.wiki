@@ -73,4 +73,4 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
 <!-- REFERENCES -->
 [1]:Mail-server_Example-data-import
-[2]:
+[2]:https://linux.die.net/man/1/swaks
