@@ -13,23 +13,23 @@ Verify whether Postfix has been correctly configured for MySQL usage.
 
 ## Procedure
 <!-- NARRATIVE FORM -->
-
 <!-- STEP BY STEP -->
+1. Execute the following tests (`PASSED` reflects correct operation)
 ```shell
-# Verify whether Postfix correctly (in)validates domain names - PASSED reflects correct operation
+# Verify whether Postfix correctly (in)validates domain names
 test 1 -eq `postmap -q example.org mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf` && echo PASSED || echo FAILED
 test -z `postmap -q example.com mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf` && echo PASSED || echo FAILED
 
-# Verify whether Postfix correctly (in)validates email addresses - PASSED reflects correct operation
+# Verify whether Postfix correctly (in)validates email addresses
 test 1 -eq `postmap -q john.doe@example.org mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf` && echo PASSED || echo 
 test -z `postmap -q john.doe@example.com mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf` && echo PASSED || echo FAILED
 
-# Verify whether Postfix correctly resolves aliases - PASSED reflects correct operation
+# Verify whether Postfix correctly resolves aliases 
 test john.doe@example.org = `postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf` && echo PASSED || echo FAILED
 test jack.doe@example.org = `postmap -q @example.org mysql:/etc/postfix/mysql-virtual-alias-maps.cf` && echo PASSED || echo FAILED
 test -z `postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-maps.cf` && echo PASSED || echo FAILED
 
-# Verify whether Postfix correctly resolves mail2mail requests - PASSED reflects correct operation
+# Verify whether Postfix correctly resolves mail2mail requests
 test john.doe@example.org = `postmap -q john.doe@example.org mysql:/etc/postfix/mysql-email2email.cf` && echo PASSED || echo FAILED
 test -z `postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-email2email.cf` && echo PASSED || echo FAILED
 ```
