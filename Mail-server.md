@@ -1,5 +1,7 @@
 [Mailserver][1]: Subsystem consists of the following functional components:
 
+![Mailserver system overview](https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Email.svg/527px-Email.svg.png)
+
 ![Mailserver overview image Sm0k0ut](http://www.techcentral.ie/wp-content/uploads/2014/05/open_source_logo_web.jpg)
 
 - [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers electronic mail.
