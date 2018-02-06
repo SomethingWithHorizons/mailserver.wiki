@@ -6,7 +6,7 @@
 Server side filtering with Sieve
 
 <!-- RATIONALE -->
-Will move mails with `X-Spam` header, which is added by [spamfilter][1], to `Junk` folder.
+Will move mails with `X-Spam-Status` header, which is added by [spamfilter][1], to `Junk` folder.
 
 <!-- NUANCE -->
 
@@ -46,7 +46,7 @@ Will move mails with `X-Spam` header, which is added by [spamfilter][1], to `Jun
    ```diff
    + require ["fileinto","mailbox"];
 
-   + if header :contains ["X-Spam"] "Yes" {
+   + if header :contains ["X-Spam-Status"] "Yes" {
    +   fileinto :create "Junk";
    +   stop;
    + }
