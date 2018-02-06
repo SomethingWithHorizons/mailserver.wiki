@@ -4,9 +4,10 @@
 
 - [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers electronic mail.
 - [Dovecot][3]: Free and open-source IMAP and POP3 server for Linux/UNIX-like systems, written primarily with security in mind.
-- [MariaDB][4]: <!-- explanation here -->
+- [MariaDB][4]: Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
 
 <!-- REFERENCES -->
 [1]:https://en.wikipedia.org/wiki/Email#Servers_and_client_applications
 [2]:https://en.wikipedia.org/wiki/Postfix_(software)
 [3]:https://en.wikipedia.org/wiki/Dovecot_%28software%29
+[4]:https://en.wikipedia.org/wiki/MariaDB
