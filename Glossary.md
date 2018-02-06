@@ -6,6 +6,9 @@
 ### LMTP (Local Mail Transfer Protocol)
 > Is a derivative of [ESMTP][3], the extension of the [Simple Mail Transfer Protocol][6] (SMTP). It is defined in [RFC 2033][4]. LMTP is designed as an alternative to normal SMTP for situations where the receiving side does not have a mail queue, such as a mail storage server acting as a [Mail Delivery Agent][5] (MDA).
 
+### MTA (Mail Transfer Agent)
+
+
 ### SMTP (Simple Mail Transfer Protocol)
 > An Internet standard for electronic mail (email) transmission. First defined by RFC 821 in 1982, it was last updated in 2008 with Extended SMTP additions by RFC 5321.
 
@@ -15,3 +18,4 @@
 [4]:https://tools.ietf.org/html/rfc2033
 [5]:https://en.wikipedia.org/wiki/Mail_delivery_agent
 [6]:#smtp-simple-mail-transfer-protocol
+[7]:https://en.wikipedia.org/wiki/Message_transfer_agent
