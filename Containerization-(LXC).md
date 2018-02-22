@@ -21,7 +21,7 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
 lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
 lxc-start -n mailserver
 
-# Update / install dbus and set hostname accordingly
+# Update / install dbus and set hostname accordingly (within the container)
 lxc-attach -n mailserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
 lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
 ```
@@ -30,7 +30,7 @@ lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
 lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
 lxc-start -n webmail
 
-# Update / install dbus and set hostname accordingly
+# Update / install dbus and set hostname accordingly (within the container)
 lxc-attach -n webmail -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
 lxc-attach -n webmail -- hostnamectl set-hostname webmail
 ```
@@ -39,11 +39,11 @@ lxc-attach -n webmail -- hostnamectl set-hostname webmail
 lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
 lxc-start -n proxyserver
 
-# Update / install dbus and set hostname accordingly
+# Update / install dbus and set hostname accordingly (within the container)
 lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
 lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 ```
-> `brtfs` specifies [BTRFS :link:][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
+> `brtfs` specifies [BTRFS][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
 > > :warning: Requires the underlying host file-system to be BTRFS formatted!
 >
 > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
