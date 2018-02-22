@@ -13,12 +13,12 @@ Configure how dovecot will store the received e-mails.
 
 <!-- STEP BY STEP -->
 
-1. Create user, group and a homedir:
+1. Create user, group and a corresponding homedir to have an entity that can write to the file system:
    ```shell
    useradd --create-home --uid 5000 --home-dir /var/vmail vmail
    ```
 
-2. Edit `/etc/dovecot/conf.d/10-mail.conf`:
+2. Edit `/etc/dovecot/conf.d/10-mail.conf` to make Dovecot stop using the default location and use the mail storage dir as defined in the database:
 
    ```diff
      # See doc/wiki/Variables.txt for full list. Some examples:
@@ -32,7 +32,7 @@ Configure how dovecot will store the received e-mails.
    - mail_location = mbox:~/mail:INBOX=/var/mail/%u
    + mail_location = maildir:%h/Maildir
    ```
-   `%h` placeholder to be filled with fetched SQL data (with the lookup mechanism defined in the previous step).
+   `%h` placeholder to be filled with fetched SQL data from the lookup defined in Mail-server_Dovecot-MySQL-configuration.
 
 3. Edit `/etc/dovecot/conf.d/10-master.conf`:
 
