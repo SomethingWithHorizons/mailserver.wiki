@@ -18,7 +18,7 @@ Configure how dovecot will store the received e-mails.
    useradd --create-home --uid 5000 --home-dir /var/vmail vmail
    ```
 
-2. Edit `/etc/dovecot/conf.d/10-mail.conf` to make Dovecot stop using the default location and use the mail storage dir as defined in the database:
+2. Edit `/etc/dovecot/conf.d/10-mail.conf` to make Dovecot stop using the default mail storage path and use the path defined in the database instead:
 
    ```diff
      # See doc/wiki/Variables.txt for full list. Some examples:
@@ -34,7 +34,7 @@ Configure how dovecot will store the received e-mails.
    ```
    `%h` placeholder to be filled with fetched SQL data from the lookup defined in [Dovecot-MySQL config][2].
 
-3. Edit `/etc/dovecot/conf.d/10-master.conf`:
+3. Edit `/etc/dovecot/conf.d/10-master.conf` to have it create a [socket file][3] for the user/group postfix with 660 as its user permissions (so only "postfix" can "talk to" the socket file):
 
    ```diff
      service lmtp {
@@ -48,13 +48,13 @@ Configure how dovecot will store the received e-mails.
    +  }
    ```
 
-4. Tell postfix to use dovecot-lmtp for delivery: 
+4. Tell postfix to use dovecot-lmtp as its Local Mail Transfer Protocol (LMTP) for delivery: 
 
    ```shell
    postconf -e "virtual_transport=lmtp:unix:private/dovecot-lmtp"
    ```
 
-7. Edit `/etc/dovecot/conf.d/15-mailboxes.conf`:
+5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically subscribe the Junk and Trash folder:
 
    ```diff
    mailbox Junk {
@@ -67,7 +67,7 @@ Configure how dovecot will store the received e-mails.
    }
    ```
 
-8. Restart Dovecot and Postfix: 
+6. Restart Dovecot and Postfix to effectuate: 
 
    ```shell
    service dovecot restart
@@ -77,3 +77,4 @@ Configure how dovecot will store the received e-mails.
 <!-- REFERENCES -->
 [1]:https://wiki2.dovecot.org/UserDatabase/Prefetch
 [2]:Mail-server_Dovecot-MySQL-configuration
+[3]:https://en.wikipedia.org/wiki/Unix_file_types#Socket
