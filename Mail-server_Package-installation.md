@@ -16,7 +16,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 
 <!-- STEP BY STEP -->
 ```shell
-# Install openssl for generating self-signed certificate
+# Install OPENSSL to enable communication without eavesdropping.
 apt install -y openssl
 
 # Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server with MySQL DATABASE back-end support
