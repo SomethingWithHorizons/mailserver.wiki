@@ -58,7 +58,7 @@ These configuration files enable Postfix to connect to MySQL to retrieve informa
    ```
    `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
-5. Effectuate the created configuration files in Postfix by "turning" them into matrices of a format that postfix "understands". The last step is a trick; it combines the alias definition table and the user definition table to be dealt with as if it were _one_ big operational alias table for Postfix*:
+5. Effectuate the created configuration files in Postfix by "turning" them into mapping-matrices of a format that postfix "understands". The last step is a trick; it combines the alias definition table and the user definition table to be dealt with as if it were _one_ big operational alias table for Postfix*:
 
    ```shell
    postconf -e "virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf"
