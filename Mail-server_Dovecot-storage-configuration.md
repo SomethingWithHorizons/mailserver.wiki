@@ -32,7 +32,7 @@ Configure how dovecot will store the received e-mails.
    - mail_location = mbox:~/mail:INBOX=/var/mail/%u
    + mail_location = maildir:%h/Maildir
    ```
-   `%h` placeholder to be filled with fetched SQL data from the lookup defined in [Dovecot MySQL Configuration][2].
+   `%h` placeholder to be filled with fetched SQL data from the lookup defined in [Dovecot-MySQL Configuration][2].
 
 3. Edit `/etc/dovecot/conf.d/10-master.conf`:
 
