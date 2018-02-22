@@ -29,7 +29,7 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
 
 2. Edit `/etc/dovecot/conf.d/10-ssl.conf`:
 
-   1. Change 'SSL' to 'required':
+   1. Change "SSL" to be "required":
       
       ```diff
       # SSL/TLS support: yes, no, required. <doc/wiki/SSL.txt>
