@@ -3,15 +3,15 @@ This procedure provides the [functional subsystems][3] with virtual platforms to
 
 <!-- RATIONALE -->
 The [functional subsystems][3] can be implemented next to each other on a single physical computer. On the other end of  the spectrum, some (often professional) stakeholders prefer to implemented them on various redundant load-balanced scalable virtualized distributed systems. Possibilities are virtually (pun not intended) limitless.
- In this guide the subsystems are deployed in Linux-kernel-sharing [LXC :link:][1] containers in favor of resource efficiency (_personal_ e-mail server).
+ In this guide the subsystems are deployed in Linux-kernel-sharing [LXC][1] containers in favor of resource efficiency (_personal_ e-mail server).
 
 <!-- NUANCE -->
 Functional services deployed in containers are ignorant of the fact that they are hosted in a container. From their "perspective" they simply run on a networked computer. Correspondingly, the rest of this guide's instructions are described deployment-platform agnostic.
 
-> :bulb: This page can be skipped should another platform be preferred. The rest of the guide is applicable as long as it is applied on a [Debian 9 (Stretch) :link:][2], or derivative, equipped system.
+> :bulb: This page can be skipped should another platform be preferred. The rest of the guide is applicable as long as it is applied on a [Debian 9 (Stretch)][2], or derivative, equipped system.
 ## Procedure
 <!-- NARRATIVE FORM -->
-The containers are build from a GNU/Linux [Debian Stretch :link:][2] template and started after installation. Then the Apt repository is updated to the latest package information, the template packages are upgraded to their latest version and `dbus` gets installed. Lastly the container's hostname is set corresponding to the functional service that it represents (which required 'dbus' to be installed).
+The containers are build from a GNU/Linux [Debian Stretch][2] template and started after installation. Then the Apt repository is updated to the latest package information, the template packages are upgraded to their latest version and `dbus` gets installed. Lastly the container's hostname is set corresponding to the functional service that it represents (which required 'dbus' to be installed).
 
 > :information_source: Technically the hostname-change is optional but advised for easy identification.
 
