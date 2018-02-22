@@ -54,7 +54,7 @@ Configure how dovecot will store the received e-mails.
    postconf -e "virtual_transport=lmtp:unix:private/dovecot-lmtp"
    ```
 
-5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically subscribe the Junk and Trash folder:
+5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically subscribe to both the Junk and Trash folders in mailboxes:
 
    ```diff
    mailbox Junk {
