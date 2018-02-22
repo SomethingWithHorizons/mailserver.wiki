@@ -4,7 +4,7 @@ This wiki describes how to install and configure a fully functional personal e-m
 
 If you have little or no experience with creating your own servers, its advisable to stay close to the hardware that was used to write this guide (to prevent unexpected quirks of your specific context that are not necessarily covered by this guide). This is by no means mandatory nor necessary though if you know what you are doing, as the used setup is fairly generic. The instructions described in this wiki have been executed using a [Turris Omnia][2] in combination with [LXC][3] hosting [Debian Stretch][4] instances.
 
-The instruction pages follow a simple structure: They start with the goal of the page and its rationale and end with the set of concrete instructions in order to achieve the goal that was set.
+The instruction pages follow a simple structure: They start with the goal of the page and its rationale and conclude with the set of concrete instructions in order to achieve the goal that was set.
 
 > :warning: **WORK IN PROGRESS** This guide contains untested draft pages, includes mistakes, and is still subject to heavy change!
 >
