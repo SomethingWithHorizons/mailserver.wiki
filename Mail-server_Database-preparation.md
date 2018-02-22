@@ -14,7 +14,7 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
 <!-- NARRATIVE FORM -->
 
 <!-- STEP BY STEP -->
-1. Start the MySQL shell:
+1. Start the MySQL interpretive shell:
    ```shell
    mysql
    ```
@@ -42,7 +42,7 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
-5. Create the `users` table:
+5. Create the `users` table and relate it to the domain table:
    ```sql
    CREATE TABLE `mailserver`.`users` (
      `username` VARCHAR(190) COLLATE utf8_unicode_ci NOT NULL,
@@ -57,7 +57,7 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
-6. Create the `aliases` table:
+6. Create the `aliases` table and relate it to the domain table:
    ```sql
    CREATE TABLE `mailserver`.`aliases` (
      `id` INT(10) UNSIGNED NOT NULL AUTO_INCREMENT,
