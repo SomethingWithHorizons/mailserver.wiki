@@ -19,13 +19,13 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 # Install openssl for generating self-signed certificate
 apt install -y openssl
 
-# Install the SMTP server and its "extensions"
+# Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server with MySQL DATABASE back-end support
 DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
 
 # Install the DATABASE server
 apt install -y mariadb-server
 
-# Install the IMAP server and its "extensions"
+# Install the mail delivery server with LOCAL MAIL TRANSFER PROTOCOL (LMTP), INTERNET MESSAGE ACCESS PROTOCOL (IMAP), MAIL FILTERING, and MySQL DATABASE back-end support
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
 ```
 > `DEBIAN_FRONTEND=noninteractive` suppresses interactive menus in favor of default settings.
