@@ -11,7 +11,7 @@ As this guide aims to create a _personal_ mail server to simply host a couple of
 - 30  GB storage space (i.e. e-mail/attachment storage),
 - 10/100/1000 Mbit/s Ethernet port.
 
-E.g. a [RaspberryPi 2][2] system. 
+> :information_source: E.g. a [RaspberryPi 2][2] system. 
 
 ## Software
 - Operating system (e.g. [Turris OS][3]),
