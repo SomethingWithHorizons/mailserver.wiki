@@ -58,14 +58,16 @@ These configuration files enable Postfix to connect to MySQL to retrieve informa
    ```
    `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
-5. Effectuate the created configuration files in Postfix: 
+5. Effectuate the created configuration files in Postfix by "turning" them into matrices of a format that postfix "understands". The last step is a trick; it combines the alias definition table and the user definition table to be dealt with as if it were _one_ big alias table by Postfix*:
 
    ```shell
    postconf -e "virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf"
    postconf -e "virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf"
    postconf -e "virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf"
    ```
-   > :information_source: Postfix prefers alias (explicit redirections) over the actual user accounts (simply existing). It therefore always checks the alias table before user table (i.e. if it finds the alias source it will send it to its corresponding destination as was made explicit in the alias table, rather than send it to a user with the same address). Alias rule (reroute) definitions overrule user (endpoint) definitions. Acknowledging that mechanism would make a 'catch all alias' always indeed catch _all_ e-mail (making no exceptions for specific e-mail addresses to be present in the user table). Of course this can be countered to also include the users e-mail addresses as a source and target pf the alias table (next to being present in the user table to begin with), but that would result in tedious user-management. Instead this guide combines the two tables as such that Postfix will deal with them as one (alias) table so the specific users do not have to be added manually but _are_ found when searching for that (combined) table.
+   > :information_source: *Postfix prefers alias (explicit redirection) over the actual existing user accounts. It does so by always checking the alias table before the user table when determining an e-mails destination (i.e. if it finds an _alias source_ that corresponds with the "to-address" of the received e-mail, it will send it to its corresponding _alias destination_, rather than send it to a user that may have the same address). In other words: Alias rules overrule user (endpoint) definitions should they exist.
+   >
+   > This is perfectly fine as long as only explicit user definitions are used in the alias table. However respecting the aforementioned preference model would make a 'catch all alias' definition indeed (always!) catch _all_ e-mail, making no exceptions for specific e-mail addresses that may be present in the user table. Of course this _could_ be countered by additionally including all specific user e-mail address definitions as a source and target in the alias table next to also being present in the user table to begin with. However, that would result in tedious user-management. Instead this guide renders the same result, by combining the alias and user table (in the last line of the final 'effectuation' step) as such that Postfix will be presented with that combination as if it is _one alias_ table. Using this "trickery" specific users do not have to be added _manually_ to the alias _definition_ table but _are_ nevertheless encountered found when postfix searches within the (combined) table that it is offered as its alias table.
 
 <!-- REFERENCES -->
 [1]:Mail-server_Database-preparation
