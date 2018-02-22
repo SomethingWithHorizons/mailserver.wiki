@@ -69,7 +69,7 @@ These configuration files enable Postfix to connect to MySQL to retrieve informa
    >
    > This is perfectly fine as long as only explicit user definitions are used in the alias table. However respecting the aforementioned preference model would make a 'catch all alias' definition indeed (always!) catch _all_ e-mail, making no exceptions for specific e-mail addresses that may be present in the user table. Of course this _could_ be countered by additionally including all specific user e-mail address definitions as a source and target in the alias table next to also being present in the user table to begin with. However, that would result in tedious user-management.
    >
-   > Instead this guide combines the alias and user definition (database) tables (in the last line of the final 'effectuation' step) as such that Postfix will effectively be presented with that combination as if it is _one alias_ table. Using this "trickery"; specific users do not have to be added _manually_ to the alias _definition_ table anylonger but _are_ nevertheless encountered when postfix searches within the (combined) table that it is offered as its operational alias table.
+   > Instead this guide combines the alias and user definition (database) tables (in the last line of the final 'effectuation' step) as such that Postfix will effectively be presented with that combination as if it is _one alias_ table. Using this "trickery"; specific users do not have to be added _manually_ to the alias _definition_ table any longer but _are_ nevertheless encountered when postfix searches within the (combined) table that it is offered as its operational alias table.
 
 <!-- REFERENCES -->
 [1]:Mail-server_Database-preparation
