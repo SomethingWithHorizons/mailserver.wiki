@@ -1,19 +1,19 @@
 > :wrench: Add port forwards required for PROXY server.
 
 ## DNS
-Set-up the following DNS records at your domain registrar:
+Set-up the following DNS records at your domain registrar to define the required DNS references:
 
-| Domain  |    Type    | Content               |
-| --------|:----------:|----------------------:|
+| Host    |    Type    | Content               |
+|:--------|:----------:|----------------------:|
 | @       | [MX][1]    | 10 mail               |
-| mail    | [A][2]     | `<public IP address>` |
-| imap    | [CNAME][3] | mail                  |
-| smtp    | [CNAME][3] | mail                  |
-| webmail | [CNAME][3] | mail                  |
+| mail    | [A][1]     | `<public IP address>` |
+| imap    | [CNAME][1] | mail                  |
+| smtp    | [CNAME][1] | mail                  |
+| webmail | [CNAME][1] | mail                  |
 
-> `@` defines the domain root (e.g. example.org), `10` priority, `mail` refers a specific 'A' record.
+> `@` domain root (e.g. example.org) as source, `10` priority, `mail` the specific 'A' record target
 >
-> `mail` defines a subdomain (e.g. mail.example.org), `<public IP address>` the external ip-address of the mailserver.
+> `mail` defines a subdomain reference (e.g. mail.example.org), `<public IP address>` the external ip-address of the mailserver.
 >
 > `imap`/`smtp`/`webmail` Subdomain aliassing to `mail` (e.g. imap.example.org -> mail.example.org).
 
@@ -24,3 +24,7 @@ Make sure the following `TCP` ports are open/forwarded to `mailserver`:
 - 25 (SMTP - server to server)
 - 587 (SMTP - client to server)
 - 993 (IMAP - Server to client)
+
+
+<!-- REFERENCES -->
+[1]:https://pressable.com/blog/2014/12/23/dns-record-types-explained/
