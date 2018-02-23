@@ -1,5 +1,3 @@
-> :wrench: Add port forwards required for PROXY server.
-
 ## DNS
 Set-up the following DNS records at your domain registrar to define the required DNS reference alias mappings, from (sub)domains to specific ip-address or relative to each other:
 
