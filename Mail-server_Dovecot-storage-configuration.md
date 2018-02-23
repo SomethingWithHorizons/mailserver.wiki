@@ -67,7 +67,7 @@ Configure how dovecot will store the received e-mails.
    }
    ```
 
-6. Restart Dovecot and Postfix to effectuate: 
+6. Restart Dovecot and Postfix to effectuate the changes: 
 
    ```shell
    service dovecot restart
