@@ -1,7 +1,7 @@
 > :wrench: Add port forwards required for PROXY server.
 
 ## DNS
-Set-up the following DNS records at your domain registrar to define the required DNS references:
+Set-up the following DNS records at your domain registrar to define the required DNS reference alias mappings, from (sub)domains to specific ip-address or relative to each other:
 
 | Host    |    Type    | Content               |
 |:--------|:----------:|----------------------:|
@@ -11,12 +11,11 @@ Set-up the following DNS records at your domain registrar to define the required
 | smtp    | [CNAME][1] | mail                  |
 | webmail | [CNAME][1] | mail                  |
 
-> `@` domain root (e.g. example.org) as source, `10` priority, `mail` the specific 'A' record target
+> `@` domain root (e.g. example.org) being the alias source, relatively referring - with priority `10` - to `mail` (i.e. the specific 'A' record) as the alias target. E.g. example.org -> mail.example.org.
 >
-> `mail` defines a subdomain reference (e.g. mail.example.org), `<public IP address>` the external ip-address of the mailserver.
+> `mail` defines a subdomain (i.e. mail.example.org) being the alias source, absolutely referring to `<public IP address>` (the external ip-address of the mailserver as the target) as the alias target. E.g. mail.example.org -> 123.234.123.12
 >
-> `imap`/`smtp`/`webmail` Subdomain aliassing to `mail` (e.g. imap.example.org -> mail.example.org).
-
+> `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `mail` (the specific 'A' record) as the alias target. E.g. imap.example.org -> mail.example.org.
 
 
 ## Firewall
