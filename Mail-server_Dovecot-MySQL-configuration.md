@@ -61,7 +61,7 @@ Tell Dovecot to use the SQL-stored passwords instead of system credentials: Togg
 
    `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][2].
 
-4. Restart Dovecot to effectuate: 
+4. Restart Dovecot to effectuate the changes:
 
    ```shell
    service dovecot restart
