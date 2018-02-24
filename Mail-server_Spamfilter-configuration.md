@@ -30,6 +30,7 @@
    su - amavis -c 'razor-admin -create'
    su - amavis -c 'razor-admin -register'
    ```
+
    1. Test if pyzor works
       > :wrench: _Move to Testing_
       ```shell   
@@ -37,6 +38,13 @@
       ```
       > The expected result includes the following line: 
       > `2.0 PYZOR_CHECK            Listed in Pyzor (http://pyzor.sf.net/)`
+
+5. Restart the services:
+
+    ```shell
+   service clamav-daemon restart
+   service amavis restart
+   ```
 
 5. Activate spam and antivirus detection in Amavis by editing `/etc/amavis/conf.d/15-content_filter_mode`:
    ```diff
