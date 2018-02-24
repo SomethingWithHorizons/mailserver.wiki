@@ -27,9 +27,8 @@
 
 4. The use of razor and pyzormust be enabled by
    ```shell
-   su - amavis -s /bin/bash
-   razor-admin -create
-   razor-admin -register
+   su - amavis -c 'razor-admin -create'
+   su - amavis -c 'razor-admin -register'
    ```
    1. Test if pyzor works
       > :wrench: _Move to Testing_
