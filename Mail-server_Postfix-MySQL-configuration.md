@@ -71,7 +71,7 @@ These configuration files enable Postfix to connect to MySQL to retrieve informa
    >
    > Instead this guide combines the alias and user definition (database) tables (in the last line of the final 'effectuation' step) as such that Postfix will effectively be presented with that combination as if it is _one alias_ table. Using this "trickery"; specific users do not have to be added _manually_ to the alias _definition_ table any longer but _are_ nevertheless encountered when postfix searches within the (combined) table that it is offered as its operational alias table.
 
-6. Reload the configuration files in postfix to effectuate the changes:
+6. Reload the configuration files into postfix to effectuate the changes:
 
    ```shell
    service postfix reload
