@@ -15,7 +15,15 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 ## Procedure
 <!-- NARRATIVE FORM -->
 <!-- STEP BY STEP -->
-0. Clear the mail related log files to prevent possible false positive test results later:
+
+0. Ensure swaks is installed on the system you are executed the tests from:
+
+   ```shell
+   # Clear the mail related log files
+   apt install -y swaks
+   ```
+
+1. Clear the mail related log files to prevent possible false positive test results later:
 
    ```shell
    # Clear the mail related log files
