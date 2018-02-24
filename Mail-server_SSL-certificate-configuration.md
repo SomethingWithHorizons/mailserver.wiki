@@ -59,7 +59,7 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
    ```
    `-e` explicates the edit to ensure the configuration change is not accidentally interpreted by the shell.
 
-4. Restart Postfix and Dovecot to effectuate the changes: 
+4. Reload the configuration files of Postfix and Dovecot to effectuate the changes: 
 
    ```shell
    service postfix restart
