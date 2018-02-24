@@ -1,7 +1,10 @@
-1. Set FQDN hostname (subdomain + rootdomain)
+1. Change the hostname of the mailserver to a Fully Qualified Domain Name (FQDN) to let Amavis pass its hostname FQDN check:
    ```shell
-   hostnamectl set-hostname mailserver.example.org
+   hostnamectl set-hostname mailserver.localdomain
    ```
+
+   > `mailserver.localdomain` is chosen as it qualifies as a FQDN and prevents potential issues on items that are outside of the scope of this guide.
+
 
 2. Install required packages for amavisd-new
    ```shell
