@@ -35,6 +35,8 @@
       ```shell   
       echo "test" | spamassassin -D pyzor 2>&1 
       ```
+      > The expected result includes the following line: 
+      > `2.0 PYZOR_CHECK            Listed in Pyzor (http://pyzor.sf.net/)`
 
 5. Activate spam and antivirus detection in Amavis by editing `/etc/amavis/conf.d/15-content_filter_mode`:
    ```diff
