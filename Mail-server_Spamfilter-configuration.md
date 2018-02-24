@@ -39,12 +39,6 @@
       > The expected result includes the following line: 
       > `2.0 PYZOR_CHECK            Listed in Pyzor (http://pyzor.sf.net/)`
 
-5. Restart the services:
-
-    ```shell
-   service clamav-daemon restart
-   service amavis restart
-   ```
 
 5. Activate spam and antivirus detection in Amavis by editing `/etc/amavis/conf.d/15-content_filter_mode`:
    ```diff
@@ -58,8 +52,11 @@
    + @bypass_spam_checks_maps = (
    +    \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
    ```
-   ```shell
-   # restart amavis
+5. Restart the services:
+
+    ```shell
+   service clamav-daemon restart
+   service clamav-freshclam restart
    service amavis restart
    ```
 
@@ -104,6 +101,7 @@
       cleanup   unix  n       -       y       -       0       cleanup
       ```
    3. Restart postfix to apply changes
+
       ```shell
       service postfix restart
       ```
