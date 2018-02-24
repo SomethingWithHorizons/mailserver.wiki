@@ -67,11 +67,11 @@ Configure how dovecot will store the received e-mails.
    }
    ```
 
-6. Restart Dovecot and Postfix to effectuate the changes: 
+6. Reload the configuration files into Dovecot and Postfix to effectuate the changes: 
 
    ```shell
-   service dovecot restart
-   service postfix restart
+   service dovecot reload
+   service postfix reload
    ```
 
 <!-- REFERENCES -->
