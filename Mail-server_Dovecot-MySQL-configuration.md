@@ -64,7 +64,7 @@ Tell Dovecot to use the SQL-stored passwords instead of system credentials: Togg
 4. Restart Dovecot to effectuate the changes:
 
    ```shell
-   service dovecot restart
+   service dovecot reload
    ```
 
 
