@@ -3,7 +3,7 @@
    hostnamectl set-hostname mailserver.<VALID FQDN>
    ```
 
-   > `<VALID FQDN>` can be any (non-existing) FQDN - use your own FQDN if possible/available.
+   > `<VALID FQDN>` can be any (non-existing) FQDN, giving a hostname like mailserver.example.org - use your own FQDN if possible/available.
 
 
 2. Install required packages for amavisd-new
