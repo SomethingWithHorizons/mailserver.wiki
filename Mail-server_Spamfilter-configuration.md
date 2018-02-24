@@ -1,9 +1,13 @@
 1. Change the hostname of the mailserver to a Fully Qualified Domain Name (FQDN) to let Amavis pass its hostname FQDN check:
    ```shell
-   hostnamectl set-hostname mailserver.<VALID FQDN>
+   hostnamectl set-hostname mail.<ROOT DOMAIN>
    ```
 
-   > `<VALID FQDN>` can be any (non-existing) FQDN, giving a hostname like mailserver.example.org - use your own FQDN if possible/available.
+   > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`)
+   >
+   > :warning: **WARNING:** This step requires you to have executed the steps in [DNS Configuration][1]
+   >
+   > :information_source: Check the result of the command `hostname --fqdn` to return the configured hostname.
 
 
 2. Install required packages for amavisd-new
@@ -105,5 +109,6 @@
       ```shell
       service postfix restart
       ```
-
+<!-- REFERENCES -->
+[1]:Network_configuration
 > :link: https://help.ubuntu.com/community/PostfixAmavisNew
