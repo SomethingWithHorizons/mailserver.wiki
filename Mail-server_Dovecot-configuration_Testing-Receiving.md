@@ -70,7 +70,7 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
    ```shell
    # Test whether e-mails to an unknown user / known domain get rejected
-   swaks --to unknownuser@example.org --server <MAIL SERVER IP> | grep "550 5.1.1 <catchall@example.org>: Recipient address rejected: User unknown in virtual mailbox table" && echo "PASSED" || echo "FAILED"
+   swaks --to unknownuser@example.org --server <MAIL SERVER IP> | grep "550 5.1.1 <unknownuser@example.org>: Recipient address rejected: User unknown in virtual mailbox table" && echo "PASSED" || echo "FAILED"
    ```
 
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
