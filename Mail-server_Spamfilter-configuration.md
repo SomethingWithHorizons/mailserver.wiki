@@ -1,4 +1,20 @@
+<!-- NOTES 
+  - Notes here
+-->
+
+<!-- GOAL ONE-LINER -->
+Have Amavis check and mark e-mail their spam-score and check for viruses.
+
+<!-- RATIONALE -->
+<!-- NUANCE -->
+
 ## Procedure
+<!-- NARRATIVE FORM -->
+  <!--
+    Configure `submission` port
+  -->
+
+<!-- STEP BY STEP -->
 
 1. Change the hostname of the mailserver to a Fully Qualified Domain Name (FQDN) to let Amavis pass its hostname FQDN check:
    ```shell
