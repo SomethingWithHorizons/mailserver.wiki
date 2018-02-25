@@ -1,6 +1,7 @@
 1. [Introduction](Home)
    1. [Requirements](Requirements)
-   2. [System overview](System-overview)
+   2. [DNS preparation](DNS-preparation)
+   3. [System overview](System-overview)
 2. [Containerization](Containerization-(LXC))
 
 ***
