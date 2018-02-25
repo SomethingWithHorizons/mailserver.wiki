@@ -41,11 +41,6 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
    ```
    > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
 
-3. Remove your FQDN from `/etc/postfix/main.cf` to prevent mails to your FQDN being handled via the system delivery process, and instead use the virtual delivery process.
-
-   ```shell
-   postconf -e 'mydestination = $myhostname, localhost, localhost.localdomain, localhost'
-   ```
 
 <!-- REFERENCES -->
 [1]:Backends
