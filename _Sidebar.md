@@ -32,7 +32,7 @@
    2. [NGINX configuration](Proxy-server_Nginx-configuration)
    3. [Creating SSL certificates](Proxy-server_Ssl-certificates)
    4. Applying SSL certificates
-      - NGINX/Proxyserver
+      - [NGINX/Proxyserver](Proxy-server_Applying-ssl-certificates_Nginx-proxy-server)
       - Mailserver
 
 ***
