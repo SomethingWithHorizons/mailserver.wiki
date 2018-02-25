@@ -1,6 +1,6 @@
 1. Generate a `dhparam.pem` file:
    ```shell
-   openssl dhparam -out /etc/nginx/dhparams.pem 4096
+   openssl dhparam -out /etc/nginx/dhparam.pem 4096
    ```
 
 2. Create `/etc/nginx/ssl_params`:
