@@ -3,6 +3,6 @@
    ```diff
    location ^~ /.well-known {
        default_type "text/plain";
-       root /usr/local/www/letsencrypt;
+       root /var/www/letsencrypt;
    }
    ```
