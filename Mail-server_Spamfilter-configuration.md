@@ -56,6 +56,18 @@
    + @bypass_spam_checks_maps = (
    +    \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
    ```
+5. Edit `/etc/amavis/conf.d/50-user` to never bounce spam emails, but rather accept them for processing (e.g. by sieve filtering):
+
+   ```diff
+   # See /usr/share/doc/amavisd-new/ for documentation and examples of
+   # the directives you can use in this file
+   #
+   + $final_banned_destiny     = D_PASS;
+   + $final_spam_destiny       = D_PASS;
+   ```
+
+
+
 5. Restart the services:
 
     ```shell
