@@ -17,9 +17,10 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 <!-- STEP BY STEP -->
 1. Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server:
 
-   ```shell
-   apt install -y postfix postfix-mysql
-   ```
+   1. Start the (interactive) installer:
+      ```shell
+      apt install -y postfix postfix-mysql
+      ```
    
    1. Choose `Internet Site`and click `<OK>`: 
    ![image](https://user-images.githubusercontent.com/6719775/36641729-2bf19848-1a35-11e8-914b-6789f9c68d23.png)
