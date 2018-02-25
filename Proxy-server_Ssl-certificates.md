@@ -7,3 +7,7 @@
         -d webmail.example.org
    ```
 
+   1. When asked, enter your personal e-mail address.
+
+   2. Accept the Terms of Service of Letsencrypt.
+
