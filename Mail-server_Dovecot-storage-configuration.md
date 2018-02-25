@@ -54,6 +54,12 @@ Configure how dovecot will store the received e-mails.
    postconf -e "virtual_transport=lmtp:unix:private/dovecot-lmtp"
    ```
 
+3. Remove your FQDN from `/etc/postfix/main.cf` to prevent mails to your FQDN being handled via the system delivery process, and instead use the virtual delivery process.
+
+   ```shell
+   postconf -e 'mydestination = $myhostname, localhost, localhost.localdomain, localhost'
+   ```
+
 5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically subscribe to both the Junk and Trash folders in mailboxes:
 
    ```diff
