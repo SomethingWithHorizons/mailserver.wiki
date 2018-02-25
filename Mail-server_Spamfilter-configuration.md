@@ -113,7 +113,7 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
       cleanup   unix  n       -       y       -       0       cleanup
       ```
 
-   1. _append_ the following to the _end_ of the file:
+   1. _Append_ to the _end_ of the file:
       ```diff
       + smtp-amavis     unix    -       -       -       -       2       smtp
       +      -o smtp_data_done_timeout=1200
