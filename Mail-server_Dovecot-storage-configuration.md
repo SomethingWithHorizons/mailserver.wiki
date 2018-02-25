@@ -63,6 +63,11 @@ Configure how dovecot will store the received e-mails.
 5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically subscribe to both the Junk and Trash folders in mailboxes:
 
    ```diff
+   mailbox Drafts {
+   + auto = subscribe
+     special_use = \Drafts
+   }
+
    mailbox Junk {
    +  auto = subscribe
       special_use = \Junk
@@ -70,6 +75,13 @@ Configure how dovecot will store the received e-mails.
    mailbox Trash {
    +  auto = subscribe
       special_use = \Trash
+   }
+
+   # For \Sent mailboxes there are two widely used names. We'll mark both of
+   # them as \Sent. User typically deletes one of them if duplicates are created.
+   mailbox Sent {
+   +  auto = subscribe
+      special_use = \Sent
    }
    ```
 
