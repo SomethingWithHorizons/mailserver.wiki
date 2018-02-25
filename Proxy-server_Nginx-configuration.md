@@ -31,3 +31,8 @@
        }
    }
    ```
+
+5. Reload NGINX service:
+   ```shell
+   service nginx reload
+   ```
