@@ -13,3 +13,7 @@ Set-up the following DNS records at your domain registrar to define the required
 > `mail` defines a subdomain (i.e. mail.example.org) being the alias source, absolutely referring to `<public IP address>` (the external ip-address of the mailserver as the target) as the alias target. E.g. mail.example.org -> 123.234.123.12
 >
 > `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `mail` (the specific 'A' record) as the alias target. E.g. imap.example.org -> mail.example.org.
+
+
+<!-- REFERENCES -->
+[1]:https://pressable.com/blog/2014/12/23/dns-record-types-explained/
