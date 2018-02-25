@@ -29,7 +29,7 @@
    3. [Configure rainloop](Webmail_Configure-rainloop)   
 3. [Proxy Server](Proxy-server)
    1. [Package installation](Proxy-server_Package-installation)
-   2. NGINX configuration
+   2. [NGINX configuration](Proxy-server_Nginx-configuration)
    3. Creating SSL certificates
    4. Applying SSL certificates
       - NGINX/Proxyserver
