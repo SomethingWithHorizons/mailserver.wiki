@@ -20,7 +20,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
 apt install -y openssl
 
 # Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server with MySQL DATABASE back-end support
-DEBIAN_FRONTEND=noninteractive apt install -y postfix postfix-mysql
+apt install -y postfix postfix-mysql
 
 # Install the DATABASE server
 apt install -y mariadb-server
@@ -28,8 +28,6 @@ apt install -y mariadb-server
 # Install the mail delivery server with LOCAL MAIL TRANSFER PROTOCOL (LMTP), INTERNET MESSAGE ACCESS PROTOCOL (IMAP), MAIL FILTERING, and MySQL DATABASE back-end support
 apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
 ```
-> `DEBIAN_FRONTEND=noninteractive` suppresses interactive menus in favor of default settings.
->
 > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
 
 <!-- REFERENCES -->
