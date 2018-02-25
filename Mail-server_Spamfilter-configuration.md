@@ -3,11 +3,11 @@
    hostnamectl set-hostname mail.<ROOT DOMAIN>
    ```
 
-   > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`)
+   > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`).
    >
-   > :warning: **WARNING:** This step requires you to have executed the steps in [DNS Preparation][1]
+   > :warning: **WARNING** This step requires you to have executed the steps in [DNS Preparation][1]!
    >
-   > :information_source: Check the result of the command `hostname --fqdn` to return the configured hostname.
+   > :bulb: You can check whether the FQDN is correctly set by issuing: `hostname --fqdn` and check whether it returns the expected value the domain you have registered (e.g. `example.org`)..
 
 
 2. Install required packages for amavisd-new
