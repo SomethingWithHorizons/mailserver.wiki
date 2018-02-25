@@ -11,3 +11,18 @@
 
    2. Accept the Terms of Service of Letsencrypt.
 
+   3. If successful you'll see the following message, please make note of the highlighted text (required later):
+      > IMPORTANT NOTES:
+      >
+      > - Congratulations! Your certificate and chain have been saved at
+      >
+      >   `/etc/letsencrypt/live/imap.example.org`/fullchain.pem. Your cert
+      >
+      >   will expire on 2018-05-26. To obtain a new or tweaked version of
+      >
+      >   this certificate in the future, simply run certbot again. To
+      >
+      >   non-interactively renew *all* of your certificates, run "certbot
+      >
+      >   renew"
+      ```
