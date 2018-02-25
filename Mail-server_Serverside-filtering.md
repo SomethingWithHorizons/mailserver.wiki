@@ -61,7 +61,7 @@ Will move mails with `X-Spam-Status` header, which is added by [spamfilter][1], 
 6. Restart Dovecot service:
 
    ```shell
-   service dovecot restart
+   service dovecot reload
    ```
 
 <!-- REFERENCES -->
