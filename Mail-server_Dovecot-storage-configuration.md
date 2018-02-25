@@ -32,7 +32,7 @@ Configure how dovecot will store the received e-mails.
    - mail_location = mbox:~/mail:INBOX=/var/mail/%u
    + mail_location = maildir:%h/Maildir
    ```
-   `%h` placeholder to be filled with SQL data as defined in [Dovecot-MySQL config][2].
+   > `%h` placeholder to be filled with SQL data as defined in [Dovecot-MySQL config][2].
 
 3. Edit `/etc/dovecot/conf.d/10-master.conf` to have it create a [socket file][3] for the user/group postfix with 660 as its user permissions (so only "postfix" can "talk to" the socket file):
 
