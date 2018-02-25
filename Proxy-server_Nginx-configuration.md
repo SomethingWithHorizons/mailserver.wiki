@@ -13,3 +13,21 @@
    mkdir -p /var/www/letsencrypt/.well-known
    chown -R www-data:www-data /var/www/letsencrypt
    ````
+
+3. Disable NGINX's default host:
+   ```shell
+   unlink /etc/nginx/sites-enabled/default
+   ````
+
+4. Create a new default vhost `/etc/nginx/sites-enabled/default-http`:
+   ```diff
+   server {
+       listen 80 default_server;
+       include letsencrypt_params;
+
+       location / {
+           root /var/www/nginx;
+           index index.html index.htm;
+       }
+   }
+   ```
