@@ -60,7 +60,7 @@ Configure how dovecot will store the received e-mails.
    postconf -e 'mydestination = $myhostname, localhost, localhost.localdomain, localhost'
    ```
 
-5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically subscribe to the standard folders in mailboxes:
+5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically optionally create, and subsequently subscribe to the standard folders in mailboxes:
 
    ```diff
    mailbox Drafts {
