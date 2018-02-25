@@ -19,7 +19,7 @@ The envisioned server requirements are not very demanding as this guide aims to 
 
 ## Network
 - Stable broadband internet connection,
-- Domain name registration (e.g. `example.org`),
+- Domain name registration (e.g. `example.org`), See [DNS Preparation][11] for how to configure,
 - Static public IP address that is not [blacklisted][6].
 
 > :warning: **CAUTION** Do not use this setup as a enterprise-level mission-critical e-mail server (it my technically work, but it is not tested as such)!
@@ -36,3 +36,4 @@ The envisioned server requirements are not very demanding as this guide aims to 
 [8]:https://openvpn.net/
 [9]:https://www.nano-editor.org/
 [10]:https://en.wikipedia.org/wiki/Linux
+[11]:DNS-preparation
