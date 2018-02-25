@@ -17,3 +17,16 @@
 
    ssl_dhparam dhparam.pem;
    ```
+
+3. Create a new default vhost for HTTPS connections `/etc/nginx/sites-enabled/default-https`:
+   ```diff
+   server {
+       listen 443 ssl http2 default_server;
+       include ssl_params;
+
+       location / {
+           root /var/www/html;
+           index index.nginx-debian.html;
+       }
+   }
+   ```
