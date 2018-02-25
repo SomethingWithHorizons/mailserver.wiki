@@ -15,20 +15,32 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
   <!-- Describe the function of each packages within the whole system -->
 
 <!-- STEP BY STEP -->
-```shell
-# Install OPENSSL to enable communication without eavesdropping
-apt install -y openssl
+1. Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server:
 
-# Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server with MySQL DATABASE back-end support
-apt install -y postfix postfix-mysql
+   ```shell
+   apt install -y postfix postfix-mysql
+   ```
+   
+   1. Choose `Internet Site`and click `<OK>`: 
+   ![image](https://user-images.githubusercontent.com/6719775/36641729-2bf19848-1a35-11e8-914b-6789f9c68d23.png)
 
-# Install the DATABASE server
-apt install -y mariadb-server
+   2. Fill in the FQDN of your registered domain per instruction and press `<OK>`:
+   ![image](https://user-images.githubusercontent.com/6719775/36641754-8b4016a8-1a35-11e8-8271-60b4b958b336.png)
 
-# Install the mail delivery server with LOCAL MAIL TRANSFER PROTOCOL (LMTP), INTERNET MESSAGE ACCESS PROTOCOL (IMAP), MAIL FILTERING, and MySQL DATABASE back-end support
-apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
-```
-> :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
+2. Install all remaining packages (non-interactively)
+
+   ```shell
+   # Install OPENSSL to enable communication without eavesdropping
+   apt install -y openssl
+
+   # Install the DATABASE server
+   apt install -y mariadb-server
+
+   # Install the mail delivery server with LOCAL MAIL TRANSFER PROTOCOL (LMTP), INTERNET MESSAGE ACCESS PROTOCOL (IMAP), MAIL FILTERING, and MySQL DATABASE back-end support
+   apt install -y dovecot-core dovecot-lmtpd dovecot-imapd dovecot-sieve dovecot-managesieved dovecot-mysql
+   ```
+   > :information_source: _For POP3 support: `apt install -y dovecot-pop3d`._
+
 
 <!-- REFERENCES -->
 [1]:Backends
