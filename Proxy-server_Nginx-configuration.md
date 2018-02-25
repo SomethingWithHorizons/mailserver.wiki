@@ -26,8 +26,8 @@
        include letsencrypt_params;
 
        location / {
-           root /var/www/nginx;
-           index index.html index.htm;
+           root /var/www/html;
+           index index.nginx-debian.html;
        }
    }
    ```
