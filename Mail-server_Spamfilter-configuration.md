@@ -5,7 +5,7 @@
 
    > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`)
    >
-   > :warning: **WARNING:** This step requires you to have executed the steps in [DNS Configuration][1]
+   > :warning: **WARNING:** This step requires you to have executed the steps in [DNS Preparation][1]
    >
    > :information_source: Check the result of the command `hostname --fqdn` to return the configured hostname.
 
@@ -110,5 +110,5 @@
       service postfix restart
       ```
 <!-- REFERENCES -->
-[1]:Network_configuration
+[1]:DNS-preparation
 > :link: https://help.ubuntu.com/community/PostfixAmavisNew
