@@ -11,7 +11,7 @@
 
    2. Accept the Terms of Service of Letsencrypt.
 
-   3. If successful you'll see the following message, please make note of the highlighted text (required later):
+   3. If successful you'll see the following message, please note the highlighted text (required later):
       > IMPORTANT NOTES:
       >
       > - Congratulations! Your certificate and chain have been saved at
