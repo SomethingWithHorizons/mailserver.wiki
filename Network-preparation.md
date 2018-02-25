@@ -1,3 +1,5 @@
+## DNS
+
 Set-up the following DNS records at your domain registrar to define the required DNS reference alias mappings, from (sub)domains to specific ip-address or relative to each other:
 
 | Host    |    Type    | Content               |
@@ -14,6 +16,15 @@ Set-up the following DNS records at your domain registrar to define the required
 >
 > `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `mail` (the specific 'A' record) as the alias target. E.g. imap.example.org -> mail.example.org.
 
+## Firewall
+Make sure the following `TCP` ports are open/forwarded to `mailserver`:
+- 25 (SMTP - server to server)
+- 80 (HTTP - client to server)
+- 443 (HTTPS - client to server)
+- 587 (SMTP - client to server)
+- 993 (IMAP - Server to client)
+
+<!-- REFERENCES --
 
 <!-- REFERENCES -->
 [1]:https://pressable.com/blog/2014/12/23/dns-record-types-explained/
