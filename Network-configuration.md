@@ -1,4 +1,3 @@
-## DNS
 ## Firewall
 Make sure the following `TCP` ports are open/forwarded to `mailserver`:
 - 25 (SMTP - server to server)
@@ -7,4 +6,3 @@ Make sure the following `TCP` ports are open/forwarded to `mailserver`:
 
 
 <!-- REFERENCES -->
-[1]:https://pressable.com/blog/2014/12/23/dns-record-types-explained/
