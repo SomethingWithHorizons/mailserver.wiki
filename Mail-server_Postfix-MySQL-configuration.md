@@ -62,8 +62,8 @@ These configuration files enable Postfix to connect to MySQL to retrieve informa
 
    ```shell
    postconf -e "virtual_mailbox_domains=mysql:/etc/postfix/mysql-virtual-mailbox-domains.cf"
-   postconf -e "virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf"
    postconf -e "virtual_alias_maps=mysql:/etc/postfix/mysql-virtual-alias-maps.cf,mysql:/etc/postfix/mysql-email2email.cf"
+   postconf -e "virtual_mailbox_maps=mysql:/etc/postfix/mysql-virtual-mailbox-maps.cf"
    ```
    > :information_source: *Postfix prefers aliases (explicit redirection) over the actual existing user accounts. It does so by always checking the alias table before the user table when determining an e-mails destination (i.e. if it finds an _alias source_ that corresponds with the "to-address" of the received e-mail, it will send it to its corresponding _alias destination_, rather than send it to a user that may have the same address). In other words: Alias rules overrule user (endpoint) definitions should they exist.
    >
