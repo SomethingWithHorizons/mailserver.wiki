@@ -21,7 +21,7 @@
    9. [Spamfilter configuration (45%)](Mail-server_Spamfilter-configuration)
       - [Testing (5%)](Mail-server_Spamfilter-configuration_Testing)
    9. [Serverside filtering (25%)](Mail-server_Serverside-filtering)
-   10. [SPF records](Mail-server_SPF-records)
+   10. [SPF records (75%)](Mail-server_SPF-records)
 2. [Webmail](Webmail)
    1. [Package installation](Webmail_Package-installation)
    2. [Configure webserver](Webmail_Configure-webserver)
