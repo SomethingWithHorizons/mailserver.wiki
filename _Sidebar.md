@@ -1,4 +1,4 @@
-1. [Introduction](Home)
+1. [Introduction (80%)](Home)
    1. [Requirements](Requirements)
    2. [Network preparation](Network-preparation)
    3. [System overview](System-overview)
