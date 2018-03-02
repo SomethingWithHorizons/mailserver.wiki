@@ -8,8 +8,8 @@
 
 1. [Mail server (45%)](Mail-server)
    1. [Package installation (70%)](Mail-server_Package-installation)
-   1. [SSL certificate config (80%)](Mail-server_SSL-certificate-configuration)
-   2. [Database preparation](Mail-server_Database-preparation)
+   1. [SSL certificate config (60%)](Mail-server_SSL-certificate-configuration)
+   2. [Database preparation ()](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
    4. [Postfix-MySQL config](Mail-server_Postfix-MySQL-configuration)
       - [Testing](Mail-server_Postfix-configuration_Testing)
