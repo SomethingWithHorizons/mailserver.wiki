@@ -20,7 +20,7 @@
       - [Testing (5%)](Mail-server_SMTP-authentication_Testing)
    9. [Spamfilter configuration (45%)](Mail-server_Spamfilter-configuration)
       - [Testing (5%)](Mail-server_Spamfilter-configuration_Testing)
-   9. [Serverside filtering](Mail-server_Serverside-filtering)
+   9. [Serverside filtering (25%)](Mail-server_Serverside-filtering)
    10. [Network configuration](Network-configuration)
    11. [SPF records](Mail-server_SPF-records)
 2. [Webmail](Webmail)
