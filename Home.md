@@ -4,8 +4,6 @@ This wiki describes how to install and configure a fully functional personal e-m
 
 The instructions described in this wiki have been executed using a [Turris Omnia][2] in combination with [LXC][3] hosting [Debian Stretch][4] instances.
 
-The instruction pages follow a simple structure: They start with page's goal, followed by its rationale, to conclude with the set of concrete instructions in order to achieve the goal that was set.
-
 > :warning: **WORK IN PROGRESS** This guide contains untested draft pages, includes mistakes, and is still subject to heavy change!
 >
 > :warning: **USE AT YOUR OWN RISK** This guide comes with ABSOLUTELY NO WARRANTY, to the extent
