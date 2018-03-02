@@ -12,7 +12,7 @@
    2. [Database preparation (85%)](Mail-server_Database-preparation)
       - [Example data import (95%)](Mail-server_Example-data-import)
    4. [Postfix-MySQL config (75%)](Mail-server_Postfix-MySQL-configuration)
-      - [Testing](Mail-server_Postfix-configuration_Testing)
+      - [Testing (80%)](Mail-server_Postfix-configuration_Testing)
    5. [Dovecot-MySQL config](Mail-server_Dovecot-MySQL-configuration)
    6. [Dovecot-storage config](Mail-server_Dovecot-storage-configuration)
       - [Testing - Receiving](Mail-server_Dovecot-configuration_Testing-Receiving)
