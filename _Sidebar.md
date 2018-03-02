@@ -7,7 +7,7 @@
 ***
 
 1. [Mail server (45%)](Mail-server)
-   1. [Package installation](Mail-server_Package-installation)
+   1. [Package installation (80%)](Mail-server_Package-installation)
    1. [SSL certificate config](Mail-server_SSL-certificate-configuration)
    2. [Database preparation](Mail-server_Database-preparation)
       - [Example data import](Mail-server_Example-data-import)
