@@ -1,7 +1,7 @@
 1. [Introduction (80%)](Home)
    1. [Requirements (90%)](Requirements)
    2. [Network preparation (55%)](Network-preparation)
-   3. [System overview](System-overview)
+   3. [System overview (10%)](System-overview)
 2. [Containerization](Containerization-(LXC))
 
 ***
