@@ -32,7 +32,7 @@
    3. [Creating SSL certificates (15%)](Proxy-server_Ssl-certificates)
    4. Applying SSL certificates
       - [NGINX/Proxyserver (25%)](Proxy-server_Applying-ssl-certificates_Nginx-proxy-server)
-      - Mailserver
+      - Mailserver (0%)
 
 ***
 
