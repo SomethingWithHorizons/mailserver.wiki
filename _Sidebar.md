@@ -15,7 +15,7 @@
       - [Testing (80%)](Mail-server_Postfix-configuration_Testing)
    5. [Dovecot-MySQL config (65%)](Mail-server_Dovecot-MySQL-configuration)
    6. [Dovecot-storage config (60%)](Mail-server_Dovecot-storage-configuration)
-      - [Testing - Receiving (60%)](Mail-server_Dovecot-configuration_Testing-Receiving)
+      - [Testing - Receiving (70%)](Mail-server_Dovecot-configuration_Testing-Receiving)
    7. [SMTP authentication (60%)](Mail-server_SMTP-authentication)
       - [Testing](Mail-server_SMTP-authentication_Testing)
    9. [Spamfilter configuration](Mail-server_Spamfilter-configuration)
