@@ -57,7 +57,6 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
    postconf -e "smtpd_tls_cert_file=/etc/ssl/certs/mailserver.pem"
    postconf -e "smtpd_tls_key_file=/etc/ssl/private/mailserver.pem"
    ```
-   `-e` explicates the edit to ensure the configuration change is not accidentally interpreted by the shell.
 
 4. Reload the configuration files into Postfix and Dovecot to effectuate the changes: 
 
