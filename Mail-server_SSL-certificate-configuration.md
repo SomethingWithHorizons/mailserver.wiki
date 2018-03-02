@@ -1,5 +1,5 @@
 <!-- GOAL ONE-LINER -->
-Generate a self-signed SLL certificate and configure the mail server to use it.
+Generate a self-signed SSL certificate and configure the mail server to use it.
  
 > :warning: **WARNING:** Using self-signed certificates in _operational_ context is discouraged. These self-signed certificates will therefore be replaced by certificates signed by a trusted-third party at a later stage using this guide.
 
