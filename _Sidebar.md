@@ -41,5 +41,5 @@
    - DMARC setup (0%)
    - Setting up fail2ban (0%)
    - Client configuration
-     1. [Mutt (30%)](Extras_client-configuration_Mutt)
+     1. [Mutt (20%)](Extras_client-configuration_Mutt)
      2. Thunderbird (0%)
