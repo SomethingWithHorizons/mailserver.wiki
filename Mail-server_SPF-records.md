@@ -1,3 +1,7 @@
+<!-- NOTES
+- To make this 90 provide tests (`dig` command)? 
+-->
+
 The _Sender Policy Framework_ (SPF) is an open standard specifying a technical method to prevent sender address forgery. 
 
 ## DNS configuration
