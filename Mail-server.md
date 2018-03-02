@@ -10,7 +10,7 @@
 ## WIP
 Sending an email from one person to another: John Doe (with an email account at example.org) is sending an email to Jane Doe (with an email account at example.info). The following flow occurs: 
 
-![mail overview](https://user-images.githubusercontent.com/6719775/36812092-43ef6ff4-1cd0-11e8-911a-ff52adf82b4f.png)
+![mail overview](https://user-images.githubusercontent.com/6719775/36923636-2f80bc2e-1e6c-11e8-9891-609b6ec9ba77.png)
 
 *On the side of example.org*
 
