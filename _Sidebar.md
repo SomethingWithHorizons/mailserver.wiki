@@ -24,7 +24,7 @@
    10. [SPF records (75%)](Mail-server_SPF-records)
 2. [Webmail (10%)](Webmail)
    1. [Package installation (55%)](Webmail_Package-installation)
-   2. [Configure webserver](Webmail_Configure-webserver)
+   2. [Configure webserver (70%)](Webmail_Configure-webserver)
    3. [Configure rainloop](Webmail_Configure-rainloop)   
 3. [Proxy Server](Proxy-server)
    1. [Package installation](Proxy-server_Package-installation)
