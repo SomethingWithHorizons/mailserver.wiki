@@ -31,7 +31,7 @@
    2. [NGINX configuration (40%)](Proxy-server_Nginx-configuration)
    3. [Creating SSL certificates (15%)](Proxy-server_Ssl-certificates)
    4. Applying SSL certificates
-      - [NGINX/Proxyserver](Proxy-server_Applying-ssl-certificates_Nginx-proxy-server)
+      - [NGINX/Proxyserver (25%)](Proxy-server_Applying-ssl-certificates_Nginx-proxy-server)
       - Mailserver
 
 ***
