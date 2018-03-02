@@ -2,7 +2,7 @@
    1. [Requirements (90%)](Requirements)
    2. [Network preparation (55%)](Network-preparation)
    3. [System overview (10%)](System-overview)
-2. [Containerization](Containerization-(LXC))
+2. [Containerization (90%)](Containerization-(LXC))
 
 ***
 
