@@ -15,7 +15,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
   <!-- Describe the function of each packages within the whole system -->
 
 <!-- STEP BY STEP -->
-1. Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server:
+1. Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server  <!-- Why each program? -->:
 
    1. Start the (interactive) installer:
       ```shell
@@ -28,7 +28,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
    2. Fill in the FQDN of your registered domain per instruction and press `<OK>`:
    ![image](https://user-images.githubusercontent.com/6719775/36641754-8b4016a8-1a35-11e8-8271-60b4b958b336.png)
 
-2. Install all remaining packages (non-interactively):
+2. Install all remaining packages (non-interactively) <!-- Why each program? -->:
 
    ```shell
    # Install OPENSSL to enable communication without eavesdropping
