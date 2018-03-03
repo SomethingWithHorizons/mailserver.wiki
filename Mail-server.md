@@ -1,6 +1,6 @@
 [Mailserver][1]: Subsystem consists of the following functional components:
 
-- [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers electronic mail.
+- [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers e-mail.
 - [Dovecot][3]: Free and open-source IMAP and POP3 server for Linux/UNIX-like systems, written primarily with security in mind.
 - [MariaDB][4]: Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
 
