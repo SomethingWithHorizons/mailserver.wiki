@@ -5,7 +5,7 @@
 - [MariaDB][4]: Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
 
 ![mail shizzles](https://user-images.githubusercontent.com/6718345/36928558-17ccdaf2-1e87-11e8-870a-5ea31e42c182.png)
-![mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png)
+<!-- [mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png) -->
 
 ## Proces
 Sending an email from one person to another: John Doe (with an email account at example.org) is sending an email to Jane Doe (with an email account at example.info). 
