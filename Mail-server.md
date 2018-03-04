@@ -1,8 +1,8 @@
 ## Elements
 - [Mail client][1]: email reader or, more formally, mail user agent (MUA); computer programs in the category of groupware environments used to access and manage a user's email.
-- [MTA][2] (Postfix): Free and open-source mail transfer agent (MTA) that routes and delivers e-mail.
-- [MDA][3] (Dovecot): Free and open-source Mail Delivery Agent (MDA) for Linux/UNIX-like systems that saves the e-mails to disk, interacts with mail-filter plugins, and serves IMAP and POP3 clients.
-- [Database][4] (MariaDB): Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
+- [MTA][2] ([Postfix][3]): Within Internet message handling services (MHS), a message transfer agent or mail transfer agent (MTA) or mail relay is software that transfers electronic mail messages from one computer to another using a client–server application architecture. An MTA implements both the client (sending) and server (receiving) portions of the Simple Mail Transfer Protocol.
+- [MDA][4] ([Dovecot][5]): A mail delivery agent or message delivery agent (MDA) is a computer software component that is responsible for the delivery of e-mail messages to a local recipient's mailbox. Also called an LDA, or local delivery agent.
+- [Database][6] ([MariaDB][7]): A database is an organized collection of data. A relational database, more restrictively, is a collection of schemas, tables, queries, reports, views, and other elements. Database designers typically organize the data to model aspects of reality in a way that supports processes requiring information.
 
 ![mail shizzles](https://user-images.githubusercontent.com/6718345/36928936-e136dc78-1e8a-11e8-9568-ebf1b001ea37.png)
 
@@ -31,6 +31,9 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 
 <!-- REFERENCES -->
 [1]:https://en.wikipedia.org/wiki/Email_client
-[2]:https://en.wikipedia.org/wiki/Postfix_(software)
-[3]:https://en.wikipedia.org/wiki/Dovecot_%28software%29
-[4]:https://en.wikipedia.org/wiki/MariaDB
+[2]:https://en.wikipedia.org/wiki/Message_transfer_agent
+[3]:https://en.wikipedia.org/wiki/Postfix_(software)
+[4]:https://en.wikipedia.org/wiki/Mail_delivery_agent
+[5]:https://en.wikipedia.org/wiki/Dovecot_%28software%29
+[6]:https://en.wikipedia.org/wiki/Database
+[7]:https://en.wikipedia.org/wiki/MariaDB
