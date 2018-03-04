@@ -4,9 +4,8 @@
 - [MDA][4] ([Dovecot][5]): is a "postman" or, more formally, a 'mail delivery agent' (MDA). It is used in the system to deliver/retrieve emails to/from a local recipient's mailbox.
 - [Database][6] ([MariaDB][7]): is a place to store information organized in schemas, tables, queries, reports, views, and other elements. It us used in the system to store user data.
 - [Mail filter][8] ([Sieve][9]): is an email processor. It is used in the system to automatically organize e-mails according to specified (user set) criteria.
-- [Content control][10] ([AMaViS][11]: determines whether content is available or blocked. It is used by the system as an interface between the MTA the content filters.
-
-to block emails that are suspected to contain viruses 
+- [Content control][10] ([AMaViS)][11]: determines whether content is blocked. It is used in the system as an interface between the MTA the content filters and either blocks or marks suspicious emails.
+- [Virus scanner][12]([ClamAV][13]): is a malicious software detector. It is used in the system as an engine for detecting trojans, viruses, malware & other threats.
 
 - [File system][?]:
 
@@ -53,4 +52,7 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 [9]:https://en.wikipedia.org/wiki/Sieve_(mail_filtering_language)
 [10]:https://en.wikipedia.org/wiki/Content-control_software
 [11]:https://en.wikipedia.org/wiki/Amavis
+[12]:https://en.wikipedia.org/wiki/Antivirus_software
+[13]:https://www.clamav.net/
 [?]:https://en.wikipedia.org/wiki/File_system
+
