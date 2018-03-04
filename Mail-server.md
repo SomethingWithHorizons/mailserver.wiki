@@ -14,7 +14,7 @@ John Doe, with an email account at example.org (johndo@example.org), sends an em
 1) The mail client offers the email and the users credentials to the MTA.
 2) The MDA, in turn, uses the credentials to see whether John is allowed to send emails from this server (i.e. is found in the database) and reports the result back to the MDA.
 3) The MTA retrieves the ip-address of its counterpart using DNS.
-4) THe MTA offers the email to is counterpart at example.info.
+4) The MTA offers the email to is counterpart at example.info.
 5) The mail client offers the email to the MDA to store in the Sent directory on the file system.
 
 *Receiving side (example.info)*
@@ -39,11 +39,13 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 - [Mailbox][18] ([directories][19]): storage. It is used in the system as the destination to which email messages are delivered (the equivalent of a letter box in the physical postal system).
 
 ### Communication protocols
-- [TCP][20]: 
-- [Socket][21]: 
-- [SQL][22]: 
-- [IMAP][23]: 
-- [LMTP][24]: 
+- [SMTP][25]: The Simple Mail Transfer Protocol (SMTP) is an Internet standard for electronic mail (email) transmission.
+- [TCP][20]: The Transmission Control Protocol (TCP) is one of the main protocols of the Internet protocol suite.
+- [UDP][25]: The User Datagram Protocol (UDP) is one of the core members of the Internet protocol suite.
+- [Socket][21]:  Unix domain socket or IPC socket (inter-process communication socket) is a data communications endpoint for exchanging data between processes executing on the same host operating system.
+- [SQL][22]: "sequel"; Structured Query Language is a language used in programming and designed for managing data held in a relational database management system (RDBMS).
+- [IMAP][23]: the Internet Message Access Protocol (IMAP) is an Internet standard protocol used by e-mail clients to retrieve e-mail messages from a mail server over a TCP/IP connection.
+- [LMTP][24]: The Local Mail Transfer Protocol (LMTP) is an extension of the Simple Mail Transfer Protocol (SMTP). It is designed as an alternative to normal SMTP for situations where the receiving side does not have a mail queue, such as a mail storage server acting as a Mail Delivery Agent (MDA).
 
 
 <!-- REFERENCES -->
@@ -71,3 +73,5 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 [22]:https://en.wikipedia.org/wiki/SQL
 [23]:https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol
 [24]:https://en.wikipedia.org/wiki/Local_Mail_Transfer_Protocol
+[25]:https://en.wikipedia.org/wiki/User_Datagram_Protocol
+[26]:https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
