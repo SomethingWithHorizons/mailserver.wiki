@@ -1,9 +1,20 @@
-## Elements
+## System components
 - [Mail client][1]: is an email reader or, more formally, a 'mail user agent' (MUA). It is used by the system users to access and manage their email.
 - [MTA][2] ([Postfix][3]): is an email relay or, more formally, a 'mail transfer agent' (MTA). It is used in the system to transfer email messages from one computer to another.
 - [MDA][4] ([Dovecot][5]): is a "postman" or, more formally, a 'mail delivery agent' (MDA). It is used in the system to deliver/retrieve emails to/from a local recipient's mailbox.
-- [Database][6] ([MariaDB][7]): A (relational) database is collection of data an organized in schemas, tables, queries, reports, views, and other elements. It us used in the system to store user data.
-- [Mail filter][7]
+- [Database][6] ([MariaDB][7]): is a place to store information organized in schemas, tables, queries, reports, views, and other elements. It us used in the system to store user data.
+- [Mail filter][8] ([Sieve][9]): is an email processor. It is used in the system to automatically organize e-mails according to specified (user set) criteria.
+- [Content control][10] ([AMaViS][11]: determines whether content is available or blocked. It is used by the system as an interface between the MTA the content filters.
+
+to block emails that are suspected to contain viruses 
+
+- [File system][?]:
+
+> :information_source: The server implemented by executing this tutorial uses only 'free and open source software' (FOSS).
+
+## Communication protocols
+
+- 
 
 ![mail shizzles](https://user-images.githubusercontent.com/6718345/36928936-e136dc78-1e8a-11e8-9568-ebf1b001ea37.png)
 
@@ -38,3 +49,8 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 [5]:https://en.wikipedia.org/wiki/Dovecot_%28software%29
 [6]:https://en.wikipedia.org/wiki/Database
 [7]:https://en.wikipedia.org/wiki/MariaDB
+[8]:https://en.wikipedia.org/wiki/Mail_filter
+[9]:https://en.wikipedia.org/wiki/Sieve_(mail_filtering_language)
+[10]:https://en.wikipedia.org/wiki/Content-control_software
+[11]:https://en.wikipedia.org/wiki/Amavis
+[?]:https://en.wikipedia.org/wiki/File_system
