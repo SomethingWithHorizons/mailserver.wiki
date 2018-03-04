@@ -20,7 +20,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
-1. Install OpenDKIM + Tools:
+1. Install OpenDKIM with MySQL backend support + Tools:
 
    ```shell
    apt install opendkim opendkim-tools libopendbx1-mysql
