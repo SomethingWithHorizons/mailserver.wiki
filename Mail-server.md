@@ -1,3 +1,9 @@
+## System overview
+
+![mail shizzles](https://user-images.githubusercontent.com/6718345/36928936-e136dc78-1e8a-11e8-9568-ebf1b001ea37.png)
+
+<!-- [mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png) -->
+
 ## System components
 - [Mail client][1]: is an email reader or, more formally, a 'mail user agent' (MUA). It is used by system users to access and manage their email.
 - [MTA][2] ([Postfix][3]): is an email relay or, more formally, a 'mail transfer agent' (MTA). It is used in the system to transfer email messages from one computer to another.
@@ -10,7 +16,7 @@
 - [TLS/SSL][16] ([Certificates][17]): are Transport Layer Security (TLS) / Secure Sockets Layer (SSL) cryptographic protocols. They are used by the system to provide network communications security.
 - [Mailbox][18] ([directories][19]): storage. It is used in the system as the destination to which email messages are delivered (the equivalent of a letter box in the physical postal system).
 
-> :information_source: This guide uses only ['free and open source software' (FOSS)][20]!
+# :information_source: This guide uses only ['free and open source software' (FOSS)][20]!
 
 ## Communication protocols
 - TCP
@@ -18,10 +24,6 @@
 - SQL
 - IMAP
 - LMTP
-
-![mail shizzles](https://user-images.githubusercontent.com/6718345/36928936-e136dc78-1e8a-11e8-9568-ebf1b001ea37.png)
-
-<!-- [mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png) -->
 
 ## Proces
 Sending an email from one person to another: John Doe (with an email account at example.org) is sending an email to Jane Doe (with an email account at example.info). 
@@ -39,9 +41,6 @@ Sending an email from one person to another: John Doe (with an email account at 
 * If the address is valid, the mail is checked (6) for viruses (7) and is scored on likelihood of it being spam (8)
 * The mail is now send to the MDA (9), using sieve (10) to determine where the mail should be stored.
 When Jane opens her mail, her mail client checks for new emails and finds the mail from John, which is then retrieved. (11) 
-
-
-
 
 
 <!-- REFERENCES -->
