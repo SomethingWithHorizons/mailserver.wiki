@@ -53,13 +53,6 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
    `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
-3. Create the following files:
-
-   ```shell
-   mkdir -p /etc/opendkim
-   touch /etc/opendkim/KeyTable /etc/opendkim/SigningTable
-   ```
-
 4. Tell postfix to use opendkim: 
 
    ```shell
@@ -75,32 +68,11 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
 5. Generate DKIM key (this step can be repeated for every domain you own):
 
    ```shell
-   # create storage location of keys
-   mkdir -p /etc/opendkim/keys/example.org
-   cd /etc/opendkim/keys/example.org
+   # Download https://raw.githubusercontent.com/SomethingWithHorizons/mailserver/master/generate-dkim.sh
+   wget https://raw.githubusercontent.com/SomethingWithHorizons/mailserver/master/generate-dkim.sh
 
-   # generate the actual key
-   opendkim-genkey --restrict --bits=4096 --selector=mail --domain=example.org
-
-   # restrict private key to opendkim user/group
-   chown opendkim:opendkim mail.private
-   ```
-
-6. Append mapping information within `/etc/opendkim/KeyTable`: 
-
-   ```diff
-   + mail._domainkey.example.org example.org:mail:/etc/opendkim/keys/example.org/mail.private
-   ```
-
-7. Append signing information within `/etc/opendkim/SigningTable`:
-
-    ```diff
-   + *@example.org mail._domainkey.example.org
-   ```
-
-8. Restart OpenDKIM:
-   ```shell
-   service opendkim restart
+   # generate key
+   ./generate-dkim.sh --domain=example.org
    ```
 
 9. Configure DNS:
@@ -108,8 +80,6 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    | Domain          | Type | Content               |
    | ----------------|:----:| ---------------------:|
    | mail._domainkey | TXT  | v=DKIM1; h=sha256; k=rsa; s=email; p=MIICIjANB... |
-
-   :information_source: Copy the the text between `( )` of `/etc/opendkim/keys/example.org/mail.txt`. Remove all `"` and whitespaces/linebreaks.
 
 <!--REFERENCES-->
 - https://fossies.org/linux/opendkim/opendkim/README.SQL
