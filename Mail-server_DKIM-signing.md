@@ -81,5 +81,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    | ----------------|:----:| ---------------------:|
    | mail._domainkey | TXT  | v=DKIM1; h=sha256; k=rsa; s=email; p=MIICIjANB... |
 
-<!--REFERENCES-->
+<!-- REFERENCES -->
+[1]:Mail-server_Database-preparation
+
 - https://fossies.org/linux/opendkim/opendkim/README.SQL
