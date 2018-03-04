@@ -16,8 +16,6 @@
 - [TLS/SSL][16] ([Certificates][17]): are Transport Layer Security (TLS) / Secure Sockets Layer (SSL) cryptographic protocols. They are used by the system to provide network communications security.
 - [Mailbox][18] ([directories][19]): storage. It is used in the system as the destination to which email messages are delivered (the equivalent of a letter box in the physical postal system).
 
-# :information_source: This guide uses only ['free and open source software' (FOSS)][20]!
-
 ## Communication protocols
 - TCP
 - Socket
@@ -64,4 +62,3 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 [18]:https://en.wikipedia.org/wiki/Email_box
 [19]:https://en.wikipedia.org/wiki/Directory_(computing)
 [20]:https://en.wikipedia.org/wiki/Free_and_open-source_software
-
