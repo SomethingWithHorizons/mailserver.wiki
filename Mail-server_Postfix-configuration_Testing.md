@@ -33,6 +33,12 @@ test -z `postmap -q foo.bar@example.com mysql:/etc/postfix/mysql-virtual-alias-m
 test john.doe@example.org = `postmap -q john.doe@example.org mysql:/etc/postfix/mysql-email2email.cf` && echo PASSED || echo FAILED
 test -z `postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-email2email.cf` && echo PASSED || echo FAILED
 ```
+
+Optionally you can run the following command to run the tests
+```shell
+wget -qO- https://raw.githubusercontent.com/SomethingWithHorizons/mailserver/master/tests/postfix-mysql.sh | bash
+```
+
 <!-- REFERENCES -->
 [1]:Mail-server_Postfix-MySQL-configuration
 [2]:Mail-server_Example-data-import
