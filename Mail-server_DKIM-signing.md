@@ -23,7 +23,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
 1. Install OpenDKIM + Tools:
 
    ```shell
-   apt install opendkim opendkim-tools
+   apt install opendkim opendkim-tools libopendbx1-mysql
    ```
 
 2. Edit `/etc/opendkim.conf`:
