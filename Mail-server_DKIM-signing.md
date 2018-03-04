@@ -34,8 +34,8 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      #Domain                 example.com
      #KeyFile                /etc/dkimkeys/dkim.key
      #Selector               2007
-   + KeyTable                refile:/etc/opendkim/KeyTable
-   + SigningTable            refile:/etc/opendkim/SigningTable
+   + SigningTable dsn:mysql://mailadmin:<MYSQL PASSWORD>@127.0.0.1/mailserver/table=dkim?keycol=name?datacol=id
+   + KeyTable     dsn:mysql://mailadmin:<MYSQL PASSWORD>@127.0.0.1/mailserver/table=dkim?keycol=id?datacol=name,selector,private_key
  
      # Socket smtp://localhost
      #
