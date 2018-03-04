@@ -51,6 +51,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    - #Socket                  inet:8892@localhost
    + Socket                  inet:8892@localhost
    ```
+   `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
 
 3. Create the following files:
 
