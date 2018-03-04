@@ -70,11 +70,11 @@ Configure Postfix to use Dovecot as its authorization mechanism.
 
    > :information_source: *Port 25 (SMTP) is used for server to server e-mail submission. This was historically also used for human - server e-mail relaying, however because SMTP port 25 does not necessarily require authentication many ISPs block port 25 to prevent erroneously configured (open) relay servers that are infamous to be used for spammers. Submission (587) requires  authentication in all cases, therefore this is the safer option to use.
 
-3. Restart Dovecot and Postfix to effectuate the changes: 
+3. Reload Dovecot and Postfix to effectuate the changes: 
 
    ```shell
-   service dovecot restart
-   service postfix restart
+   service dovecot reload
+   service postfix reload
    ```
 
 <!-- REFERENCES -->
