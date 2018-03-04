@@ -1,8 +1,8 @@
 ## Elements
-- Mail client: email reader or, more formally, mail user agent (MUA); computer programs in the category of groupware environments used to access and manage a user's email.
+- [Mail client][1]: email reader or, more formally, mail user agent (MUA); computer programs in the category of groupware environments used to access and manage a user's email.
 - [MTA][2] (Postfix): Free and open-source mail transfer agent (MTA) that routes and delivers e-mail.
 - [MDA][3] (Dovecot): Free and open-source Mail Delivery Agent (MDA) for Linux/UNIX-like systems that saves the e-mails to disk, interacts with mail-filter plugins, and serves IMAP and POP3 clients.
-- [DataBase][4] (MariaDB): Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
+- [Database][4] (MariaDB): Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
 
 ![mail shizzles](https://user-images.githubusercontent.com/6718345/36928936-e136dc78-1e8a-11e8-9568-ebf1b001ea37.png)
 
