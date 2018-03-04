@@ -4,12 +4,15 @@
 - [MDA][4] ([Dovecot][5]): is a "postman" or, more formally, a 'mail delivery agent' (MDA). It is used in the system to deliver/retrieve emails to/from a local recipient's mailbox.
 - [Database][6] ([MariaDB][7]): is a place to store information organized in schemas, tables, queries, reports, views, and other elements. It us used in the system to store user data.
 - [Mail filter][8] ([Sieve][9]): is an email processor. It is used in the system to automatically organize e-mails according to specified (user set) criteria.
-- [Content control][10] ([AMaViS)][11]: determines whether content is blocked. It is used in the system as an interface between the MTA the content filters and either blocks or marks suspicious emails.
-- [Virus scanner][12]([ClamAV][13]): is a malicious software detector. It is used in the system as an engine for detecting trojans, viruses, malware & other threats.
+- [Content control][10] ([AMaViS)][11]: is the interface between the MTA and content filter engines. It is used in the system to either block suspicious emails or mark them with a spam score.
+- [Virus scanner][12]([ClamAV][13]): is a malicious software detector. It is used in the system as its engine to detect trojans, viruses, malware & other threats.
+- [Spam filter][14][Spamassasin][15]: is a system to separate worthless (often undesired / bulk) from the valuable emails. It is used in the system as its engine to score emails on its undesirability.
+
+distiquishe uses a variety of spam-detection techniques,
 
 - [File system][?]:
 
-> :information_source: The server implemented by executing this tutorial uses only 'free and open source software' (FOSS).
+> :information_source: This guide uses only 'free and open source software' (FOSS)!
 
 ## Communication protocols
 
@@ -43,16 +46,18 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 <!-- REFERENCES -->
 [1]:https://en.wikipedia.org/wiki/Email_client
 [2]:https://en.wikipedia.org/wiki/Message_transfer_agent
-[3]:https://en.wikipedia.org/wiki/Postfix_(software)
+[3]:http://www.postfix.org/
 [4]:https://en.wikipedia.org/wiki/Mail_delivery_agent
-[5]:https://en.wikipedia.org/wiki/Dovecot_%28software%29
+[5]:https://www.dovecot.org/
 [6]:https://en.wikipedia.org/wiki/Database
-[7]:https://en.wikipedia.org/wiki/MariaDB
+[7]:https://mariadb.org/
 [8]:https://en.wikipedia.org/wiki/Mail_filter
-[9]:https://en.wikipedia.org/wiki/Sieve_(mail_filtering_language)
+[9]:http://sieve.info/
 [10]:https://en.wikipedia.org/wiki/Content-control_software
-[11]:https://en.wikipedia.org/wiki/Amavis
+[11]:https://www.amavis.org/
 [12]:https://en.wikipedia.org/wiki/Antivirus_software
 [13]:https://www.clamav.net/
 [?]:https://en.wikipedia.org/wiki/File_system
+
+https://en.wikipedia.org/wiki/Free_and_open-source_software
 
