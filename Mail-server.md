@@ -39,11 +39,11 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 - [Mailbox][18] ([directories][19]): storage. It is used in the system as the destination to which email messages are delivered (the equivalent of a letter box in the physical postal system).
 
 ### Communication protocols
-- TCP
-- Socket
-- SQL
-- IMAP
-- LMTP
+- TCP: 
+- Socket: 
+- SQL: 
+- IMAP: 
+- LMTP: 
 
 
 <!-- REFERENCES -->
