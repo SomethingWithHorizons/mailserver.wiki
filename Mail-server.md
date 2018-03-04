@@ -5,14 +5,14 @@
 <!-- [mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png) -->
 
 ## Example proces
-Sending an email from one person to another: John Doe (with an email account at example.org) is sending an email to Jane Doe (with an email account at example.info). 
+Sending an email from one person to another: John Doe (with an email account at example.org: johndo@example.org) is sending an email to Jane Doe (with an email account at example.info: janedoe@example.info).
 
-*Example.org side*
+*Sending side (example.org)*
 
-* The mail client authenticates with the MTA at example.org (via the MDA) to see if John is allowed to send an email from this server. (1)
-* Once authorization is established, the mail client sends the email to the MTA of example.org. (2) 
-* The MTA of example.org connects to the MTA of example.info and tries to offer the mail. (3)
-* Once the MTA of example.org is done sending the email, it is forwarded to the MDA, which uses a mail filter to determine where the mail should be stored, and writes it to file. (4)
+* The mail client authenticates by sending the user's credentials (via the MTA) to the MDA at example.org. The MDA, in turn, uses the credentials to see whether John is allowed to send emails from this server (i.e. is found in the database). (1)
+* The MTA retrieves the ipaddress of its counterpart using DNS. (2) 
+* The MTA offers the email to is counterpart at example.info. (3)
+* The mail client offers the email to the MDA to have it stored on the file system in the Sent directory. (4)
 
 *Example.info side*
 
