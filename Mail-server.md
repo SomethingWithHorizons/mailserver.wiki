@@ -4,6 +4,23 @@
 
 <!-- [mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png) -->
 
+## Proces
+Sending an email from one person to another: John Doe (with an email account at example.org) is sending an email to Jane Doe (with an email account at example.info). 
+
+### Example.org side
+
+* The mail client authenticates with the MTA at example.org (via the MDA) to see if John is allowed to send an email from this server. (1)
+* Once authorization is established, the mail client sends the email to the MTA of example.org. (2) 
+* The MTA of example.org connects to the MTA of example.info and tries to offer the mail. (3)
+* Once the MTA of example.org is done sending the email, it is forwarded to the MDA, which uses a mail filter to determine where the mail should be stored, and writes it to file. (4)
+
+### Example.info side
+
+* The MTA of example.info checks whether the mail being received is valid (i.e. addressed to someone the MTA knows). (5) 
+* If the address is valid, the mail is checked (6) for viruses (7) and is scored on likelihood of it being spam (8)
+* The mail is now send to the MDA (9), using sieve (10) to determine where the mail should be stored.
+When Jane opens her mail, her mail client checks for new emails and finds the mail from John, which is then retrieved. (11)
+
 ## System components
 - [Mail client][1]: is an email reader or, more formally, a 'mail user agent' (MUA). It is used by system users to access and manage their email.
 - [MTA][2] ([Postfix][3]): is an email relay or, more formally, a 'mail transfer agent' (MTA). It is used in the system to transfer email messages from one computer to another.
@@ -22,23 +39,6 @@
 - SQL
 - IMAP
 - LMTP
-
-## Proces
-Sending an email from one person to another: John Doe (with an email account at example.org) is sending an email to Jane Doe (with an email account at example.info). 
-
-### Example.org side
-
-* The mail client authenticates with the MTA at example.org (via the MDA) to see if John is allowed to send an email from this server. (1)
-* Once authorization is established, the mail client sends the email to the MTA of example.org. (2) 
-* The MTA of example.org connects to the MTA of example.info and tries to offer the mail. (3)
-* Once the MTA of example.org is done sending the email, it is forwarded to the MDA, which uses a mail filter to determine where the mail should be stored, and writes it to file. (4)
-
-### Example.info side
-
-* The MTA of example.info checks whether the mail being received is valid (i.e. addressed to someone the MTA knows). (5) 
-* If the address is valid, the mail is checked (6) for viruses (7) and is scored on likelihood of it being spam (8)
-* The mail is now send to the MDA (9), using sieve (10) to determine where the mail should be stored.
-When Jane opens her mail, her mail client checks for new emails and finds the mail from John, which is then retrieved. (11) 
 
 
 <!-- REFERENCES -->
