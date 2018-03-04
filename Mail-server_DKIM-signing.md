@@ -72,7 +72,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    wget https://raw.githubusercontent.com/SomethingWithHorizons/mailserver/master/generate-dkim.sh
 
    # generate key
-   ./generate-dkim.sh --domain=example.org
+   bash generate-dkim.sh --domain=example.org
    ```
 
 9. Configure DNS:
