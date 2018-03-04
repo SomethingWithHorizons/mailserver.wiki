@@ -1,22 +1,23 @@
 ## System components
-- [Mail client][1]: is an email reader or, more formally, a 'mail user agent' (MUA). It is used by the system users to access and manage their email.
+- [Mail client][1]: is an email reader or, more formally, a 'mail user agent' (MUA). It is used by system users to access and manage their email.
 - [MTA][2] ([Postfix][3]): is an email relay or, more formally, a 'mail transfer agent' (MTA). It is used in the system to transfer email messages from one computer to another.
 - [MDA][4] ([Dovecot][5]): is a "postman" or, more formally, a 'mail delivery agent' (MDA). It is used in the system to deliver/retrieve emails to/from a local recipient's mailbox.
 - [Database][6] ([MariaDB][7]): is a place to store information organized in schemas, tables, queries, reports, views, and other elements. It us used in the system to store user data.
 - [Mail filter][8] ([Sieve][9]): is an email processor. It is used in the system to automatically organize e-mails according to specified (user set) criteria.
 - [Content control][10] ([AMaViS)][11]: is the interface between the MTA and content filter engines. It is used in the system to either block suspicious emails or mark them with a spam score.
-- [Virus scanner][12]([ClamAV][13]): is a malicious software detector. It is used in the system as its engine to detect trojans, viruses, malware & other threats.
-- [Spam filter][14][Spamassasin][15]: is a system to separate worthless (often undesired / bulk) from the valuable emails. It is used in the system as its engine to score emails on its undesirability.
+- [Virus scanner][12]([ClamAV][13]): is a malicious software detector. It is used in the system to detect trojans, viruses, malware & other threats.
+- [Spam filter][14]([Spamassasin])[15]: is a system to separate worthless (often undesired/bulk) emails from the valuable ones. It is used in the system to score emails on its undesirability.
+- [TLS/SSL][16]([Certificates][17]): are Transport Layer Security (TLS) / Secure Sockets Layer (SSL) cryptographic protocols. They are used by the system to provide network communications security.
+- [Mailbox][18] ([directories][19]): storage location. It is used in the system as the destination to which electronic mail messages are delivered (the equivalent of a letter box in the physical postal system).
 
-distiquishe uses a variety of spam-detection techniques,
-
-- [File system][?]:
-
-> :information_source: This guide uses only 'free and open source software' (FOSS)!
+> :information_source: This guide uses only ['free and open source software' (FOSS)][20]!
 
 ## Communication protocols
-
-- 
+- TCP
+- Socket
+- SQL
+- IMAP
+- LMTP
 
 ![mail shizzles](https://user-images.githubusercontent.com/6718345/36928936-e136dc78-1e8a-11e8-9568-ebf1b001ea37.png)
 
@@ -57,7 +58,11 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 [11]:https://www.amavis.org/
 [12]:https://en.wikipedia.org/wiki/Antivirus_software
 [13]:https://www.clamav.net/
-[?]:https://en.wikipedia.org/wiki/File_system
-
-https://en.wikipedia.org/wiki/Free_and_open-source_software
+[14]:https://en.wikipedia.org/wiki/Spam_assassin
+[15]:https://spamassassin.apache.org/
+[16]:https://en.wikipedia.org/wiki/Transport_Layer_Security
+[17]:https://en.wikipedia.org/wiki/Transport_Layer_Security#Digital_certificates
+[18]:https://en.wikipedia.org/wiki/Email_box
+[19]:https://en.wikipedia.org/wiki/Directory_(computing)
+[20]:https://en.wikipedia.org/wiki/Free_and_open-source_software
 
