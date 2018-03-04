@@ -1,8 +1,8 @@
 ## Elements
 - [Mail client][1]: is an email reader or, more formally, a 'mail user agent' (MUA). It is used by the system users to access and manage their email.
-- [MTA][2] ([Postfix][3]): is an email relay or, more formally: 'mail transfer agent' (MTA). It transfers email messages from one computer to another using a client–server application architecture using the Simple Mail Transfer Protocol (SMTP).
-- [MDA][4] ([Dovecot][5]): A mail delivery agent or message delivery agent (MDA) is a computer software component that is responsible for the delivery of e-mail messages to a local recipient's mailbox.
-- [Database][6] ([MariaDB][7]): A database is an organized collection of data. A relational database, more restrictively, is a collection of schemas, tables, queries, reports, views, and other elements. Database designers typically organize the data to model aspects of reality in a way that supports processes requiring information.
+- [MTA][2] ([Postfix][3]): is an email relay or, more formally, a 'mail transfer agent' (MTA). It transfers email messages from one computer to another.
+- [MDA][4] ([Dovecot][5]): is a "postman" or, more formally, a 'mail delivery agent' (MDA). It delivers/retrieces emails to/from a local recipient's mailbox.
+- [Database][6] ([MariaDB][7]): A (relational) database is an organized collection of data. A relational database, more restrictively, is a collection of schemas, tables, queries, reports, views, and other elements. Database designers typically organize the data to model aspects of reality in a way that supports processes requiring information.
 - [Mail filter][7]
 
 ![mail shizzles](https://user-images.githubusercontent.com/6718345/36928936-e136dc78-1e8a-11e8-9568-ebf1b001ea37.png)
