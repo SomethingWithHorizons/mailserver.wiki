@@ -18,13 +18,12 @@ Set-up the following DNS records at your domain registrar to define the required
 
 ## Firewall
 Make sure the following `TCP` ports are open/forwarded to `mailserver`:
-- 25 (SMTP - server to server)
-- 80 (HTTP - client to server)
-- 443 (HTTPS - client to server)
-- 587 (SMTP - client to server)
-- 993 (IMAP - Server to client)
-
-<!-- REFERENCES --
+- TCP/25 (SMTP - server to server)
+- TCP/80 (HTTP - client to server)
+- TCP/443 (HTTPS - client to server)
+- TCP/587 (SMTP - client to server)
+- TCP/993 (IMAP - client to server)
+- TCP/4190 (MANAGESIEVE - client to server)
 
 <!-- REFERENCES -->
 [1]:https://pressable.com/blog/2014/12/23/dns-record-types-explained/
