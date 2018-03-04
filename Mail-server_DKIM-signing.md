@@ -34,8 +34,8 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      #Domain                 example.com
      #KeyFile                /etc/dkimkeys/dkim.key
      #Selector               2007
-   + SigningTable dsn:mysql://mailadmin:<MYSQL PASSWORD>@127.0.0.1/mailserver/table=dkim?keycol=name?datacol=id
-   + KeyTable     dsn:mysql://mailadmin:<MYSQL PASSWORD>@127.0.0.1/mailserver/table=dkim?keycol=id?datacol=name,selector,private_key
+   + SigningTable dsn:mysql://mailadmin:<MYSQL PASSWORD>@127.0.0.1/mailserver/table=dkim?keycol=domain?datacol=id
+   + KeyTable     dsn:mysql://mailadmin:<MYSQL PASSWORD>@127.0.0.1/mailserver/table=dkim?keycol=id?datacol=domain,selector,private_key
  
      # Socket smtp://localhost
      #
@@ -48,7 +48,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      # ##  inet:port                   to listen on all interfaces
      # ##  local:/path/to/socket       to listen on a UNIX domain socket
      #
-   - Socket                  local:/var/run/opendkim/opendkim.sockt
+   - Socket                  local:/var/run/opendkim/opendkim.sock
    + Socket                  inet:8892@localhost
    ```
    `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
