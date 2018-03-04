@@ -1,5 +1,5 @@
 ## Elements
-- [MUA][1]: Is a computer program in the category of groupware environments used to access and manage a user's email (aka: e-mail client).
+- [MUA][1] (Mail client): Is a computer program in the category of groupware environments used to access and manage a user's email.
 - [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers e-mail.
 - [Dovecot][3]: Free and open-source Mail Delivery Agent (MDA) for Linux/UNIX-like systems that saves the e-mails to disk, interacts with mail-filter plugins, and serves IMAP and POP3 clients.
 - [MariaDB][4]: Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
