@@ -13,7 +13,7 @@ John Doe, with an email account at example.org (johndo@example.org), sends an em
 2) The MDA, in turn, uses the credentials to see whether John is allowed to send emails from this server (i.e. is found in the database) and reports the result back to the MDA.
 3) The MTA retrieves the ip-address of its counterpart using DNS.
 4) THe MTA offers the email to is counterpart at example.info.
-5) The mail client offers the email to the MDA to have it stored on the file system in the Sent directory.
+5) The mail client offers the email to the MDA to store in the Sent directory on the file system.
 
 *Receiving side (example.info)*
 
