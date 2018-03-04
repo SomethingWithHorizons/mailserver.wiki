@@ -1,6 +1,8 @@
 # System overview
 
-![mail shizzles](https://user-images.githubusercontent.com/6718345/36949944-1eceb8f2-1fef-11e8-9e44-0c8567f580d3.png)
+
+![mail shizzles](https://user-images.githubusercontent.com/6718345/36950635-11fa6d6a-1ff9-11e8-9a29-2d5f4f3b2d60.png)
+
 
 <!-- [mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png) -->
 
