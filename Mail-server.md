@@ -5,10 +5,10 @@
 - [Database][6] ([MariaDB][7]): is a place to store information organized in schemas, tables, queries, reports, views, and other elements. It us used in the system to store user data.
 - [Mail filter][8] ([Sieve][9]): is an email processor. It is used in the system to automatically organize e-mails according to specified (user set) criteria.
 - [Content control][10] ([AMaViS)][11]: is the interface between the MTA and content filter engines. It is used in the system to either block suspicious emails or mark them with a spam score.
-- [Virus scanner][12]([ClamAV][13]): is a malicious software detector. It is used in the system to detect trojans, viruses, malware & other threats.
-- [Spam filter][14]([Spamassasin])[15]: is a system to separate worthless (often undesired/bulk) emails from the valuable ones. It is used in the system to score emails on its undesirability.
-- [TLS/SSL][16]([Certificates][17]): are Transport Layer Security (TLS) / Secure Sockets Layer (SSL) cryptographic protocols. They are used by the system to provide network communications security.
-- [Mailbox][18] ([directories][19]): storage location. It is used in the system as the destination to which electronic mail messages are delivered (the equivalent of a letter box in the physical postal system).
+- [Virus scanner][12] ([ClamAV][13]): is a malicious software detector. It is used in the system to detect trojans, viruses, malware & other threats.
+- [Spam filter][14] ([Spamassasin][15]): is a system to separate worthless (often undesired/bulk) emails from the valuable ones. It is used in the system to score emails on its undesirability.
+- [TLS/SSL][16] ([Certificates][17]): are Transport Layer Security (TLS) / Secure Sockets Layer (SSL) cryptographic protocols. They are used by the system to provide network communications security.
+- [Mailbox][18] ([directories][19]): storage. It is used in the system as the destination to which electronic mail messages are delivered (the equivalent of a letter box in the physical postal system).
 
 > :information_source: This guide uses only ['free and open source software' (FOSS)][20]!
 
