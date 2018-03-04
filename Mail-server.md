@@ -14,7 +14,7 @@ John Doe, with an email account at example.org (johndo@example.org), sends an em
 * The MTA offers the email to is counterpart at example.info. (3)
 * The mail client offers the email to the MDA to have it stored on the file system in the Sent directory. (4)
 
-*Example.info side*
+*Receiving side (example.info)*
 
 * The MTA of example.info checks whether the mail being received is valid (i.e. addressed to someone the MTA knows). (5) 
 * If the address is valid, the mail is checked (6) for viruses (7) and is scored on likelihood of it being spam (8)
