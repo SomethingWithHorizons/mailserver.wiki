@@ -6,11 +6,14 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    
    ```sql
    CREATE TABLE `mailserver`.`dkim` (
+     `id` INT(10) UNSIGNED NOT NULL auto_increment,
      `domain` VARCHAR(63) COLLATE utf8_unicode_ci NOT NULL,
      `selector` VARCHAR(127) COLLATE utf8_unicode_ci NOT NULL DEFAULT 'mail',
      `private_key` TEXT COLLATE utf8_unicode_ci NOT NULL,
      `public_key` TEXT COLLATE utf8_unicode_ci NOT NULL,
-     PRIMARY KEY (`domain`, `selector`),
+     PRIMARY KEY (`id`),
+     INDEX (`domain`),
+     UNIQUE (`domain`, `selector`),
      CONSTRAINT `dkim_domain_domains_name` 
        FOREIGN KEY (`domain`) REFERENCES `domains` (`name`) 
          ON DELETE CASCADE ON UPDATE CASCADE
