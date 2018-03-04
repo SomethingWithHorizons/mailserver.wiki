@@ -1,6 +1,7 @@
 ## Elements
 [Mailserver][1]: Subsystem consists of the following functional components:
 
+- [MUA][5]: Is a computer program in the category of groupware environments used to access and manage a user's email (aka e-mail client).
 - [Postfix][2]: Free and open-source mail transfer agent (MTA) that routes and delivers e-mail.
 - [Dovecot][3]: Free and open-source Mail Delivery Agent (MDA) for Linux/UNIX-like systems that saves the e-mails to disk, interacts with mail-filter plugins, and serves IMAP and POP3 clients.
 - [MariaDB][4]: Community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
@@ -35,3 +36,4 @@ When Jane opens her mail, her mail client checks for new emails and finds the ma
 [2]:https://en.wikipedia.org/wiki/Postfix_(software)
 [3]:https://en.wikipedia.org/wiki/Dovecot_%28software%29
 [4]:https://en.wikipedia.org/wiki/MariaDB
+[5]:https://en.wikipedia.org/wiki/Email_client
