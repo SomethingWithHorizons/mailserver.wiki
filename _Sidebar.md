@@ -37,7 +37,7 @@
 ***
 
 4. Extras
-   - [DKIM signing (15%)](Mail-server_DKIM-signing)
+   - [DKIM signing (30%)](Mail-server_DKIM-signing)
    - DMARC setup (0%)
    - Setting up fail2ban (0%)
    - Client configuration
