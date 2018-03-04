@@ -9,10 +9,11 @@ John Doe, with an email account at example.org (johndo@example.org), sends an em
 
 *Sending side (example.org)*
 
-* The mail client authenticates by sending the user's credentials (via the MTA) to the MDA at example.org. The MDA, in turn, uses the credentials to see whether John is allowed to send emails from this server (i.e. is found in the database). (1)
-* The MTA retrieves the ipaddress of its counterpart using DNS. (2) 
-* The MTA offers the email to is counterpart at example.info. (3)
-* The mail client offers the email to the MDA to have it stored on the file system in the Sent directory. (4)
+1) The mail client offers the email and the users credentials to the MTA.
+2) to the MDA at example.org. The MDA, in turn, uses the credentials to see whether John is allowed to send emails from this server (i.e. is found in the database) and reports the result back to the MDA.
+3) The MTA retrieves the ipaddress of its counterpart using DNS.
+4) offers the email to is counterpart at example.info.
+5) The mail client offers the email to the MDA to have it stored on the file system in the Sent directory.
 
 *Receiving side (example.info)*
 
