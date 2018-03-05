@@ -40,7 +40,7 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
    apt install arj bzip2 cabextract cpio file gzip nomarch pax unrar-free unzip zip
    ```
 
-3. Add clamav user to the amavis group and vice versa providing the rights that enable them to scan files on disk:
+3. Add the clamav user to the amavis group and vice versa providing them with the rights enabling them to scan files on disk:
 
    ```shell
    adduser clamav amavis
