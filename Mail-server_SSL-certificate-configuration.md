@@ -1,10 +1,11 @@
 <!-- GOAL ONE-LINER -->
 Generate a self-signed SSL certificate and configure the mail server to use it.
  
-> :warning: **WARNING:** Using self-signed certificates in _operational_ context is discouraged. These self-signed certificates will therefore be replaced by certificates signed by a trusted-third party at a later stage using this guide.
 
 <!-- RATIONALE -->
 An early test SSL certificate is required to be able to test the security configuration settings of the mail server, regarding both the incoming/outgoing e-mail and IMAP connections.
+
+> :warning: **WARNING:** Using self-signed certificates in _operational_ context is discouraged. These self-signed certificates will therefore be replaced by certificates signed by a trusted-third party at a later stage using this guide.
 
 <!-- NUANCE -->
 
