@@ -40,23 +40,23 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
    apt install arj bzip2 cabextract cpio file gzip nomarch pax unrar-free unzip zip
    ```
 
-3. Add the clamav user to the amavis group and vice versa providing them with the rights enabling them to scan files on disk:
+3. Add the clamav user to the amavis group and vice versa to provide them with the user permissions required to scan files on disk:
 
    ```shell
    adduser clamav amavis
    adduser amavis clamav
    ```
 
-   > :information_source: The default behaviour of Clamav will fit our needs. A daemon is launched (clamd) and signatures are fetched every day.
+   > :information_source: The default behavior of Clamav fits our needs. A daemon is launched (clamd) and signatures are fetched every day.
 
-4. Create a directory for Razor to store logging, configuration and register the identity of the locally running service to the Razor servers to enable Razor retrieving the distributed spam detection data:
+4. Create a "razor-agent.conf" file in AMaViS' homdir to store razor configuration settings and register an identity of the locally running Razor instance to the Razor servers to have Razor retrieve its distributed spam detection data:
 
    ```shell
    su - amavis -c 'razor-admin -create'
    su - amavis -c 'razor-admin -register'
    ```
 
-5. Edit `/etc/amavis/conf.d/15-content_filter_mode` to activate antivirus detection and spam scoring in Amavis:
+5. Edit `/etc/amavis/conf.d/15-content_filter_mode` to have AMaViS activate antivirus detection and spam scoring:
    ```diff
    - #@bypass_virus_checks_maps = (
    - #   \%bypass_virus_checks, \@bypass_virus_checks_acl, \$bypass_virus_checks_re);
