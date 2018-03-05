@@ -3,7 +3,7 @@
 -->
 
 <!-- GOAL ONE-LINER -->
-Have Amavis check and mark e-mail their spam-score and check for viruses.
+Have AMaViS check for malicious software in e-mails and have it mark e-mail with spam-scores.
 
 <!-- RATIONALE -->
 <!-- NUANCE -->
