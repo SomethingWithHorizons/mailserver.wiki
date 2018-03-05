@@ -25,7 +25,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    >
    > :bulb: You can check the FQDN setting by issuing: `hostname --fqdn` and checking whether it returns the domain you have registered (e.g. `example.org`).
    >
-   > :warning: **WARNING** This step requires you to have executed the steps in [DNS Preparation][1]!
+   > :warning: **WARNING** This step requires the [DNS Preparation][1] steps to be executed!
 
 
 2. Install required packages:
