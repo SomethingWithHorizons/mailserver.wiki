@@ -1,25 +1,20 @@
 # System overview
-
+To explain how the mailserver operates, consider the following example where John Doe, with an email account at example.org (johndoe@example.org), sends an email to Jane Doe, with an email account at example.info (janedoe@example.info):
 
 ![mail overview](https://user-images.githubusercontent.com/6719775/36996976-7a31fe2e-20b8-11e8-88dd-0a4747649f58.png)
-
-
-<!-- [mail overview](https://user-images.githubusercontent.com/6719775/36924930-de32c222-1e70-11e8-8294-06ccb425dd72.png) -->
-
-## Example process
-John Doe, with an email account at example.org (johndo@example.org), sends an email to Jane Doe, with an email account at example.info (janedoe@example.info):
 
 *Sending side (example.org)*
 
 1) The mail client offers the email and the users credentials to the MTA.
-2) The MDA, in turn, uses the credentials to see whether John is allowed to send emails from this server (i.e. is found in the database) and reports the result back to the MDA.
-3) The MTA retrieves the ip-address of its counterpart using DNS.
-4) The MTA offers the email to is counterpart at example.info.
-5) The mail client offers the email to the MDA to store in the Sent directory on the file system.
+2) The MTA forwards the credentials to the MDA, which uses the credentials to see whether John is allowed to send emails from this server (i.e. is found in the database) and reports the result back to the MDA.
+3) The MTA resolves the "example.info" domain name using DNS to determine the ip-address of the mailserver being targeted.
+4) The MTA offers the email to the receiving MTA.
+5) The mail client sends the mail to MDA for storage. 
+
 
 *Receiving side (example.info)*
 
-* The MTA of example.info checks whether the mail being received is valid (i.e. addressed to someone the MTA knows). (5) 
+6) The MTA of example.info checks whether the mail being received is valid (i.e. addressed to someone the MTA knows). (5) 
 * If the address is valid, the mail is checked (6) for viruses (7) and is scored on likelihood of it being spam (8)
 * The mail is now send to the MDA (9), using sieve (10) to determine where the mail should be stored.
 When Jane opens her mail, her mail client checks for new emails and finds the mail from John, which is then retrieved. (11)
