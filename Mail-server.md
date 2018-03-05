@@ -1,7 +1,7 @@
 # System overview
 To explain how the mailserver operates, consider the following example where John Doe, with an email account at example.org (johndoe@example.org), sends an email to Jane Doe, with an email account at example.info (janedoe@example.info):
 
-![mail overview](https://user-images.githubusercontent.com/6719775/36996976-7a31fe2e-20b8-11e8-88dd-0a4747649f58.png)
+![mail shizzles](https://user-images.githubusercontent.com/6718345/36999751-6a99c934-20c1-11e8-9128-8d881a69e258.png)
 
 *Sending side (example.org)*
 
