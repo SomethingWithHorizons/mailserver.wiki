@@ -49,7 +49,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
 
    > :information_source: The default behavior of Clamav fits our needs. A daemon is launched (clamd) and signatures are fetched every day.
 
-4. Create a "razor-agent.conf" file in AMaViS' homdir to store razor configuration settings and register an identity of the locally running Razor instance to the Razor servers to have Razor retrieve its distributed spam detection data:
+4. Create a "razor-agent.conf" file in AMaViS' homdir to store Razor configuration settings and register an identity of the locally running Razor instance to the Razor servers to have it retrieve distributed spam detection data:
 
    ```shell
    su - amavis -c 'razor-admin -create'
@@ -68,7 +68,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    + @bypass_spam_checks_maps = (
    +    \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
    ```
-5. Edit `/etc/amavis/conf.d/50-user` to stop bouncing e-mails that are marked as spam, and rather accept them for future processing (e.g. Sieve-filter them to a user client accessible Junk folder):
+5. Edit `/etc/amavis/conf.d/50-user` to stop "bouncing" e-mails that are marked as spam, but rather accept them for future processing (e.g. Sieve-filtering them to a user client accessible Junk folder):
 
    ```diff
    # See /usr/share/doc/amavisd-new/ for documentation and examples of
@@ -77,7 +77,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    + $final_banned_destiny     = D_PASS;
    + $final_spam_destiny       = D_PASS;
    ```
-   > :information_source: note that we are editing the user file and not the defaults file. This allows keeping the default configuration to be unaffected. 
+   > :information_source: note that the _user_ file_ is edited and not the _defaults_ file. This allows keeping for keeping the default configuration clean / unaffected by these settings that are super imposed onto the defaults. This is not necessarily required but is good practice acknowledging a multi-user environment.
 
 
 5. Restart the services to effectuate the changes:
@@ -87,15 +87,15 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    service clamav-freshclam restart
    service amavis restart
    ```
-   > :warning: **WARNING:** `clamav-freshclam` is likely to start updating after the restart. During the update, clamav might respond in a seemingly erroneous manner!
+   > :warning: **WARNING:** `clamav-freshclam` is likely to start updating after the restart. During the update, ClamAV might respond in a seemingly erroneous manner! <!-- Add how one can detect that the update is finished (e.g. what log files to check). -->
 
-6. Configure Postfix to send the e-mails to amavis for content filtering:
+6. Configure Postfix to send the e-mails to AMaViS for content filtering:
 
    ```shell
    postconf -e "content_filter = smtp-amavis:[127.0.0.1]:10024"
    ```
 
-7. Edit `/etc/postfix/master.cf` to enable the callback interface on postfix on which amavis can return the processed e-mail:
+7. Edit `/etc/postfix/master.cf` to enable Postfix' callback-interface for AMaViS to return the processed e-mail on:
 
    1. Find the `pickup` transport service add the following two lines immediately below it:
       ```diff
@@ -134,7 +134,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
       +      -o receive_override_options=no_header_body_checks,no_unknown_recipient_checks
       ```
 
-3. Restart postfix to effectuate changes:
+3. Restart Postfix to effectuate changes:
 
    ```shell
    service postfix restart
