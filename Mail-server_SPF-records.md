@@ -12,7 +12,7 @@ Set-up the following DNS record at your domain registrar:
 | @       | TXT   | v=spf1 mx -all        |
 
 > :information_source: _The SPF record above tells that we use version `1` of `SPF`, that only the resolved `MX` address is allowed to send e-mails and that everything else should be blocked (`-all`)_.
-
-All available options are explained [the Openspf site][1].
+>
+> :information_source: All available options are explained [the Openspf site][1].
 
 [1]:http://www.openspf.org/SPF_Record_Syntax
