@@ -40,7 +40,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    apt install arj bzip2 cabextract cpio file gzip nomarch pax unrar-free unzip zip
    ```
 
-3. Add the clamav user to the amavis group and vice versa to provide them with the user permissions required to scan files on disk:
+3. Add the clamav user to the amavis group and vice versa to provide both with the user permissions required to scan files on disk:
 
    ```shell
    adduser clamav amavis
