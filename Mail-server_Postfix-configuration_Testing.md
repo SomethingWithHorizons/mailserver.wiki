@@ -34,10 +34,10 @@ test john.doe@example.org = `postmap -q john.doe@example.org mysql:/etc/postfix/
 test -z `postmap -q jane.doe@example.org mysql:/etc/postfix/mysql-email2email.cf` && echo PASSED || echo FAILED
 ```
 
-Optionally you can run the following command to run tests
-```shell
-wget -qO- https://raw.githubusercontent.com/SomethingWithHorizons/mailserver/master/tests/postfix-mysql.sh | bash
-```
+> :bulb: Issue the following command to download and run all tests using a script:
+> ```shell
+> wget -qO- https://raw.githubusercontent.com/SomethingWithHorizons/mailserver/master/tests/postfix-mysql.sh | bash
+> ```
 
 <!-- REFERENCES -->
 [1]:Mail-server_Postfix-MySQL-configuration
