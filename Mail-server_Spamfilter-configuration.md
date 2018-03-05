@@ -40,7 +40,7 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
    apt install arj bzip2 cabextract cpio file gzip nomarch pax unrar-free unzip zip
    ```
 
-3. Add clamav user to the amavis group and vice versa in order for Clamav to have access to scan files:
+3. Add clamav user to the amavis group and vice versa providing the rights that enable them to scan files on disk:
 
    ```shell
    adduser clamav amavis
@@ -48,25 +48,15 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
    ```
 
    > :information_source: The default behaviour of Clamav will fit our needs. A daemon is launched (clamd) and signatures are fetched every day.
-   >
-   > :bulb: For more Clamav configuration options, check the configuration files in /etc/clamav.
 
-4. Enable Razor and Pyzormust usage:
+4. Create a directory for Razor to store logging, configuration and register the identity of the locally running service to the Razor servers to enable Razor retrieving the distributed spam detection data:
+
    ```shell
    su - amavis -c 'razor-admin -create'
    su - amavis -c 'razor-admin -register'
    ```
 
-<!--- !!! Move to Testing !!! -->
- 4. Test whether Pyzor works correctly:
-      1. Issue: 
-         ```shell   
-         echo "test" | spamassassin -D pyzor 2>&1 
-         ```
-      2. Check whether output presented by the previous command includes: `2.0 PYZOR_CHECK            Listed in Pyzor (http://pyzor.sf.net/)`
-<!--- END !!! Move to Testing !!! -->
-
-5. Edit `/etc/amavis/conf.d/15-content_filter_mode` to activate spam and antivirus detection in Amavis:
+5. Edit `/etc/amavis/conf.d/15-content_filter_mode` to activate antivirus detection and spam scoring in Amavis:
    ```diff
    - #@bypass_virus_checks_maps = (
    - #   \%bypass_virus_checks, \@bypass_virus_checks_acl, \$bypass_virus_checks_re);
@@ -78,7 +68,7 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
    + @bypass_spam_checks_maps = (
    +    \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
    ```
-5. Edit `/etc/amavis/conf.d/50-user` to prevent bouncing e-mails that are marked as spam, but rather accept them for future processing (e.g. Sieve-filter them to a user client accessible Junk folder):
+5. Edit `/etc/amavis/conf.d/50-user` to stop bouncing e-mails that are marked as spam, and rather accept them for future processing (e.g. Sieve-filter them to a user client accessible Junk folder):
 
    ```diff
    # See /usr/share/doc/amavisd-new/ for documentation and examples of
@@ -87,7 +77,7 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
    + $final_banned_destiny     = D_PASS;
    + $final_spam_destiny       = D_PASS;
    ```
-
+   > :information_source: note that we are editing the user file and not the defaults file. This allows keeping the default configuration to be unaffected. 
 
 
 5. Restart the services to effectuate the changes:
@@ -97,13 +87,15 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
    service clamav-freshclam restart
    service amavis restart
    ```
+   > :warning: **WARNING:** `clamav-freshclam` is likely to start updating after the restart. During the update, clamav might respond in a seemingly erroneous manner!
 
-6. Instruct Postfix to use Amavis
+6. Configure Postfix to send the e-mails to amavis for content filtering:
+
    ```shell
    postconf -e "content_filter = smtp-amavis:[127.0.0.1]:10024"
    ```
 
-7. Edit `/etc/postfix/master.cf`
+7. Edit `/etc/postfix/master.cf` to enable the callback interface on postfix on which amavis can return the processed e-mail:
 
    1. Find the `pickup` transport service add the following two lines immediately below it:
       ```diff
@@ -142,7 +134,7 @@ Have Amavis check and mark e-mail their spam-score and check for viruses.
       +      -o receive_override_options=no_header_body_checks,no_unknown_recipient_checks
       ```
 
-3. Restart postfix to effectuate changes
+3. Restart postfix to effectuate changes:
 
    ```shell
    service postfix restart
