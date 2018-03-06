@@ -26,7 +26,7 @@ Setting the following server sided settings offers users with a default first li
      }
    ```
 
-2. Edit `/etc/dovecot/conf.d/90-sieve.conf`:
+2. Edit `/etc/dovecot/conf.d/90-sieve.conf` to enable the option to specify a separated rule set that can be processed discretely separated chronologically from other rule sets (in this case to be run "after" other rule sets e.g. user-specified ones):
 
    ```diff
      # Identical to sieve_before, only the specified scripts are executed after the
