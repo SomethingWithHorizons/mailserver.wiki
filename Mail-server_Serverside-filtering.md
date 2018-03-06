@@ -26,7 +26,7 @@ Setting the following server sided settings offers users with a default first li
      }
    ```
 
-2. Edit `/etc/dovecot/conf.d/90-sieve.conf` to define the path to the directory that will contain the rule set that is to be run after other rules (e.g. as user-specific ones):
+2. Edit `/etc/dovecot/conf.d/90-sieve.conf` to define the path to the directory that will contain the rule set that is to be run "after" other rules (e.g. as user-specific ones):
 
    ```diff
      # Identical to sieve_before, only the specified scripts are executed after the
