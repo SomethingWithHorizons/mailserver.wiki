@@ -23,7 +23,7 @@
    9. [Serverside filtering (80%)](Mail-server_Serverside-filtering)
    10. [SPF records (75%)](Mail-server_SPF-records)
    11. User Management (0%)
-2. [Webmail (10%)](Webmail)
+2. [Webmail (50%)](Webmail)
    1. [Package installation (60%)](Webmail_Package-installation)
    2. [Configure webserver (65%)](Webmail_Configure-webserver)
    3. [Configure rainloop (30%)](Webmail_Configure-rainloop)   
