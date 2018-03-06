@@ -38,13 +38,13 @@ Setting the following server sided settings offers users with a default first li
    + sieve_after = /etc/dovecot/sieve-after
    ```
 
-3. Create `sieve-after` directory:
+3. Create `sieve-after` directory correspondingly:
 
    ```shell
    mkdir /etc/dovecot/sieve-after
    ```
 
-4. Create `/etc/dovecot/sieve-after/spam-to-folder.sieve`:
+4. Create `/etc/dovecot/sieve-after/spam-to-folder.sieve` and populate it with the rule to filter mails that have their header marked with the `X-Spam-Status: Yes` to the `Junk` folder:
 
    ```diff
    + require ["fileinto","mailbox"];
@@ -55,13 +55,13 @@ Setting the following server sided settings offers users with a default first li
    + }
    ```
 
-5. Convert .sieve file to .svbin:
+5. Convert the .sieve file to .svbin; a format that sieve "understands":
 
    ```shell
    sievec /etc/dovecot/sieve-after/spam-to-folder.sieve
    ```
 
-6. Restart Dovecot service:
+6. Restart Dovecot service to effectuate the changes:
 
    ```shell
    service dovecot reload
