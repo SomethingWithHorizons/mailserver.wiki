@@ -3,12 +3,15 @@
 -->
 
 <!-- GOAL ONE-LINER -->
-Server side filtering with Sieve
+Filter spam (to the user-accessible `Junk` folder) server sided.
 
 <!-- RATIONALE -->
-Will move mails with `X-Spam-Status` header, which is added by [spamfilter][1], to `Junk` folder.
+Spam is a fact of life when it comes to e-mail. Without filtering it, spam could flood the users inboxes with unsolicited e-mails and obfuscate important e-mails, potentially to a level that it would even render the mailserver useless. 
+
+Setting the following server sided settings offers users with a default first line of defense against having their inboxes filled up with unwanted e-mails, based on sane spam identifying criteria. The most obvious spam e-mails (having their header marked with the `X-Spam-Status: Yes` by the [spamfilter AMaViS][1]) will be filtered to the user accessible `Junk` folder.
 
 <!-- NUANCE -->
+> :information_source: This default behavior can be overruled by the users of the mailserver using their client of choice.
 
 ## Procedure
 <!-- NARRATIVE FORM -->
