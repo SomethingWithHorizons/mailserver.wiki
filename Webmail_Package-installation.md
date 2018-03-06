@@ -13,14 +13,14 @@
 
 <!-- STEP BY STEP -->
 
-1. Install the supportive packages from the Apt-repositories:
+1. Install supportive packages from the Apt-repositories:
 
    ```shell
    # Install the http(web)server with PHP support
    apt install -y wget unzip nginx php-fpm php-curl php-dom
    ```
 
-2. Install the main webmail client application (Rainloop) manually:
+2. Install the main webmail client application (Rainloop), by downloading and unpacking it manually:
    ```shell
    # Download the zip archive containing the required files, unzip it, and remove the archive itself:
    wget -O /tmp/rainloop.zip https://www.rainloop.net/repository/webmail/rainloop-community-latest.zip
