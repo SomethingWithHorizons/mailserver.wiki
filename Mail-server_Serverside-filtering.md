@@ -16,7 +16,7 @@ Setting the following server sided settings offers users with a default first li
 ## Procedure
 <!-- NARRATIVE FORM -->
 <!-- STEP BY STEP -->
-1. Edit `/etc/dovecot/conf.d/20-lmtp.conf`:
+1. Edit `/etc/dovecot/conf.d/20-lmtp.conf` to enable the use of plugins adding 'sieve' (the plugin to provide the actual separation of the email files and have them stored to their designated directories):
 
    ```diff
      protocol lmtp {
