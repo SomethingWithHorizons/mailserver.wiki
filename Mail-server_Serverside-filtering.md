@@ -11,7 +11,7 @@ Spam is a fact of life when it comes to e-mail. Without filtering it, spam could
 Setting the following server sided settings offers users with a default first line of defense against having their inboxes filled up with unwanted e-mails, based on sane spam identifying criteria. The most obvious spam e-mails (having their header marked with the `X-Spam-Status: Yes` by the [spamfilter AMaViS][1]) will be filtered to the user accessible `Junk` folder.
 
 <!-- NUANCE -->
-> :information_source: This default behavior can be overruled by the users of the mailserver using their client of choice.
+> :information_source: This default server behavior can be overruled by users using their client of choice.
 
 ## Procedure
 <!-- NARRATIVE FORM -->
