@@ -55,7 +55,7 @@ Setting the following server sided settings offers users with a default first li
    + }
    ```
 
-5. Convert the human readable .sieve file to .svbin of a format that sieve "understands":
+5. Convert the created, human readable, .sieve file to an .svbin format that sieve "understands":
 
    ```shell
    sievec /etc/dovecot/sieve-after/spam-to-folder.sieve
