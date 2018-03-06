@@ -22,7 +22,7 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
 1. Create the self-signed certificate and corresponding key (accepting all defaults) that will be used later to set up SSL:
    ```shell
    # Generation
-   openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 365 -nodes -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem -subj "/C=UK/ST=Warwickshire/L=Leamington/O=OrgName/OU=IT Department/CN=example.com"
+   openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem -subj "/C=UK/ST=Warwickshire/L=Leamington/O=OrgName/OU=IT Department/CN=example.com"
 
    # Permission change
    chmod 640 /etc/ssl/private/mailserver.pem
