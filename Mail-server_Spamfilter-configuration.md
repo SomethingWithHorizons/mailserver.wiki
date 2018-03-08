@@ -117,7 +117,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
       cleanup   unix  n       -       y       -       0       cleanup
       ```
 
-   1. _Append_ the following to the _end_ of the file to define the communication protocol to use (the first part) and to define the return address to receive AMaViS' answers on (the second part):
+   1. _Append_ the following to the _end_ of the file to declare the communication protocol (the first part) and to declare the return address to receive AMaViS' answers on (the second part):
       ```diff
       + smtp-amavis     unix    -       -       -       -       2       smtp
       +      -o smtp_data_done_timeout=1200
