@@ -3,7 +3,7 @@
          ```shell   
          echo "test" | spamassassin -D pyzor 2>&1 
          ```
-      2. Check whether output presented by the previous command includes: `2.0 PYZOR_CHECK            Listed in Pyzor (http://pyzor.sf.net/)`
+      2. Check whether the table presented by the previous command includes: `2.0 PYZOR_CHECK            Listed in Pyzor (http://pyzor.sf.net/)`
 
 2. Test<!-- Add what is tested in this step!!! -->:
 
