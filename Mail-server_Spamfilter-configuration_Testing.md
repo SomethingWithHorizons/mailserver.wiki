@@ -6,7 +6,7 @@
    2. Check whether the table presented by the previous command includes: `2.0 PYZOR_CHECK            Listed in Pyzor (http://pyzor.sf.net/)`
 
 2. Test whether a spam score is added to mail headers <!-- elaborate on what is tested in this step!!! -->:
-   1. Issue the following command to send a prototypical spam message (that is designed to be recognized as spam and thus get a spam score assigned):
+   1. Issue the following command to send a prototypical spam message (that is designed to be recognized as spam and should thus get a spam score assigned):
       ```shell
       swaks --to john.doe@example.org --server localhost --data /usr/share/doc/spamassassin/examples/sample-spam.txt
       ```
