@@ -80,7 +80,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    + @bypass_spam_checks_maps = (
    +    \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
    ```
-5. Edit `/etc/amavis/conf.d/50-user` to stop "bouncing" e-mails that are marked as spam, but rather accept them for future processing (e.g. Sieve-filtering them to a user client accessible Junk folder):
+5. Edit `/etc/amavis/conf.d/50-user` to accept mails marked as spam for future (Sieve) processing instead of "[bouncing][3]" them and to have AMaViS accept all domains for its processing:
 
    ```diff
    # See /usr/share/doc/amavisd-new/ for documentation and examples of
@@ -88,7 +88,10 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    #
    + $final_banned_destiny     = D_PASS;
    + $final_spam_destiny       = D_PASS;
+   + @local_domains_acl = ( "." );
    ```
+   > `( "." )` is technically an empty domain; tricking AMaViS to implicitly accept every domain for its processing. Normally there would be an explicit comma separated list of domains defined there. However, that would be inconvenient as it would mean that when a domain is added to MariaDB it will additionally have to be added here too in order to receive spam scores (in short: This trick has AMaViS accept all, to prevent having to keep a double administration of domains).
+   >
    > :information_source: note that the _user_ file_ is edited and not the _defaults_ file. This allows keeping for keeping the default configuration clean / unaffected by these settings that are super imposed onto the defaults. This is not necessarily required but is good practice acknowledging a multi-user environment.
 
 
@@ -158,3 +161,4 @@ Adapted from the Ubuntu documentation (Community Help Wiki): [PostfixAmavisNew][
 <!-- REFERENCES -->
 [1]:DNS-preparation
 [2]:https://help.ubuntu.com/community/PostfixAmavisNew
+[3]:https://en.wikipedia.org/wiki/Bounce_message
