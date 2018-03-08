@@ -58,10 +58,22 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
 
 5. Edit `/etc/amavis/conf.d/15-content_filter_mode` to have AMaViS activate antivirus detection and spam scoring:
    ```diff
+     #
+     # Default antivirus checking mode
+     # Please note, that anti-virus checking is DISABLED by
+     # default.
+     # If You wish to enable it, please uncomment the following lines:
+
    - #@bypass_virus_checks_maps = (
    - #   \%bypass_virus_checks, \@bypass_virus_checks_acl, \$bypass_virus_checks_re);
    + @bypass_virus_checks_maps = (
    +    \%bypass_virus_checks, \@bypass_virus_checks_acl, \$bypass_virus_checks_re);
+
+     #
+     # Default SPAM checking mode
+     # Please note, that anti-spam checking is DISABLED by
+     # default.
+     # If You wish to enable it, please uncomment the following lines:
 
    - #@bypass_spam_checks_maps = (
    - #   \%bypass_spam_checks, \@bypass_spam_checks_acl, \$bypass_spam_checks_re);
