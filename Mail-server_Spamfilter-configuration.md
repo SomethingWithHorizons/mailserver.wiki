@@ -109,7 +109,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
 
 7. Edit `/etc/postfix/master.cf` to enable Postfix' callback-interface for AMaViS to return the processed e-mail on:
 
-   1. Find the `pickup` transport service add the following two lines immediately below it:
+   1. Find the `pickup` transport service add the following two lines immediately below it to prevent generated spam-report messages from being marked as spam themselves:
       ```diff
       pickup    unix  n       -       y       60      1       pickup
       +  -o content_filter=
