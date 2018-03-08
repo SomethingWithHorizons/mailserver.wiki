@@ -23,7 +23,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
 
    > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`).
    >
-   > :bulb: You can check the FQDN setting by issuing: `hostname --fqdn` and checking whether it returns the domain you have registered (e.g. `example.org`).
+   > :bulb: You can check the FQDN setting by issuing: `hostname --fqdn` that should return the domain you have registered (e.g. `example.org`).
    >
    > :warning: **WARNING** This step requires the [DNS Preparation][1] steps to be executed!
 
