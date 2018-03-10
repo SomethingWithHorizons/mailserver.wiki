@@ -7,7 +7,7 @@ INSERT INTO `domains` SET `name` = 'example.org';
 ### Update
 :warning: All users addresses will be updated as well. Please doublecheck the `aliases` table manually.
 ```sql
-INSERT INTO `domains` SET `name` = 'example.com' WHERE `name` = 'example.org';
+UPDATE `domains` SET `name` = 'example.com' WHERE `name` = 'example.org';
 ```
 
 ### Remove
