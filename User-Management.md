@@ -50,5 +50,5 @@ UPDATE `aliases` SET `target` = 'john.doe@example.org' WHERE `domain` = 'example
 
 ### Remove
 ```sql
-DELETE FROM `aliases` SET WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
+DELETE FROM `aliases` WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
 ```
