@@ -1,13 +1,14 @@
-1. Generate a `dhparam.pem` file:
+1. Generate a `dhparam.pem` file<!-- EXPLAIN WHY? -->:
    ```shell
    openssl dhparam -out /etc/nginx/dhparam.pem 2048
    ```
+   :bulb: Grab a cup of coffe as this can take a while (how long exactly depends on your server's CPU power).
 
 2. Create `/etc/nginx/ssl_params`:
 
    ```diff
-   ssl_certificate /etc/letsencrypt/live/imap.example.org/fullchain.pem;
-   ssl_certificate_key /etc/letsencrypt/live/imap.example.org/privkey.pem;
+   ssl_certificate </etc/letsencrypt/live/imap.example.org>/fullchain.pem;
+   ssl_certificate_key </etc/letsencrypt/live/imap.example.org>/privkey.pem;
 
    ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
    ssl_ciphers EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH;
@@ -17,6 +18,7 @@
 
    ssl_dhparam dhparam.pem;
    ```
+   > Replace `</etc/letsencrypt/live/imap.example.org>` with the path noted during the certificate request.
 
 3. Create a new default vhost for HTTPS connections `/etc/nginx/sites-enabled/default-https`:
    ```diff
