@@ -20,14 +20,14 @@ Set-up the following DNS records at your domain registrar to define the required
 Make sure the following `TCP` ports are open/forwarded:
 
 ### Mailserver
-- TCP/25 (SMTP - server to server)
-- TCP/587 (SMTP - client to server)
-- TCP/993 (IMAP - client to server)
-- TCP/4190 (MANAGESIEVE - client to server)
+- TCP/25 (SMTP - server to server) <!-- EXPLAIN WHY -->
+- TCP/587 (SMTP - client to server) <!-- EXPLAIN WHY -->
+- TCP/993 (IMAP - client to server) <!-- EXPLAIN WHY -->
+- TCP/4190 (MANAGESIEVE - client to server) <!-- EXPLAIN WHY -->
 
 ### Proxyserver
-- TCP/80 (HTTP - client to server)
-- TCP/443 (HTTPS - client to server)
+- TCP/80 (HTTP - client to server) <!-- EXPLAIN WHY (to be able to request Let's Encrypt certificates)? -->
+- TCP/443 (HTTPS - client to server) <!-- EXPLAIN WHY (to enable https connections to the webmail)? -->
 
 <!-- REFERENCES -->
 [1]:https://pressable.com/blog/2014/12/23/dns-record-types-explained/
