@@ -10,7 +10,7 @@
    >
    > `default_type "text/plain"` instructs nginx to serve the contents in plain text format.
    >
-   > `root /var/www/letsencrypt;` intructs nginx to start looking for the file at the given path.
+   > `root /var/www/letsencrypt;` intructs nginx to start looking for the dir at the given path.
 
 2. Create `/var/www/letsencrypt/.well-known`:
 
