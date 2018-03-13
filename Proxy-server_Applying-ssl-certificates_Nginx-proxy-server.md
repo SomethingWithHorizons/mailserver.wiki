@@ -18,7 +18,7 @@
    +
    + ssl_dhparam dhparam.pem;
    ```
-   > Replace the path `</etc/letsencrypt/live/imap.example.org>` with the path noted in the last step of [certificate creation][1].
+<!--   > Replace the path `</etc/letsencrypt/live/imap.example.org>` with the path noted in the last step of [certificate creation][1]. -->
 
 3. Create a new default vhost for HTTPS connections `/etc/nginx/sites-enabled/default-https`:
    ```diff
