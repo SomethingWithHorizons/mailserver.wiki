@@ -35,34 +35,35 @@
 
 4. Create a new vhost for webmail `/etc/nginx/sites-enabled/webmail`:
    ```diff
-   server {
-       listen 80;
-       include letsencrypt_params;
-   
-       server_name webmail.example.org;
+   + server {
+   +     listen 80;
+   +     include letsencrypt_params;
+   + 
+   +     server_name webmail.example.org;
+   + 
+   +     location / {
+   +         return 301 https://webmail.example.org;
+   +     }
+   + }
 
-       location / {
-           return 301 https://webmail.example.org;
-       }
-   }
+   + server {
+   +     listen 443 ssl http2;
+   +     include ssl_params;
 
-   server {
-       listen 443 ssl http2;
-       include ssl_params;
-
-       server_name webmail.example.org;
-   
-       location / {
-           include proxy_params;
-           proxy_pass http://<WEBMAIL IP>:80;
-       }
-   }
+   +     server_name webmail.example.org;
+   + 
+   +     location / {
+   +         include proxy_params;
+   +         proxy_pass http://<WEBMAIL IP>:80;
+   +     }
+   + }
    ```
 
    > Change the `<WEBMAIL IP>` to the IP assigned to your webmail server/container
    >
    > This step can be repeated for every HTTP/HTTPS service you want to host
 
+<!-- Reload settings - or maybe even restart nginx service? -->
 
 <!-- REFERENCES -->
 [1]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server_Ssl-certificates
