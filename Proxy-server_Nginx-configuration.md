@@ -23,11 +23,7 @@
    ```diff
    server {
        listen 80 default_server;
-
-       location ^~ /.well-known {
-           default_type "text/plain";
-           root /var/www/letsencrypt;
-       }
+       include letsencrypt_params;
 
        location / {
            root /var/www/html;
