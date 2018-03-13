@@ -8,7 +8,7 @@
    ```
    > `.well-known` is the directory to be used by 'Let's Encrypt' (e.g. at http://www.example.org/.well-known/).
    >
-   > `default_type "text/plain"` instructs nginx to serve what is in .well-known in plain text format.
+   > `default_type "text/plain"` instructs nginx to serve the .well-known contents in plain text format.
    >
    > `root /var/www/letsencrypt;` intructs nginx to start looking for the file at the given path.
 
