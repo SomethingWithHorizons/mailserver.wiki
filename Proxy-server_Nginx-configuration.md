@@ -12,19 +12,19 @@
    >
    > `root /var/www/letsencrypt` intructs nginx to start looking for the dir at the given path.
 
-2. Create `/var/www/letsencrypt/.well-known` and its ownership to 'www-data' to provide ngnx with read/write access to the said directory for Let's encrypt to use later:
+2. Create `/var/www/letsencrypt/.well-known` and its ownership to 'www-data' to provide nginx with read/write access to the said directory for Let's encrypt to use later:
 
    ```shell
    mkdir -p /var/www/letsencrypt/.well-known
    chown -R www-data:www-data /var/www/letsencrypt
    ````
 
-3. Disable NGINX's default vhost so it can be redefined in the next step:
+3. Disable nginx' default vhost so it can be redefined in the next step:
    ```shell
    unlink /etc/nginx/sites-enabled/default
    ````
 
-4. Create a new default vhost `/etc/nginx/sites-enabled/default-http` to have an 'Let's encrypt' enabled default:
+4. Create a new default vhost `/etc/nginx/sites-enabled/default-http` to have nginx serve a 'Let's encrypt' https (SLL) enabled default:
    ```diff
    server {
 
@@ -39,7 +39,7 @@
    }
    ```
 
-5. Reload NGINX service to have the changes effectuated:
+5. Reload nginx service to have the changes effectuated:
    ```shell
    service nginx reload
    ```
