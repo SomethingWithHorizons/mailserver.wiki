@@ -19,15 +19,17 @@
    chown -R www-data:www-data /var/www/letsencrypt
    ````
 
-3. Disable NGINX's default host:
+3. Disable NGINX's default vhost so it can be redefined in the next step:
    ```shell
    unlink /etc/nginx/sites-enabled/default
    ````
 
-4. Create a new default vhost `/etc/nginx/sites-enabled/default-http`:
+4. Create a new default vhost `/etc/nginx/sites-enabled/default-http` to have an 'Let's encrypt' enabled default:
    ```diff
    server {
+
        listen 80 default_server;
+
        include letsencrypt_params;
 
        location / {
@@ -37,7 +39,7 @@
    }
    ```
 
-5. Reload NGINX service:
+5. Reload NGINX service to have the changes effectuated:
    ```shell
    service nginx reload
    ```
