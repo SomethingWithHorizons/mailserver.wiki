@@ -25,4 +25,5 @@
       >   Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
       >   Donating to EFF:                    https://eff.org/donate-le
       > ```
-2. Note: `/etc/letsencrypt/live/imap.example.org` to use later (the path leading upto the fullchain.pem).
+
+2. Note the: `/etc/letsencrypt/live/imap.example.org` to use later (the path leading up-to the fullchain.pem file) as presented in the 'success' message.
