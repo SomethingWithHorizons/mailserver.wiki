@@ -12,7 +12,7 @@
    >
    > `root /var/www/letsencrypt` intructs nginx to start looking for the dir at the given path.
 
-2. Create `/var/www/letsencrypt/.well-known` and its ownership to 'www-data' to provide nginx with read/write access to the said directory for Let's encrypt to use later:
+2. Create `/var/www/letsencrypt/.well-known` and its ownership to 'www-data' to provide nginx with read access to the said directory for Let's encrypt to use later:
 
    ```shell
    mkdir -p /var/www/letsencrypt/.well-known
