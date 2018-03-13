@@ -26,17 +26,17 @@
 
 4. Create a new default vhost `/etc/nginx/sites-enabled/default-http` to have nginx serve defaults that are configured to be prepared for Let's Encrypt certificate deployment/renewal:
    ```diff
-   server {
-
-       listen 80 default_server;
-
-       include letsencrypt_params;
-
-       location / {
-           root /var/www/html;
-           index index.nginx-debian.html;
-       }
-   }
+   + server {
+   +
+   +    listen 80 default_server;
+   +
+   +    include letsencrypt_params;
+   +
+   +    location / {
+   +        root /var/www/html;
+   +        index index.nginx-debian.html;
+   +    }
+   + }
    ```
 
 5. Reload nginx service to have the changes effectuated:
