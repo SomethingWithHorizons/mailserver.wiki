@@ -29,7 +29,7 @@
    3. [Configure rainloop (30%)](Webmail_Configure-rainloop)   
 3. [Proxy Server (30%)](Proxy-server)
    1. [Package installation (35%)](Proxy-server_Package-installation)
-   2. [NGINX configuration (40%)](Proxy-server_Nginx-configuration)
+   2. [NGINX configuration (70%)](Proxy-server_Nginx-configuration)
    3. [Creating SSL certificates (15%)](Proxy-server_Ssl-certificates)
    4. Applying SSL certificates
       - [NGINX/Proxyserver (25%)](Proxy-server_Applying-ssl-certificates_Nginx-proxy-server)
