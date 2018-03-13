@@ -17,13 +17,17 @@ Set-up the following DNS records at your domain registrar to define the required
 > `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `mail` (the specific 'A' record) as the alias target. E.g. imap.example.org -> mail.example.org.
 
 ## Firewall
-Make sure the following `TCP` ports are open/forwarded to `mailserver`:
+Make sure the following `TCP` ports are open/forwarded
+
+### Mailserver:
 - TCP/25 (SMTP - server to server)
-- TCP/80 (HTTP - client to server)
-- TCP/443 (HTTPS - client to server)
 - TCP/587 (SMTP - client to server)
 - TCP/993 (IMAP - client to server)
 - TCP/4190 (MANAGESIEVE - client to server)
+
+### Proxyserver
+- TCP/80 (HTTP - client to server)
+- TCP/443 (HTTPS - client to server)
 
 <!-- REFERENCES -->
 [1]:https://pressable.com/blog/2014/12/23/dns-record-types-explained/
