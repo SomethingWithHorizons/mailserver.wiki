@@ -18,7 +18,7 @@
 
    ssl_dhparam dhparam.pem;
    ```
-   > Replace `</etc/letsencrypt/live/imap.example.org>` with the path noted during the certificate request.
+   > Replace `</etc/letsencrypt/live/imap.example.org>` with the path noted in the last step of [certificate creation][1].
 
 3. Create a new default vhost for HTTPS connections `/etc/nginx/sites-enabled/default-https`:
    ```diff
@@ -62,3 +62,7 @@
    > Change the `<WEBMAIL IP>` to the IP assigned to your webmail server/container
    >
    > This step can be repeated for every HTTP/HTTPS service you want to host
+
+
+<!-- REFERENCES -->
+[1]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server_Ssl-certificates
