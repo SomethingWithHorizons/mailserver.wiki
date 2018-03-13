@@ -11,7 +11,7 @@
 
    2. Accept the Terms of Service of Letsencrypt.
 
-   If successful you'll see the following message
+   If successful you'll see the following message:
 
       > ```
       > IMPORTANT NOTES:
