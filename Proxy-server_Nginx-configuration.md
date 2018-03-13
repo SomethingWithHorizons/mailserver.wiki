@@ -24,7 +24,7 @@
    unlink /etc/nginx/sites-enabled/default
    ````
 
-4. Create a new default vhost `/etc/nginx/sites-enabled/default-http` to have nginx serve a 'Let's encrypt' https (SSL) enabled default:
+4. Create a new default vhost `/etc/nginx/sites-enabled/default-http` to have nginx serve defaults that are configured for Let's Encrypt certificate deployment/renewal:
    ```diff
    server {
 
