@@ -6,7 +6,7 @@
    +     root /var/www/letsencrypt;
    + }
    ```
-   > `.well-known` is the file expected by 'Let's Encrypt' (e.g. from http://www.example.org/.well-known).
+   > `.well-known` is the file expected by 'Let's Encrypt' (e.g. at http://www.example.org/.well-known).
    >
    > `default_type "text/plain"` instructs nginx to serve the .well-known in plain text format.
    >
