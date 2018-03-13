@@ -19,7 +19,7 @@ Set-up the following DNS records at your domain registrar to define the required
 ## Firewall
 Make sure the following `TCP` ports are open/forwarded
 
-### Mailserver:
+### Mailserver
 - TCP/25 (SMTP - server to server)
 - TCP/587 (SMTP - client to server)
 - TCP/993 (IMAP - client to server)
