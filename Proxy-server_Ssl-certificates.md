@@ -1,10 +1,10 @@
-1. Request a certificate
+1. Request a certificate to be used by the various webinterfaces of the mail server:
 
    ```shell
    certbot certonly --webroot --webroot-path=/var/www/letsencrypt \
-        -d imap.example.org \
-        -d smtp.example.org \
-        -d webmail.example.org
+       -d imap.example.org \
+       -d smtp.example.org \
+       -d webmail.example.org
    ```
 
    1. When asked, enter your personal e-mail address.
