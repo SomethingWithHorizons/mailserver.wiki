@@ -6,4 +6,4 @@ apt install -y nginx certbot
 ```
 
 <!-- REFERENCES -->
-[1]:Automatically enable HTTPS on your website with EFF's Certbot, deploying Let's Encrypt certificates.
+[1]:https://certbot.eff.org/
