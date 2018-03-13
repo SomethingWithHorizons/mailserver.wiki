@@ -1,4 +1,4 @@
-'nginx' serves HTTP(S) requests and '[certbot][1]' deploys (requests and maintains) the Let's Encrypt certificates to secure communicative connections.
+'nginx' serves HTTP(S) requests and '[certbot][1]' deploys (requests and maintains) the Let's Encrypt certificates to secure communicative connections over the internet.
 
 ## Procedure
 ```shell
