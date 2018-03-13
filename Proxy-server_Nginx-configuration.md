@@ -1,4 +1,4 @@
-1. Create `/etc/nginx/letsencrypt_params`:
+1. Create `/etc/nginx/letsencrypt_params` to include in (future) nginx vhost configuration files for each vhost (i.e. "server") that requires an https (i.e. ssl enabled) connection:
 
    ```diff
    + location ^~ /.well-known {
@@ -6,6 +6,12 @@
    +     root /var/www/letsencrypt;
    + }
    ```
+   > `.well-known` is the file that 'Let's Encrypt' will request (e.g. from http://www.example.org/.well-known).
+   >
+   > `default_type "text/plain"` tells ngin
+   >
+   >
+   > :information_source: 
 
 2. Create `/var/www/letsencrypt/.well-known`:
 
