@@ -1,4 +1,4 @@
-1. Create `/etc/nginx/letsencrypt_params` to include in (future) nginx virtual host configuration files, for each vhost (i.e. "server") that requires an https (i.e. ssl enabled) connection, enabling certificate deployment/maintenance:
+1. Create `/etc/nginx/letsencrypt_params` to include in (future) nginx virtual host configuration files, for each vhost (i.e. "server") that requires an https (i.e. ssl enabled) connection, enabling certificate deployment/renewal:
 
    ```diff
    + location ^~ /.well-known {
