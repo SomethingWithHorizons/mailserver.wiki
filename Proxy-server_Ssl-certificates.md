@@ -18,7 +18,7 @@
       >
       >   `/etc/letsencrypt/live/imap.example.org`/fullchain.pem. Your cert
       >
-      >   will expire on 2018-05-26. To obtain a new or tweaked version of
+      >   will expire on 20xx-mm-dd. To obtain a new or tweaked version of
       >
       >   this certificate in the future, simply run certbot again. To
       >
