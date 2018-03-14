@@ -1,5 +1,5 @@
 ```shell
 apt install git
-git clone https://github.com/certbot/certbot.git
-cd certbot
+git clone -b letsencrypt --recurse-submodules https://github.com/SomethingWithHorizons/mailserver.git /opt/mailserver
+cd /opt/mailserver
 ```
