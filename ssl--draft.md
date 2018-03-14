@@ -1,5 +1,7 @@
 ```shell
 apt install git curl
 git clone -b letsencrypt --recurse-submodules https://github.com/SomethingWithHorizons/mailserver.git /opt/mailserver
-cd /opt/mailserver
+
+# create Letsencrypt account and agree with ToS.
+/opt/mailserver/vendor/dehydrated/dehydrated --register --accept-terms
 ```
