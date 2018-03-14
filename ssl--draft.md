@@ -1,5 +1,5 @@
 ```shell
-apt install git curl
+apt install git curl openssl
 git clone -b letsencrypt --recurse-submodules https://github.com/SomethingWithHorizons/mailserver.git /opt/mailserver
 
 # create Letsencrypt account and agree with ToS.
