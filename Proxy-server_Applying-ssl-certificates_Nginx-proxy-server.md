@@ -1,8 +1,11 @@
-1. Generate a `dhparam.pem` file to enable initial secure connections required to setup eventual SSL connections (handshakes / certificate exchanges etc.):
+1. Generate a `dhparam.pem` file required to setup SSL connections<!-- EXPLAIN MORE EXACTLY? -->:
    ```shell
    openssl dhparam -out /etc/nginx/dhparam.pem 2048
    ```
-   :bulb: Grab a cup of coffee as this can take a while (how long exactly depends on your server's CPU power).
+   > :bulb: Grab a cup of coffee as this can take a while (how long exactly depends on your server's CPU power).
+   >
+   > :information_source: For more detailed explanations please see: [dhparam.pem specific information][2] and [Cloudflare specific keyless-ssl details][3].
+
 
 2. Create `/etc/nginx/ssl_params`:
 
@@ -67,3 +70,5 @@
 
 <!-- REFERENCES -->
 [1]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server_Ssl-certificates
+[2]:https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
+[3]:https://blog.cloudflare.com/keyless-ssl-the-nitty-gritty-technical-details/
