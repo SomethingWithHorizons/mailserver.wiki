@@ -10,15 +10,19 @@
 2. Create `/etc/nginx/ssl_params`:
 
    ```diff
+   + # Path to the PUBLIC and PRIVATE KEYS to enable SSL connections to this server:
    + ssl_certificate /etc/letsencrypt/live/example.org/fullchain.pem;
    + ssl_certificate_key /etc/letsencrypt/live/example.org/privkey.pem;
    +
+   + # SSL PROTOCLS TO USE (the ones still considered safe):
    + ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
    + ssl_ciphers EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH;
    +
+   + # Specify that server ciphers should be preferred over client ciphers:
    + ssl_prefer_server_ciphers on;
    + ssl_session_cache shared:SSL:10m;
    +
+   + # Specify the file with DH parameters for DHE ciphers (made in step 1):
    + ssl_dhparam dhparam.pem;
    ```
 <!--   > Replace the path `</etc/letsencrypt/live/imap.example.org>` with the path noted in the last step of [certificate creation][1]. -->
