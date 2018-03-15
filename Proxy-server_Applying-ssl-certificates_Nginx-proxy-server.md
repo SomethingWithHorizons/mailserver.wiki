@@ -1,4 +1,4 @@
-1. Generate a `dhparam.pem` file<!-- EXPLAIN WHY? -->:
+1. Generate a `dhparam.pem` file to enable initial secure connections required to setup eventual SSL connections (handshakes / certificate exchanges etc.):
    ```shell
    openssl dhparam -out /etc/nginx/dhparam.pem 2048
    ```
