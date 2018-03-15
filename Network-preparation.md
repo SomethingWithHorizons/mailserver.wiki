@@ -4,11 +4,11 @@ Set-up the following DNS records at your domain registrar to define the required
 
 | Host    |    Type    | Content               |
 |:--------|:----------:|----------------------:|
-| @       | [MX][1]    | 10 mail               |
-| mail    | [A][1]     | `<public IP address>` |
-| imap    | [CNAME][1] | mail                  |
-| smtp    | [CNAME][1] | mail                  |
-| webmail | [CNAME][1] | mail                  |
+| @       | [MX][1]    | 10 @                  |
+| @       | [A][1]     | `<public IP address>` |
+| imap    | [CNAME][1] | @                     |
+| smtp    | [CNAME][1] | @                     |
+| webmail | [CNAME][1] | @                     |
 
 > `@` domain root (e.g. example.org) being the alias source, relatively referring - with priority `10` - to `mail` (i.e. the specific 'A' record) as the alias target. E.g. example.org -> mail.example.org.
 >
