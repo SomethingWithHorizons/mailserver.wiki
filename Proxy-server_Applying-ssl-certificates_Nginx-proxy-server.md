@@ -4,7 +4,7 @@
    ```
    > :bulb: Grab a cup of coffee as this can take a while (how long exactly depends on your server's CPU power).
    >
-   > :information_source: Please see: [dhparam.pem specific information][2] or [keyless-ssl details][3].
+   > :information_source: Please see: [dhparam.pem specific information][2] and/or [keyless-ssl details][3].
 
 
 2. Create `/etc/nginx/ssl_params`:
