@@ -10,7 +10,7 @@
 
    1. Enter your personal e-mail (once asked), for Let's encrypt to contact you by.
 
-   2. Accept the Terms of Service of Letsencrypt.
+   2. Accept the Terms of Service of Let's encrypt, to be allowed to use the service.
 
    If successful you'll see the following message:
 
