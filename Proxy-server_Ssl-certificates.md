@@ -8,7 +8,7 @@
        -d webmail.example.org
    ```
 
-   1. When asked, enter your personal e-mail, for Let's encrypt top use.
+   1. When asked, enter your personal e-mail, for Let's encrypt to contact you by.
 
    2. Accept the Terms of Service of Letsencrypt.
 
