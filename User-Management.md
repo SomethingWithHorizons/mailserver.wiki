@@ -29,7 +29,7 @@ INSERT INTO `users` SET `domain` = 'example.org', `username` = 'john.doe', `pass
 
 ### Update password
 ```sql
-UPDATE `users` SET `password` = <generated hash>' WHERE `domain` = 'example.org' AND `username` = 'john.doe';
+UPDATE `mailserver`.`users` SET `password` = '<generated hash>' WHERE `domain` = 'example.org' AND `username` = 'john.doe';
 ```
 
 ### Remove
