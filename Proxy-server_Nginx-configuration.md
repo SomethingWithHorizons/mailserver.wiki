@@ -1,4 +1,11 @@
-1. Create `/etc/nginx/letsencrypt_params` to include in (future) nginx virtual host configuration files, for each vhost (i.e. "server") that requires an https (i.e. ssl enabled) connection, enabling certificate deployment/renewal:
+1.  Edit `/etc/nginx/nginx.conf` to increase [hash-tables][1] size to prepare Nginx for more salient configuration settings than it has space for by default:
+
+    ```diff
+    - # server_names_hash_bucket_size 64;
+    + server_names_hash_bucket_size 64;
+    ```
+
+2. Create `/etc/nginx/letsencrypt_params` to include in (future) nginx virtual host configuration files, for each vhost (i.e. "server") that requires an https (i.e. ssl enabled) connection, enabling certificate deployment/renewal:
 
    ```diff
    + location ^~ /.well-known {
@@ -43,3 +50,6 @@
    ```shell
    service nginx reload
    ```
+
+<!-- REFERENCES -->
+[1]:http://nginx.org/en/docs/hash.html
