@@ -2,7 +2,7 @@
    ```shell
    openssl dhparam -out /etc/nginx/dhparam.pem 2048
    ```
-   > :bulb: Grab a cup of coffee as this can take a while (how long exactly depends on your server's CPU power).
+   > :bulb: Grab a cup of coffee, this can take a while (how long depends on your CPU power).
    >
    > :information_source: Please see: [dhparam.pem specific information][2] and/or [keyless-ssl details][3].
 
