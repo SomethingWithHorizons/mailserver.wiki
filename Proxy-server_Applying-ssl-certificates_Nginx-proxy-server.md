@@ -25,7 +25,7 @@
    + # Specify the file with DH parameters for DHE ciphers (made in step 1):
    + ssl_dhparam dhparam.pem;
    ```
-   > Replace `example.org` your own domain.
+   > Replace `example.org` by your domain.
 
 3. Create a new default vhost for HTTPS connections `/etc/nginx/sites-enabled/default-https`:
    ```diff
