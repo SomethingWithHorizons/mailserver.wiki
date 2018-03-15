@@ -25,7 +25,7 @@
    + # Specify the file with DH parameters for DHE ciphers (made in step 1):
    + ssl_dhparam dhparam.pem;
    ```
-   > Replace `example.org` by your domain.
+   > :warning: Replace `example.org` by your domain.
 
 3. Create a new default vhost for HTTPS connections `/etc/nginx/sites-enabled/default-https`:
    ```diff
@@ -49,10 +49,10 @@
    +     server_name webmail.example.org;
    + 
    +     location / {
-   +         return 301 https://webmail.example.org;
+   +         return 301 https://$server_name;
    +     }
    + }
-
+   +
    + server {
    +     listen 443 ssl http2;
    +     include ssl_params;
@@ -65,12 +65,16 @@
    +     }
    + }
    ```
-
-   > Change the `<WEBMAIL IP>` to the IP assigned to your webmail server/container
+   > :warning: Replace `example.org` by your domain.
    >
-   > This step can be repeated for every HTTP/HTTPS service you want to host
+   > :warning: Replace `<WEBMAIL IP>` to the IP of your webmail server/container/vm.
+   >
+   > :bulb: Repeate this step for each HTTP/HTTPS service to be hosted.
 
-<!-- Reload settings - or maybe even restart nginx service? -->
+5. Reload nginx service to have the changes effectuated:
+   ```shell
+   service nginx reload
+   ```
 
 <!-- REFERENCES -->
 [1]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server_Ssl-certificates
