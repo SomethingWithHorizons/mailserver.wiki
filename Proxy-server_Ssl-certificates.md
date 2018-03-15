@@ -17,7 +17,7 @@
       > ```
       > IMPORTANT NOTES:
       > - Congratulations! Your certificate and chain have been saved at
-      >   /etc/letsencrypt/live/imap.example.org/fullchain.pem. Your
+      >   /etc/letsencrypt/live/example.org/fullchain.pem. Your
       >   cert will expire on 20xx-mm-dd. To obtain a new or tweaked version
       >   of this certificate in the future, simply run certbot again. To
       >   non-interactively renew *all* of your certificates, run "certbot
@@ -27,4 +27,4 @@
       >   Donating to EFF:                    https://eff.org/donate-le
       > ```
 
-2. Note the: `/etc/letsencrypt/live/imap.example.org` to use later (the path leading up-to the fullchain.pem file) as presented in the 'success' message.
+2. Note the: `/etc/letsencrypt/live/example.org` to use later (the path leading up-to the fullchain.pem file) as presented in the 'success' message.
