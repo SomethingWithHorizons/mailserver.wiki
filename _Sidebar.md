@@ -22,7 +22,7 @@
       - [Testing (15%)](Mail-server_Spamfilter-configuration_Testing)
    9. [Serverside filtering (80%)](Mail-server_Serverside-filtering)
    10. [SPF records (75%)](Mail-server_SPF-records)
-   11. User Management (0%)
+   11. [User Management](User-Management) (55%)
 2. [Webmail (55%)](Webmail)
    1. [Package installation (60%)](Webmail_Package-installation)
    2. [Configure webserver (65%)](Webmail_Configure-webserver)
@@ -30,9 +30,9 @@
 3. [Proxy Server (30%)](Proxy-server)
    1. [Package installation (55%)](Proxy-server_Package-installation)
    2. [NGINX configuration (65%)](Proxy-server_Nginx-configuration)
-   3. [Creating SSL certificates (15%)](Proxy-server_Ssl-certificates)
+   3. [Creating SSL certificates (60%)](Proxy-server_Ssl-certificates)
    4. Applying SSL certificates
-      - [NGINX/Proxyserver (25%)](Proxy-server_Applying-ssl-certificates_Nginx-proxy-server)
+      - [NGINX/Proxyserver (60%)](Proxy-server_Applying-ssl-certificates_Nginx-proxy-server)
       - Mailserver (0%)
 
 ***
