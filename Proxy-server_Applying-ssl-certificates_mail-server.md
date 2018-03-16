@@ -19,26 +19,9 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
 
 <!-- STEP BY STEP -->
 
-1. Create the self-signed certificate and corresponding key (accepting all defaults) that will be used later to set up SSL:
-   ```shell
-   # Generation
-   openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem -subj "/C=UK/ST=Warwickshire/L=Leamington/O=OrgName/OU=IT Department/CN=example.com"
+1. Edit `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL support using the self-signed certificate:
 
-   # Permission change
-   chmod 640 /etc/ssl/private/mailserver.pem
-   ```
-
-2. Edit `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL support using the self-signed certificate:
-
-   1. Change "SSL" to be "required" to enforce the use of SSL:
-      
-      ```diff
-      # SSL/TLS support: yes, no, required. <doc/wiki/SSL.txt>
-      - ssl = no
-      + ssl = required
-      ```
-
-   2. Designate the ssl certificate that includes the public key which is communicated to clients, and the private key to allow for the actual decryption of client messages:
+2. Designate the ssl certificate that includes the public key which is communicated to clients, and the private key to allow for the actual decryption of client messages:
       ```diff
       # PEM encoded X.509 SSL/TLS certificate and private key. They're opened before
       # dropping root privileges, so keep the key file unreadable by anyone but
@@ -53,8 +36,6 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
 3. Enable SSL for Postfix (the equivalent as for dovecot described above):
 
    ```shell
-   postconf -e "smtpd_tls_security_level=may"
-   postconf -e "smtpd_tls_auth_only=yes"
    postconf -e "smtpd_tls_cert_file=/etc/ssl/certs/mailserver.pem"
    postconf -e "smtpd_tls_key_file=/etc/ssl/private/mailserver.pem"
    ```
