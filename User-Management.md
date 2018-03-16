@@ -54,8 +54,8 @@ DELETE FROM `mailserver`.`users`
 ```sql
 INSERT INTO `mailserver`.`aliases`
     SET `domain` = 'example.org', 
-    `source` = 'jane.doe@example.org', 
-    `target` = 'john.doe@example.org';
+        `source` = 'jane.doe@example.org', 
+        `target` = 'john.doe@example.org';
 ```
 
 ### Update
