@@ -13,10 +13,11 @@
    2. Accept the Terms of Service of Let's encrypt, to be allowed to use the service.
 
 2. Create a cron job to request certificate renewals from Let's encrypt on a daily basis:
-   1. Start the cron table editor to enable making changes:
+   1. Edit the cron table, by issuing:
       ```shell
       crontab -e
       ```
+      :information_source: This will open the system's default text editor and will effectuate the changes in cron after closing.
    2. Append the cron table with the following line to specify the job:
       ```diff
         # m h  dom mon dow   command
