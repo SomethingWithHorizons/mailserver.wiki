@@ -1,7 +1,8 @@
 ## Domains
 ### Add
 ```sql
-INSERT INTO `mailserver`.`domains` SET `name` = 'example.org';
+INSERT INTO `mailserver`.`domains` 
+    SET `name` = 'example.org';
 ```
 
 ### Update
