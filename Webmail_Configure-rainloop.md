@@ -3,7 +3,7 @@
 
 2. Click `Domains`, in the left navigation-menu column, to be presented with the 'Domains' configuration page:
 
-   ![image](https://user-images.githubusercontent.com/6718345/37546262-462d1674-296c-11e8-8848-b4ca2e6944e9.png)
+   ![image](https://user-images.githubusercontent.com/6718345/37546420-0fcbc2f0-296d-11e8-929a-ee9776ffdd80.png)
 
 3. Click the `[+ Add Domain]` button to fill out the Domain-addition form:
 
@@ -14,5 +14,8 @@
    <!-- ![image](https://user-images.githubusercontent.com/6718345/37544610-ce5e60ae-2965-11e8-87bb-4cb00917124c.png) -->
    ![image](https://user-images.githubusercontent.com/6718345/37545143-f94241e4-2967-11e8-8fc8-4a1816388899.png)
 
-
 7. Click the `[+ Add]` button on the bottom-right.
+
+2. Click `Contacts`, in the left navigation-menu column, to fill out the 'Contacts' configuration settings:
+
+   ![image](https://user-images.githubusercontent.com/6718345/37546653-14b77dda-296e-11e8-99c2-6f95497387e1.png)
