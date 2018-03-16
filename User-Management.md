@@ -23,16 +23,16 @@ DELETE FROM `mailserver`.`domains`
 ## Users
 ### Add
 1. Create a password hash for user
-```shell
-doveadm pw -s SHA512-CRYPT
-```
+   ```shell
+   doveadm pw -s SHA512-CRYPT
+   ```
 2. Add user to database
-```sql
-INSERT INTO `mailserver`.`users` 
-    SET `domain` = 'example.org', 
-        `username` = 'john.doe', 
-        `password` = '<generated hash>';
-```
+   ```sql
+   INSERT INTO `mailserver`.`users` 
+       SET `domain` = 'example.org', 
+           `username` = 'john.doe', 
+           `password` = '<generated hash>';
+   ```
 
 ### Update password
 ```sql
