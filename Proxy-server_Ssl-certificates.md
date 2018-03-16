@@ -1,3 +1,5 @@
+0. Ensure to have a common/shared location to write the certificates to, as such that other systems can read and use them (i.e. by mounting `/etc/letsencrypt` to an external shared location).
+
 1. Request a certificate to be used by the various webinterfaces of the mail server:
 
    ```shell
