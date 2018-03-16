@@ -11,7 +11,7 @@ UPDATE `mailserver`.`domains`
     SET `name` = 'example.com' 
     WHERE `name` = 'example.org';
 ```
-> :warning: All users addresses will be updated as well. Please doublecheck the `aliases` table manually.
+> :warning: All users addresses will be updated as well. Please check the `aliases` table manually.
 
 ### Remove
 ```sql
