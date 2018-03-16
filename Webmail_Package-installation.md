@@ -17,7 +17,7 @@
 
    ```shell
    # Install the http(web)server with PHP support
-   apt install -y wget unzip nginx php-fpm php-curl php-dom
+   apt install -y wget unzip nginx php-fpm php-curl php-dom php7.0-sqlite3
    ```
 
 2. Manually download and unpack the Rainloop archive and assign functional user rights to the resulting directory and its contents to install the application:
