@@ -1,21 +1,11 @@
 <!-- GOAL ONE-LINER -->
-Generate a self-signed SSL certificate and configure the mail server to use it.
- 
 
 <!-- RATIONALE -->
-An early test SSL certificate is required to be able to test the security configuration settings of the mail server, regarding both the incoming/outgoing e-mail and IMAP connections.
-
-> :warning: **WARNING:** Using self-signed certificates in _operational_ context is discouraged. These self-signed certificates will therefore be replaced by certificates signed by a trusted-third party at a later stage using this guide.
 
 <!-- NUANCE -->
 
-
 ## Procedure
 <!-- NARRATIVE FORM -->
-
-<!-- 
-Create the self-signed certificate: (asymetrical encryption system therefor requiring two files: private (key) / public (cert)) | change of chmod as security: prevents others users from being able to read the certificate and therefore decrypt mails. | Edit `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL for Dovecot
--->
 
 <!-- STEP BY STEP -->
 
