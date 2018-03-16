@@ -9,6 +9,8 @@
 
 5. Click the `Sieve configuration` link, on the bottom-left of the form, to fill out the 'SIEVE' configuration settings form:
 
-   ![image](https://user-images.githubusercontent.com/6718345/37544610-ce5e60ae-2965-11e8-87bb-4cb00917124c.png)
+   <!-- ![image](https://user-images.githubusercontent.com/6718345/37544610-ce5e60ae-2965-11e8-87bb-4cb00917124c.png) -->
+   ![image](https://user-images.githubusercontent.com/6718345/37545143-f94241e4-2967-11e8-8fc8-4a1816388899.png)
+
 
 7. Click the `[+ Add]` button on the bottom-right.
