@@ -1,19 +1,19 @@
 ## Domains
 ### Add
 ```sql
-INSERT INTO `domains` SET `name` = 'example.org';
+INSERT INTO `mailserver`.`domains` SET `name` = 'example.org';
 ```
 
 ### Update
 :warning: All users addresses will be updated as well. Please doublecheck the `aliases` table manually.
 ```sql
-UPDATE `domains` SET `name` = 'example.com' WHERE `name` = 'example.org';
+UPDATE `mailserver`.`domains` SET `name` = 'example.com' WHERE `name` = 'example.org';
 ```
 
 ### Remove
 :warning: All users and aliases linked to that domain will also be deleted!
 ```sql
-DELETE FROM `domains` WHERE `name` = 'example.org';
+DELETE FROM `mailserver`.`domains` WHERE `name` = 'example.org';
 ```
 
 ## Users
@@ -24,7 +24,7 @@ doveadm pw -s SHA512-CRYPT
 ```
 2. Add user to database
 ```sql
-INSERT INTO `users` SET `domain` = 'example.org', `username` = 'john.doe', `password` = '<generated hash>';
+INSERT INTO `mailserver`.`users` SET `domain` = 'example.org', `username` = 'john.doe', `password` = '<generated hash>';
 ```
 
 ### Update password
@@ -34,21 +34,21 @@ UPDATE `mailserver`.`users` SET `password` = '<generated hash>' WHERE `domain` =
 
 ### Remove
 ```sql
-DELETE FROM `users` WHERE `domain` = 'example.org' AND `username` = 'john.doe';
+DELETE FROM `mailserver`.`users` WHERE `domain` = 'example.org' AND `username` = 'john.doe';
 ```
 
 ## Aliases
 ### Add
 ```sql
-INSERT INTO `aliases` SET `domain` = 'example.org', `source` = 'jane.doe@example.org', `target` = 'john.doe@example.org';
+INSERT INTO `mailserver`.`aliases` SET `domain` = 'example.org', `source` = 'jane.doe@example.org', `target` = 'john.doe@example.org';
 ```
 
 ### Update
 ```sql
-UPDATE `aliases` SET `target` = 'john.doe@example.org' WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
+UPDATE `mailserver`.`aliases` SET `target` = 'john.doe@example.org' WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
 ```
 
 ### Remove
 ```sql
-DELETE FROM `aliases` WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
+DELETE FROM `mailserver`.`aliases` WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
 ```
