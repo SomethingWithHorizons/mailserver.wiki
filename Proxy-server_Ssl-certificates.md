@@ -11,3 +11,14 @@
    1. Enter your personal e-mail (once asked), for Let's encrypt to contact you by.
 
    2. Accept the Terms of Service of Let's encrypt, to be allowed to use the service.
+
+2. Create a cron job to request certificate renewals from Let's encrypt on a daily basis:
+   1. Start the cron table editor to enable making changes:
+      ```shell
+      crontab -e
+      ```
+   2. Append the cron table with the following line to specify the job:
+      ```diff
+        # m h  dom mon dow   command
+      + @daily /usr/bin/certbot renew --post-hook "service nginx reload"
+      ```
