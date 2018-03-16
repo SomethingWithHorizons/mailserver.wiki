@@ -43,6 +43,10 @@ lxc-start -n proxyserver
 lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
 lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 ```
+> :bulb: Add the following to In order to have an have a common/shared location to write SLL certificates to, as such that other systems can read and use them.
+
+lxc.mount.entry = /var/lib/DATA/certificates/letsencrypt etc/letsencrypt none bind 0 0
+>
 > `brtfs` specifies [BTRFS][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
 > > :warning: Requires the underlying host file-system to be BTRFS formatted!
 >
