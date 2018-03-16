@@ -1,7 +1,7 @@
 1. Login to: `http://webmail.example.org/?admin` using the default credentials: `admin`/`12345` to go the the webmail client's configuration settings.
 > :bulb: Its recommended to change the default administration credentials for security reasons!
 
-2. Click the `Domains` link in the left menu column, to navigate to the 'Domains' configuration page..
+2. Click the `Domains` link in the left menu column, to navigate to the 'Domains' configuration page.
 
 3. Click the `[+ Add Domain]` button.
 
