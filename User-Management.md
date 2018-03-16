@@ -38,15 +38,13 @@ INSERT INTO `mailserver`.`users`
 ```sql
 UPDATE `mailserver`.`users`
     SET `password` = '<generated hash>' 
-    WHERE `domain` = 'example.org' 
-      AND `username` = 'john.doe';
+    WHERE `domain` = 'example.org' AND `username` = 'john.doe';
 ```
 
 ### Remove
 ```sql
 DELETE FROM `mailserver`.`users`
-    WHERE `domain` = 'example.org'
-      AND `username` = 'john.doe';
+    WHERE `domain` = 'example.org' AND `username` = 'john.doe';
 ```
 
 ## Aliases
@@ -62,13 +60,11 @@ INSERT INTO `mailserver`.`aliases`
 ```sql
 UPDATE `mailserver`.`aliases` 
     SET `target` = 'john.doe@example.org' 
-    WHERE `domain` = 'example.org' 
-      AND `source` = 'jane.doe@example.org';
+    WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
 ```
 
 ### Remove
 ```sql
 DELETE FROM `mailserver`.`aliases`
-    WHERE `domain` = 'example.org' 
-      AND `source` = 'jane.doe@example.org';
+    WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
 ```
