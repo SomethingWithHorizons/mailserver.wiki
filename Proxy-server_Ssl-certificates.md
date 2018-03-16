@@ -9,6 +9,7 @@
        -d smtp.example.org \
        -d webmail.example.org
    ```
+   > :warning: Replace `example.org` by your domain.
 
    1. Enter your personal e-mail (once asked), for Let's encrypt to contact you by.
 
