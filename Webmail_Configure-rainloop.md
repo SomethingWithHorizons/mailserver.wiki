@@ -3,9 +3,9 @@
 
 2. Click `Domains` in the left menu column, to navigate to the 'Domains' configuration page.
 
-3. Click the `[+ Add Domain]` button.
+3. Click the `[+ Add Domain]` button to add example.org.
 
-4. Fill out the presented form as such:
+4. Fill out the presented form as follows:
 
    ***
 
