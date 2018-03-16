@@ -6,19 +6,19 @@ INSERT INTO `mailserver`.`domains`
 ```
 
 ### Update
-:warning: All users addresses will be updated as well. Please doublecheck the `aliases` table manually.
 ```sql
 UPDATE `mailserver`.`domains` 
     SET `name` = 'example.com' 
     WHERE `name` = 'example.org';
 ```
+> :warning: All users addresses will be updated as well. Please doublecheck the `aliases` table manually.
 
 ### Remove
-:warning: All users and aliases linked to that domain will also be deleted!
 ```sql
 DELETE FROM `mailserver`.`domains` 
     WHERE `name` = 'example.org';
 ```
+> :warning: All users and aliases linked to that domain will also be deleted!
 
 ## Users
 ### Add
