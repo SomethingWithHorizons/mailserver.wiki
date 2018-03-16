@@ -43,4 +43,4 @@
    - Setting up fail2ban (0%)
    - Client configuration
      1. [Mutt](Extras_client-configuration_Mutt) (15%)
-     2. [Thunderbird](Extras_client0configuration_Thunderbird) (55%)
+     2. [Thunderbird](Extras_client-configuration_Thunderbird) (55%)
