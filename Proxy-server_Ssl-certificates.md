@@ -17,7 +17,7 @@
       ```shell
       crontab -e
       ```
-      > :information_source: This opens the system's default text editor and effectuates the changes upon closing.
+      > :information_source: This opens the default text editor and effectuates the changes upon closing.
    2. Append the cron table with the following line to specify the job:
       ```diff
         # m h  dom mon dow   command
