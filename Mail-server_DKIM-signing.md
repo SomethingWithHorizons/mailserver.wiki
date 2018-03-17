@@ -67,6 +67,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
 
 5. Restart postfix to effectuate the changes:
    ```shell
+   service opendkim restart
    service postfix restart
    ```
 
