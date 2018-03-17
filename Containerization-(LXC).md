@@ -49,10 +49,6 @@ lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
 >
 > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
 
-> :bulb: Edit `/var/lib/lxc/{proxyserver, mailserver}/config` file to have an have a common/shared location to write/read SSL certificates to. Simply append:
-> ```diff
-> + lxc.mount.entry = path/to/host-directory etc/letsencrypt none bind 0 0
-> ```
 
 <!-- REFERENCES -->
 [1]:https://linuxcontainers.org/
