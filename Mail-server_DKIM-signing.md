@@ -1,5 +1,3 @@
-> :wrench: _Untested; A theoretical instruction set_
-
 DKIM is an Internet Standard that enables a person or organisation to associate a domain name with an email message. This, in effect, serves as a method of claiming responsibility for a message. At its core, DKIM is powered by asymmetric cryptography. The sender's Mail Transfer Agent (MTA) signs every outgoing message with a private key. The recipient retrieves the public key from the sender's DNS records and verifies if the message body and some of the header fields were not altered since the message signing took place.
 
 1. Install OpenDKIM, its tools, and a library providing MySQL backend support:
@@ -80,12 +78,8 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    # generate key
    bash generate-dkim.sh --domain=example.org
    ```
+   > :warning: Ensure to follow instructions on-screen and update your DNS settings as instructed!
 
-9. Configure DNS:
-
-   | Domain          | Type | Content               |
-   | ----------------|:----:| ---------------------:|
-   | mail._domainkey | TXT  | v=DKIM1; h=sha256; k=rsa; s=email; p=MIICIjANB... |
 
 # References
 https://fossies.org/linux/opendkim/opendkim/README.SQL
