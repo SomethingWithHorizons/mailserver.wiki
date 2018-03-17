@@ -52,7 +52,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    - Socket                  local:/var/run/opendkim/opendkim.sock
    + Socket                  inet:8892@localhost
    ```
-   `<MYSQL PASSWORD>` being the password of choice defined during [database preparation][1].
+   :warning: Replace `<MYSQL PASSWORD>` by the password defined during [database preparation][1].
 
 4. Tell postfix to use opendkim: 
 
