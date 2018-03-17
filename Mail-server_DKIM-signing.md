@@ -61,12 +61,14 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    postconf -e "milter_default_action = accept"
    postconf -e "smtpd_milters = inet:localhost:8892"
    postconf -e "non_smtpd_milters = inet:localhost:8892"
-   
-   # restart postfix
+   ```
+
+5. Restart postfix to effectuate the changes:
+   ```shell
    service postfix restart
    ```
 
-5. Generate DKIM key (this step can be repeated for every domain you own):
+6. Generate DKIM key for each hosted domain that has to be signed:
 
    ```shell
    # Download https://raw.githubusercontent.com/SomethingWithHorizons/mailserver/master/generate-dkim.sh
