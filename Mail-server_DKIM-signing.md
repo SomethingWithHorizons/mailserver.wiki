@@ -1,5 +1,7 @@
 DKIM is an Internet Standard that enables a person or organisation to associate a domain name with an email message. This, in effect, serves as a method of claiming responsibility for a message. At its core, DKIM is powered by asymmetric cryptography. The sender's Mail Transfer Agent (MTA) signs every outgoing message with a private key. The recipient retrieves the public key from the sender's DNS records and verifies if the message body and some of the header fields were not altered since the message signing took place.
 
+# Procedure
+
 1. Install OpenDKIM, its tools, and a library providing MySQL backend support:
 
    ```shell
