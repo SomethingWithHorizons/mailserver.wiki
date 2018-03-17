@@ -5,4 +5,4 @@
    + @daily mysqldump mailserver > /var/vmail/mailserver.sql
    ```
 
-2. Arrange for `/var/vmail` to be backupped on a regular basis.
+2. Arrange for the `/var/vmail` directory to be backed-up on a regular basis.
