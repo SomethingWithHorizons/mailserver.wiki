@@ -49,7 +49,7 @@
    +     server_name webmail.example.org;
    + 
    +     location / {
-   +         return 301 https://$server_name;
+   +         return 301 https://$host;
    +     }
    + }
    +
