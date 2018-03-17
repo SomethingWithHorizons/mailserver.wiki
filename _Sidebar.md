@@ -40,7 +40,7 @@
 4. Mailserver extras
    - [DKIM signing](Mail-server_DKIM-signing) (60%)
    - DMARC setup (0%)
-   - Setting up fail2ban (0%)
+   - Fail2ban (0%)
    - [Bakckups](Mail-server_Backups) (10%)
 5. Mailclient configuration
      1. [Mutt](Extras_client-configuration_Mutt) (40%)
