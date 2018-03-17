@@ -51,7 +51,7 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     >
     > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
 
-2. Append the mailserver container's config with a line to have a mount point available pointing at the letsencrypt directory in the proxyserver container to have the SSL certificates available within the mailserver container:
+2. Append the mailserver container's config with a line to have a mount-point, pointed at the letsencrypt directory in the proxyserver container, to have the SSL certificates available within the mailserver container:
 
     ```shell
     echo "lxc.mount.entry = $(lxc-config lxc.lxcpath)/proxyserver/rootfs/etc/letsencrypt etc/letsencrypt none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/mailserver/config
@@ -59,6 +59,12 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     > `$(lxc-config lxc.lxcpath)` resolves to the LXC-base path.
     >
     > `create=dir` creates the directory (mount point) if it does not exist in the mailserver container yet.
+
+3. Restart the mailserver container to have the mount-point available:
+    ```shell
+    lxc-stop -t 10 -n mailserver
+    lxc-start -n mailserver
+    ```
 
 
 <!-- REFERENCES -->
