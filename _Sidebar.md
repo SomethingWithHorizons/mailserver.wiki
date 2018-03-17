@@ -1,12 +1,10 @@
-# Introduction
-
 1. [Introduction](Home) (80%)
    1. [Requirements](Requirements) (90%)
    2. [Network preparation](Network-preparation) (55%)
    3. [System overview](System-overview) (10%)
 2. [Containerization](Containerization-(LXC)) (90%)
 
-# Main
+***
 
 1. [Mail server](Mail-server) (80%)
    1. [Package installation](Mail-server_Package-installation) (70%)
@@ -39,7 +37,7 @@
 
 ***
 
-# Extras
+4. Extras
    - Mailserver addons
       - [DKIM signing](Mail-server_DKIM-signing) (30%)
       - DMARC setup (0%)
