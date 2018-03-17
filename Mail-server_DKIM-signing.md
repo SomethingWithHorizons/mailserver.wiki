@@ -49,8 +49,10 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      # ##  inet:port                   to listen on all interfaces
      # ##  local:/path/to/socket       to listen on a UNIX domain socket
      #
-   - Socket                  local:/var/run/opendkim/opendkim.sock
+   - #Socket                  inet:8892@localhost
    + Socket                  inet:8892@localhost
+   - Socket                  local:/var/run/opendkim/opendkim.sock
+   + #Socket                  local:/var/run/opendkim/opendkim.sock
    ```
    :warning: Replace `<MYSQL PASSWORD>` by the password defined during [database preparation][1].
 
