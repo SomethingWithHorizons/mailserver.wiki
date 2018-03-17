@@ -2,7 +2,7 @@
 
    ```diff
      # m h  dom mon dow   command
-   + @daily mysqldump mailserver > /var/vmail/mailserver.sql
+   + @daily /usr/bin/mysqldump mailserver > /var/vmail/mailserver.sql
    ```
 
 2. Arrange for the `/var/vmail` directory to be backed-up on a regular basis.
