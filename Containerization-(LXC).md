@@ -16,6 +16,8 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
 > :information_source: Technically the hostname-change is optional but advised for easy identification.
 
 <!-- STEP BY STEP -->
+
+1. Create, start and prepare the base containers:
 ```shell
 # Create and start the MAILSERVER container
 lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
