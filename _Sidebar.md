@@ -37,11 +37,11 @@
 
 ***
 
-4. Extras
-   - Mailserver addons
-      - [DKIM signing](Mail-server_DKIM-signing) (30%)
-      - DMARC setup (0%)
-      - Setting up fail2ban (0%)
-   - Mailclient configuration
+4 Mailserver addons
+   - [DKIM signing](Mail-server_DKIM-signing) (30%)
+   - DMARC setup (0%)
+   - Setting up fail2ban (0%)
+
+5 Mailclient configuration
      1. [Mutt](Extras_client-configuration_Mutt) (40%)
      2. [Thunderbird](Extras_client-configuration_Thunderbird) (60%)
