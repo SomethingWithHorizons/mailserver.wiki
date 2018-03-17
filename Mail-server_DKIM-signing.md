@@ -27,7 +27,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```
 
 
-2. Edit `/etc/opendkim.conf` to enable MySQL retrieval of IDs (linked to the individual domains) from the DKIM table and relate them to the corresponding key:
+2. Edit `/etc/opendkim.conf` to enable MySQL retrieval of IDs (linked to the individual domains) from the DKIM table and relate them to the corresponding key. Also the default (local file based) communication socket is swapped for an ip based socket:
 
    ```diff
      # Sign for example.com with key in /etc/dkimkeys/dkim.key using
