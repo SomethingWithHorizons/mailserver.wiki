@@ -16,7 +16,7 @@
    2. Accept the Terms of Service of Let's encrypt, to be allowed to use the service.
 
 
-2. Append the cron tab (`crontab -e`) with a job to request certificate renewals from Let's encrypt on a daily basis:
+2. Edit the cron tab (`crontab -e`) appending it with a job requesting certificates renewal from Let's encrypt on a daily basis:
 
     ```diff
       # m h  dom mon dow   command
