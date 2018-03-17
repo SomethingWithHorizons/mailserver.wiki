@@ -2,7 +2,13 @@
 
 DKIM is an Internet Standard that enables a person or organisation to associate a domain name with an email message. This, in effect, serves as a method of claiming responsibility for a message. At its core, DKIM is powered by asymmetric cryptography. The sender's Mail Transfer Agent (MTA) signs every outgoing message with a private key. The recipient retrieves the public key from the sender's DNS records and verifies if the message body and some of the header fields were not altered since the message signing took place.
 
-1. Add following Table to MySQL:
+1. Install OpenDKIM, its tools, and a library providing MySQL backend support:
+
+   ```shell
+   apt install opendkim opendkim-tools libopendbx1-mysql
+   ```
+
+2. Add following MySQL table to store DKIM signatures in relation to their domains:
    
    ```sql
    CREATE TABLE `mailserver`.`dkim` (
@@ -20,13 +26,8 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
-1. Install OpenDKIM with MySQL backend support + Tools:
 
-   ```shell
-   apt install opendkim opendkim-tools libopendbx1-mysql
-   ```
-
-2. Edit `/etc/opendkim.conf`:
+2. Edit `/etc/opendkim.conf` to enable MySQL retrieval of IDs (linked to the individual domains) from the DKIM table and relate them to the corresponding key:
 
    ```diff
      # Sign for example.com with key in /etc/dkimkeys/dkim.key using
