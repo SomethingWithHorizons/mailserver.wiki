@@ -65,7 +65,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    postconf -e "non_smtpd_milters = inet:localhost:8892"
    ```
 
-5. Restart postfix to effectuate the changes:
+5. Restart both opendkim and postfix to effectuate the changes:
    ```shell
    service opendkim restart
    service postfix restart
