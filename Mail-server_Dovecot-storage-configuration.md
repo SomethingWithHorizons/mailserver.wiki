@@ -57,7 +57,7 @@ Configure how dovecot will store the received e-mails.
 3. Have your FQDN removed from '/etc/postfix/main.cf' to prevent mails to your FQDN being handled via the system delivery process, and instead use the virtual delivery process:
 
    ```shell
-   postconf -e 'mydestination = $myhostname, localhost, localhost.localdomain, localhost'
+   postconf -e 'mydestination = localhost, localhost.localdomain, localhost'
    ```
 
 5. Edit `/etc/dovecot/conf.d/15-mailboxes.conf` to have clients automatically optionally create, and subsequently subscribe to the standard folders in mailboxes:
