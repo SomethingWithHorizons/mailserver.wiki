@@ -3,7 +3,7 @@
 1. Request a certificate to be used by the various webinterfaces of the mail server:
 
    ```shell
-   certbot certonly --webroot --webroot-path=/var/www/letsencrypt \
+   certbot certonly --webroot --webroot-path=/var/www/letsencrypt --expand \
        -d example.org \
        -d imap.example.org \
        -d smtp.example.org \
