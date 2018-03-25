@@ -14,7 +14,7 @@ Theoretical this can run in any container, just make sure that you can access th
 
    > :bulb: Make sure that `/usr/local/bin` is part of PATH.
    >
-   > :bulb: Some providers (like Route53 and TransIP) require additional dependencies. You can install provider specific dependencies separately:
+   > :warning: Some providers (like Route53 and TransIP) require additional dependencies. You can install provider specific dependencies separately:
    > ```shell
    > pip install dns-lexicon[transip]
    > ```
