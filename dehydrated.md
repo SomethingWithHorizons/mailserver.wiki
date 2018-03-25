@@ -1,4 +1,4 @@
-Theoretical this can run in any container, just make sure that you can access the certs from other containers/servers.
+Theoretical this can run in any container, just make sure that you can access the generated certificates within other containers/servers.
 
 1. pip is a package manager for python (like apt is for debian, npm for nodejs etc)
 
