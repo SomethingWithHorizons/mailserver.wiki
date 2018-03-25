@@ -43,7 +43,7 @@ Theoretical this can run in any container, just make sure that you can access th
    + sleep 300
    ```
 
-   > :bulb: Check with your registar how long it takes to apply the DNS changes.
+   > :warning: Check with your registar how long it takes to apply the DNS changes.
 
 
 7. create a new default config in (/etc/dehydrated/config)
