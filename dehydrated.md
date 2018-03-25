@@ -78,14 +78,17 @@ Theoretical this can run in any container, just make sure that you can access th
     + export PROVIDER="transip"
     + export LEXICON_TRANSIP_USERNAME="username"
     + export LEXICON_TRANSIP_API_KEY="/etc/dehydrated/transip-rsa.key"
-    + # P.S. For TransIP you'll have to convert to API key to a proper RSA format, this can be done with:
-    + # openssl rsa -in transip-api.key -out /etc/dehydrated/transip-rsa.key
     +
     + dehydrated --cron
     ```
+    > :bulb: For TransIP you'll have to convert to [API key][1] to a proper RSA format, this can be done with:
+    > ```shell
+    > openssl rsa -in transip-api.key -out /etc/dehydrated/transip-rsa.key
+    > ```
 
 11. If everything is working as expected at the userscript to your crontab (`crontab -e`) for automatic renewal;
     ```diff
     + @daily bash ~/letsencrypt.sh
     ```
 
+[1]:https://www.transip.nl/cp/account/api/
