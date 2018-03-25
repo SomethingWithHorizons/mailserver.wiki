@@ -81,7 +81,7 @@ Theoretical this can run in any container, just make sure that you can access th
     +
     + dehydrated --cron
     ```
-    > :bulb: For TransIP you'll have to convert to [API key][1] to a proper RSA format, this can be done with:
+    > :warning: For TransIP you'll have to convert to [API key][1] to a proper RSA format, this can be done with:
     > ```shell
     > openssl rsa -in transip-api.key -out /etc/dehydrated/transip-rsa.key
     > ```
