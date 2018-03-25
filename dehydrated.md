@@ -12,9 +12,9 @@ Theoretical this can run in any container, just make sure that you can access th
    pip install dns-lexicon
    ```
 
-   > :bulb: Make sure that `/usr/local/bin` is part of PATH. If not you can add `export PATH=$PATH:/usr/local/bin` to you `~/.bashrc`
+   > :bulb: Make sure that `/usr/local/bin` is part of PATH.
    >
-   > some providers (like Route53 and TransIP) require additional dependencies. You can install provider specific dependencies separately:
+   > :bulb: Some providers (like Route53 and TransIP) require additional dependencies. You can install provider specific dependencies separately:
    > ```shell
    > pip install dns-lexicon[transip]
    > ```
