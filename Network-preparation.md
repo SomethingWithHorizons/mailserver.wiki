@@ -17,7 +17,7 @@ Set-up the following DNS records at your domain registrar to define the required
 > `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `mail` (the specific 'A' record) as the alias target. E.g. imap.example.org -> mail.example.org.
 
 ## Firewall
-Make sure the following `TCP` ports are open/forwarded:
+Make sure the following `TCP` ports are open/forwarded to your servers:
 
 ### Mailserver
 - TCP/25 (SMTP - server to server) <!-- EXPLAIN WHY -->
