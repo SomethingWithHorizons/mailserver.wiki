@@ -15,7 +15,7 @@ The envisioned server requirements are not very demanding as this guide aims to 
 
 ## Software
 - Operating system (e.g. [Turris OS][3]),
-- Text editor (e.g. [Vim][5]).
+- Text editor (e.g. [Vim][12]).
 
 ## Network
 - Stable broadband internet connection,
