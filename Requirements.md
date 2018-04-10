@@ -3,7 +3,7 @@ The envisioned server requirements are not very demanding as this guide aims to 
 ## Knowledge / skill
 - Basic understanding of [GNU/Linux][10],
 - Basic CLI skills (e.g. [Bash][5]),
-- Basic Text editor skills (e.g. [Vim][5]).
+- Basic Text editor skills (e.g. [Vim][12]).
 
 ## Hardware
 - Any modern CPU,
@@ -37,3 +37,4 @@ The envisioned server requirements are not very demanding as this guide aims to 
 [9]:https://www.nano-editor.org/
 [10]:https://en.wikipedia.org/wiki/Linux
 [11]:DNS-preparation
+[12]:https://www.vim.org/
