@@ -12,7 +12,9 @@ Set-up the following DNS records at your domain registrar to define the required
 
 > `@` domain root (e.g. example.org) being the alias source, relatively referring - with priority `10` - to `mail` (i.e. the specific 'A' record) as the alias target. E.g. example.org -> mail.example.org.
 >
-> `imap`/`smtp`/`webmail` define subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `@` (the specific 'A' record refering to <public IP address>) as the alias target. E.g. imap.example.org -> 123.234.123.12
+> `mail` defines a subdomain (i.e. mail.example.org) being the alias source, absolutely referring to `<public IP address>` (the external ip-address of the mailserver as the target) as the alias target. E.g. mail.example.org -> 123.234.123.12
+>
+> `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `mail` (the specific 'A' record) as the alias target. E.g. imap.example.org -> mail.example.org.
 
 ## Firewall
 Make sure the following `TCP` ports are open/forwarded to your servers:
