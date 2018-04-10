@@ -10,11 +10,11 @@ Set-up the following DNS records at your domain registrar to define the required
 | smtp    | [CNAME][1] | @                     |
 | webmail | [CNAME][1] | @                     |
 
-> `@` domain root (e.g. example.org) being the alias source, relatively referring - with priority `10` - to `mail` (i.e. the specific 'A' record) as the alias target. E.g. example.org -> mail.example.org.
+> `@` domain root (e.g. example.org) being the alias `MX` source, relatively referring - with priority `10` - to `@` (i.e. the specific 'A' record) as its target. E.g. mails go to -> `@` ('A' record; in-turn referring to an IP).
 >
-> `mail` defines a subdomain (i.e. mail.example.org) being the alias source, absolutely referring to `<public IP address>` (the external ip-address of the mailserver as the target) as the alias target. E.g. mail.example.org -> 123.234.123.12
+> `@` domain root (e.g. example.org) being the alias `A` source, absolutely referring to `<public IP address>` (the external ip-address of the mailserver as the target) as its target. E.g. example.org -> 123.234.123.12
 >
-> `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being the alias sources, relatively referring to `mail` (the specific 'A' record) as the alias target. E.g. imap.example.org -> mail.example.org.
+> `imap`/`smtp`/`webmail` subdomains (i.e. webmail.example.org, etc.) being alias sources, relatively referring to `@` (i.e. the specific 'A' record) as its target. E.g. imap.example.org -> ('A' record; in-turn referring to an IP).
 
 ## Firewall
 Make sure the following `TCP` ports are open/forwarded to your servers:
