@@ -1,4 +1,4 @@
-The envisioned server requirements are not very demanding as this guide aims to create a _personal_ mail server to simply host a couple of friends and/or family members (a _small_ company at most):
+The envisioned server requirements are not very demanding as this guide aims to create a _personal_ mail server to host a couple of friends and/or family members (a _small_ company at most):
 
 ## Knowledge / skill
 - Basic understanding of [GNU/Linux][10],
