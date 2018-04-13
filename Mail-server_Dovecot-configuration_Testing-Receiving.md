@@ -66,9 +66,16 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
 3. Execute the SMTP protocol scenario that cannot be executed having a catch all alias active:
 
+   ```shell
+   # Open mysql
+   mysql
+   ```
+
    ```mysql 
    -- Remove the catch-all alias from the MySQL database
+   use mailserver;
    DELETE FROM aliases WHERE source='@example.org';
+   exit;
    ```
 
    ```shell
