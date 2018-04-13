@@ -17,39 +17,66 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
 
 <!-- STEP BY STEP -->
 
-1. Create, start and prepare the base containers:
+1. Create and start the MAILSERVER container
     ```shell
-    # Create and start the MAILSERVER container
     lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
+    ```
+    
+    ```shell
     lxc-start -n mailserver
+    ```
 
-    # Update / install dbus and set hostname accordingly (within the container)
+    ```shell
+    # Update / install dbus (within the container)
     lxc-attach -n mailserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
+    ```
+    
+    ```shell
+    # set hostname accordingly (within the container)
     lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
     ```
-    ```shell
-    # Create and start the WEBMAIL container
-    lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
-    lxc-start -n webmail
-
-    # Update / install dbus and set hostname accordingly (within the container)
-    lxc-attach -n webmail -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
-    lxc-attach -n webmail -- hostnamectl set-hostname webmail
-    ```
-    ```shell
-    # Create and start the PROXY SERVER container
-    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
-    lxc-start -n proxyserver
-
-    # Update / install dbus and set hostname accordingly (within the container)
-    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
-    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
-    ```
-
+    
     > `brtfs` specifies [BTRFS][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
     > > :warning: Requires the underlying host file-system to be BTRFS formatted!
     >
     > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
+
+2. Create and start the WEBMAIL container
+    ```shell
+    lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
+    ```
+    ```shell
+    lxc-start -n webmail
+    ```
+    
+    ```shell
+    # Update / install dbus (within the container)
+    lxc-attach -n webmail -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
+    ```
+    
+    ```shell
+    # set hostname accordingly (within the container)
+    lxc-attach -n webmail -- hostnamectl set-hostname mailserver
+    ```
+    
+3. Create and start the PROXY SERVER container
+    ```shell
+    lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
+    ```
+    
+    ```shell
+    lxc-start -n proxyserver
+    ```
+    
+    ```shell
+    # Update / install dbus (within the container)
+    lxc-attach -n proxyserver -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
+    ```
+    
+    ```shell
+    # set hostname accordingly (within the container)
+    lxc-attach -n proxyserver -- hostnamectl set-hostname mailserver
+    ```
 
 3. Create the `/etc/letsencrypt` folder in the proxyserver container, to enable the mailserver to mount the location:
 
