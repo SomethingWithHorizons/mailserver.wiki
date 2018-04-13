@@ -40,12 +40,11 @@ Configure how dovecot will store the received e-mails.
      service lmtp {
    -   unix_listener lmtp {
    -     #mode = 0666
-   -   }
    +  unix_listener /var/spool/postfix/private/dovecot-lmtp {
    +    mode = 0660
    +    user = postfix
    +    group = postfix
-   +  }
+     }
    ```
 
 4. Tell postfix to use dovecot-lmtp as its Local Mail Transfer Protocol (LMTP) for delivery: 
