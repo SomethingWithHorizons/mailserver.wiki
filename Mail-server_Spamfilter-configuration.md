@@ -27,6 +27,18 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    >
    > :warning: **WARNING** This step requires the [DNS Preparation][1] steps to be executed!
 
+2. Install required packages:
+   ```shell
+   # required packages
+   apt install amavisd-new spamassassin clamav-daemon
+
+   # optional packages for better spam detection 
+   apt install libnet-dns-perl libmail-spf-perl pyzor razor
+
+   # optional packages to enable better scanning of attached archive files
+   apt install arj bzip2 cabextract cpio file gzip nomarch pax unrar-free unzip zip
+   ```
+
 3. Add the clamav user to the amavis group and vice versa to provide both with the user permissions required to scan files on disk:
 
    ```shell
