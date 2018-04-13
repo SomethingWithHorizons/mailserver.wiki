@@ -89,9 +89,16 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
    `<MAIL SERVER IP>` is local IP address (e.g. 192.168.1.x) of the mail server.
    > :warning: **WARNING**: Don't use localhost (127.0.0.1), as this changes the server feedback!
 
+   ```shell
+   # Open mysql
+   mysql
+   ```
+
    ```mysql
    -- Restore the catch-all entry:
+   use mailserver;
    INSERT INTO `mailserver`.`aliases` (`domain`, `source`, `destination`) VALUES ('example.org', '@example.org', 'jack.doe@example.org');
+   exit;
    ```
 
 <!-- REFERENCES -->
