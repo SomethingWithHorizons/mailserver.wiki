@@ -73,8 +73,7 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
    ```mysql 
    -- Remove the catch-all alias from the MySQL database
-   use mailserver;
-   DELETE FROM aliases WHERE source='@example.org';
+   DELETE FROM `mailserver`.`aliases` WHERE `source` = '@example.org';
    exit;
    ```
 
@@ -96,7 +95,6 @@ After configuring dovecot, the mail server should be capable of receiving e-mail
 
    ```mysql
    -- Restore the catch-all entry:
-   use mailserver;
    INSERT INTO `mailserver`.`aliases` (`domain`, `source`, `destination`) VALUES ('example.org', '@example.org', 'jack.doe@example.org');
    exit;
    ```
