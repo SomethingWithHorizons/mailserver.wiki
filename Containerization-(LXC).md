@@ -17,12 +17,14 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
 
 <!-- STEP BY STEP -->
 
-1. Create and start the MAILSERVER container
+1. Create and configure MAILSERVER:
     ```shell
+    # Create the container from template 
     lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
     ```
     
     ```shell
+    # Start the container
     lxc-start -n mailserver
     ```
 
@@ -41,11 +43,13 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     >
     > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
 
-2. Create and start the WEBMAIL container
+2. Create and configure WEBMAIL:
     ```shell
+    # Create the container from template 
     lxc-create -B btrfs -n webmail -t download -- -d Debian -r Stretch -a  $(uname -m)
     ```
     ```shell
+    # Start the container
     lxc-start -n webmail
     ```
     
@@ -59,12 +63,14 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     lxc-attach -n webmail -- hostnamectl set-hostname mailserver
     ```
     
-3. Create and start the PROXY SERVER container
+3. Create and configure PROXYSERVER:
     ```shell
+    # Create the container from template 
     lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
     ```
     
     ```shell
+    # Start the container
     lxc-start -n proxyserver
     ```
     
