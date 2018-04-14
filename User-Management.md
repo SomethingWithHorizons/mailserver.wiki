@@ -33,10 +33,7 @@ SELECT * FROM `mailserver`.`domains`;
    ```
 2. Add user to database
    ```sql
-   INSERT INTO `mailserver`.`users` 
-       SET `domain` = 'example.org', 
-           `username` = 'john.doe', 
-           `password` = '<generated hash>';
+   INSERT INTO `mailserver`.`users` SET `domain` = 'example.org', `username` = 'john.doe', `password` = '<generated hash>';
    ```
 
 ### Update password
