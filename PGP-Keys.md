@@ -12,3 +12,5 @@
    6. Enter your e-mail address to which the key should be associated.
    7. (optional) Enter a comment.
    8. Validate entered details and press `O` to accept generate the key pair.
+
+2. 
