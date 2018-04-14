@@ -60,7 +60,7 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     
     ```shell
     # set hostname accordingly (within the container)
-    lxc-attach -n webmail -- hostnamectl set-hostname mailserver
+    lxc-attach -n webmail -- hostnamectl set-hostname webmail
     ```
     
 3. Create and configure PROXYSERVER:
