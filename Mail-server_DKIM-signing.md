@@ -80,6 +80,8 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    # generate key
    bash /usr/local/bin/generate-dkim.sh --domain=example.org
    ```
+   > :warning: Replace `example.org` by your domain.
+   >
    > :warning: Ensure to follow instructions on-screen and update your DNS settings as instructed!
 
 
