@@ -4,10 +4,7 @@
 
    ```shell
    certbot certonly --webroot --webroot-path=/var/www/letsencrypt --expand \
-       -d example.org \
-       -d imap.example.org \
-       -d smtp.example.org \
-       -d webmail.example.org
+       -d example.org -d imap.example.org -d smtp.example.org -d webmail.example.org
    ```
    > :warning: Replace `example.org` by your domain.
 
