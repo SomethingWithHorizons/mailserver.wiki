@@ -52,6 +52,11 @@ DELETE FROM `mailserver`.`users`
     WHERE `domain` = 'example.org' AND `username` = 'john.doe';
 ```
 
+### List
+```sql
+SELECT * FROM `mailserver`.`users`;
+```
+
 ## Aliases
 ### Add
 ```sql
@@ -72,4 +77,9 @@ UPDATE `mailserver`.`aliases`
 ```sql
 DELETE FROM `mailserver`.`aliases`
     WHERE `domain` = 'example.org' AND `source` = 'jane.doe@example.org';
+```
+
+### List
+```sql
+SELECT * FROM `mailserver`.`aliases`;
 ```
