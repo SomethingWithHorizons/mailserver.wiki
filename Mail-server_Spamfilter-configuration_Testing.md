@@ -10,7 +10,7 @@
       ```shell
       swaks --to john.doe@example.org --server localhost --data /usr/share/doc/spamassassin/examples/sample-spam.txt
       ```
-   1. Check the header of the e-mail to contain something along these lines:
+   1. Check `/var/vmail/example.org/john.doe/Maildir/new` the header of the (latest) e-mail to contain something along these lines:
       ```
       X-Virus-Scanned: amavisd-new at example.org
       X-Spam-Flag: YES
