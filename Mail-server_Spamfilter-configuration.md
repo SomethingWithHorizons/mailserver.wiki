@@ -18,7 +18,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
 
 1. Change the hostname of the mailserver to a Fully Qualified Domain Name (FQDN) to let Amavis pass its hostname FQDN check:
    ```shell
-   hostnamectl set-hostname mail.<ROOT DOMAIN>
+   hostnamectl set-hostname <ROOT DOMAIN>
    ```
 
    > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`).
