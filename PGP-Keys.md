@@ -10,3 +10,4 @@
    4. Select `Y` to confirm and create the keypair.
    5. Enter your name, this will be used (i.e. to other users for identification).
    6. Enter your e-mail address to which the key should be associated.
+   7. (optional) Enter a comment.
