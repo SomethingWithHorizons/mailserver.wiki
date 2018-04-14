@@ -20,6 +20,11 @@ DELETE FROM `mailserver`.`domains`
 ```
 > :warning: All users and aliases linked to that domain will also be deleted!
 
+### List
+```sql
+SELECT * FROM `mailserver`.`domains`;
+```
+
 ## Users
 ### Add
 1. Create a password hash for user
