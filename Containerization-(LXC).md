@@ -81,7 +81,7 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     
     ```shell
     # set hostname accordingly (within the container)
-    lxc-attach -n proxyserver -- hostnamectl set-hostname mailserver
+    lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
     ```
 
 3. Create the `/etc/letsencrypt` folder in the proxyserver container, to enable the mailserver to mount that folder (in the next step):
