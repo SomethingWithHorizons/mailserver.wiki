@@ -4,7 +4,7 @@ Set-up the following DNS record at your domain registrar to enable the strictest
 | --------|:-----:| ---------------------|
 | _dmarc | TXT   | v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s; pct=100; fo=1; rua=mailto:user@example.org; ruf=mailto:user@example.org;|
 
-> :warning: Replace `user@example.org` with the account that should receive the DMARK messages (2x).
+> :warning: Replace `user@example.org` with the account that should receive DMARC reports (2x).
 >
 > `v=DMARC1` defines te DMARC version applicable.
 >
