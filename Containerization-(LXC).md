@@ -29,6 +29,11 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     ```
 
     ```shell
+    # Create the `/etc/certs` folder in the certs container, to enable the proxy- and mailserver containers to mount this directory
+    lxc-attach -n certs -- sh -c "mkdir /etc/dehydrated/certs"
+    ```
+
+    ```shell
     # Update / install dbus (within the container)
     lxc-attach -n certs -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
     ```
@@ -50,6 +55,15 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     # Create the container from template 
     lxc-create -B btrfs -n mailserver -t download -- -d Debian -r Stretch -a $(uname -m)
     ```
+
+    ```shell
+    # Create a mount-point, pointing at the certs' container certs directory to have the SSL certificates available
+    echo -e "\n\n# Mount configuration" >> $(lxc-config lxc.lxcpath)/mailserver/config
+    echo -e "lxc.mount.entry = $(lxc-config lxc.lxcpath)/certs/rootfs/etc/dehydrated/certs etc/certs none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/mailserver/config
+    ```
+    > `$(lxc-config lxc.lxcpath)` resolves to the LXC-base path.
+    >
+    > `create=dir` creates the directory (mount point) if it does not exist in the mailserver container yet.
     
     ```shell
     # Start the container
@@ -91,7 +105,13 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     # Create the container from template 
     lxc-create -B btrfs -n proxyserver -t download -- -d Debian -r Stretch -a $(uname -m)
     ```
-    
+
+    ```shell
+    # Create a mount-point, pointing at the certs' container certs directory to have the SSL certificates available.
+    echo -e "\n\n# Mount configuration" >> $(lxc-config lxc.lxcpath)/proxyserver/config
+    echo -e "lxc.mount.entry = $(lxc-config lxc.lxcpath)/certs/rootfs/etc/dehydrated/certs etc/certs none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/proxyserver/config
+    ```
+
     ```shell
     # Start the container
     lxc-start -n proxyserver
@@ -106,39 +126,6 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     # set hostname accordingly (within the container)
     lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
     ```
-
-3. Create the `/etc/certs` folder in the certs container, to enable the proxy- and mailserver containers to mount that folder (in the next step):
-
-    ```shell
-    lxc-attach -n certs -- sh -c "mkdir /etc/dehydrated/certs"
-    ```
-
-4. Append the mailserver and proxyserver container's config with a mount-point, pointing at the certs' container certs directory, to have the SSL certificates available within those containers:
-
-    ```shell
-    # mailserver
-    echo -e "\n\n# Mount configuration" >> $(lxc-config lxc.lxcpath)/mailserver/config
-    echo -e "lxc.mount.entry = $(lxc-config lxc.lxcpath)/certs/rootfs/etc/dehydrated/certs etc/certs none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/mailserver/config
-
-    # proxyserver
-    echo -e "\n\n# Mount configuration" >> $(lxc-config lxc.lxcpath)/proxyserver/config
-    echo -e "lxc.mount.entry = $(lxc-config lxc.lxcpath)/certs/rootfs/etc/dehydrated/certs etc/certs none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/proxyserver/config
-    ```
-    > `$(lxc-config lxc.lxcpath)` resolves to the LXC-base path.
-    >
-    > `create=dir` creates the directory (mount point) if it does not exist in the mailserver container yet.
-
-5. Restart the mailserver and proxyserver containers to have the mount-point available:
-    ```shell
-    # mailserver
-    lxc-stop -t 10 -n mailserver
-    lxc-start -n mailserver
-
-    # proxyserver
-    lxc-stop -t 10 -n proxyserver
-    lxc-start -n proxyserver
-    ```
-
 
 <!-- REFERENCES -->
 [1]:https://linuxcontainers.org/
