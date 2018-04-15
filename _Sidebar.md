@@ -40,7 +40,6 @@
       - [Mailserver](Proxy-server_Applying-ssl-certificates_mail-server) (55%)
 -->
 ***
-**Optional**
 
 4. Improving mail acceptance
    - [DKIM signing](Mail-server_DKIM-signing) (50%)
@@ -52,13 +51,9 @@
    - Fail2ban (0%)
 ***
 
-**Clients**
-
-Mutt
+* Mutt
    - [Configuration](Extras_client-configuration_Mutt) (40%)
-
-Thunderbird
+* Thunderbird
    - [Configuration](Extras_client-configuration_Thunderbird) (40%)
    - Applying PGP keys
-
-Rainloop
+* Rainloop
