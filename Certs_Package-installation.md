@@ -1,14 +1,12 @@
 Install the packages required to create and manage the wildcard certificates.
 
-
-
-1. pip is a package manager for python (like apt is for debian, npm for nodejs etc)
+1. Install pip to have a package manager for python (like apt for Debian, npm for Nodejs, etc):
 
    ```shell
    apt install curl python-pip
    ```
 
-2. install lexicon package to communicate with the most popular DNS registars; https://github.com/AnalogJ/lexicon
+2. Install lexicon to communicate with the most popular DNS registars; https://github.com/AnalogJ/lexicon
 
    ```shell
    pip install dns-lexicon
