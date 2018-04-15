@@ -1,8 +1,8 @@
-'nginx' serves HTTP(S) requests and '[certbot][1]' deploys (requests and maintains) the Let's Encrypt certificates to secure communicative connections over the internet, automated via [cron][2].
+'nginx' serves HTTP(S) requests.
 
 ## Procedure
 ```shell
-apt install -y nginx cron
+apt install -y nginx
 ```
 
 <!-- REFERENCES -->
