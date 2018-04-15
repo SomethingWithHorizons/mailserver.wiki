@@ -12,8 +12,7 @@ Install the packages required to create and manage the wildcard certificates.
    pip install dns-lexicon
    ```
 
-   > :bulb: Ensure `/usr/local/bin` is part of your PATH.
-   >
+   > :warning: Ensure `/usr/local/bin` is part of your PATH.
 
 3. Install provider specific dependencies should this be necessary (refer to your DNS provider for more information):
    
