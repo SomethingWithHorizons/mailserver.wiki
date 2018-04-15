@@ -51,7 +51,7 @@
    - Fail2ban (0%)
 7. Mutt
    - [Configuration](Extras_client-configuration_Mutt) (40%)
-8. Using Thunderbird
+8. Thunderbird
    - [Configuration](Extras_client-configuration_Thunderbird) (40%)
    - Applying PGP keys
-9. Using Rainloop
+9. Rainloop
