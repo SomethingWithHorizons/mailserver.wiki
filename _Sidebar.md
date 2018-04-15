@@ -41,14 +41,14 @@
 ***
 
 4. Mailserver extras
-   - [DKIM signing](Mail-server_DKIM-signing) (60%)
+   - [DKIM signing](Mail-server_DKIM-signing)
    - DMARC setup (0%)
    - Fail2ban (0%)
    - [Backups](Mail-server_Backups) (10%)
 5. Mailclient
    - Configuration
      1. [Mutt](Extras_client-configuration_Mutt) (40%)
-     2. [Thunderbird](Extras_client-configuration_Thunderbird) (60%)
+     2. [Thunderbird](Extras_client-configuration_Thunderbird) (0%)
    - Extras
-     - [PGP key](PGP-Keys)
+     - [PGP key](PGP-Keys) (0%)
    
