@@ -1,6 +1,6 @@
 Configure dehydrated to create and maintain wildcard certificates for the mailserver and proxyserver to use. 
 
-1. create the default config directory for dehydrated
+1. Create a directory to be used as Dehydrated's default:
    ```shell
    mkdir /etc/dehydrated
    ```
