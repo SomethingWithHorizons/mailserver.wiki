@@ -12,7 +12,7 @@ Install the packages required to create and manage the wildcard certificates.
    pip install dns-lexicon
    ```
 
-3. Install provider specific dependencies should this be necessary
+3. Install provider specific dependencies should this be necessary.
 
    > Refer to your DNS provider for more information on what exactly is required. E.g.:
    > ```shell
