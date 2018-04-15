@@ -2,7 +2,7 @@
 
 ## Procedure
 ```shell
-apt install -y nginx certbot cron
+apt install -y nginx cron
 ```
 
 <!-- REFERENCES -->
