@@ -60,11 +60,10 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > > ```
    > > :warning: Replace `<username>` with your TransIP username.
 
-6. Create a new default config in `/etc/dehydrated/config`:
+6. Create a new default config in `/etc/dehydrated/config` (using the staging API for testing):
    ```diff
-   + # The staging API endpoint is selected here. Enable the other CA directive when everything is working as expected
+   + # Defining the API endpoint
    + CA="https://acme-staging-v02.api.letsencrypt.org/directory"
-   + #CA="https://acme-v02.api.letsencrypt.org/directory"
    +
    + # Use the new (recommended) DNS-01 challenge implementation (has wildcard supported).
    + CHALLENGETYPE="dns-01"
@@ -99,10 +98,8 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 10. Change the `` file to use the production environment, rather than the staging environment of let's encrypt:
 
    ```diff
-   + # The staging API endpoint is selected here. Enable the other CA directive when everything is working as expected
+   # Defining the API endpoint
    - CA="https://acme-staging-v02.api.letsencrypt.org/directory"
-   + #CA="https://acme-staging-v02.api.letsencrypt.org/directory"
-   - #CA="https://acme-v02.api.letsencrypt.org/directory"
    + CA="https://acme-v02.api.letsencrypt.org/directory"
    ```
 
