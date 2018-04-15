@@ -86,6 +86,14 @@
    ```shell
    service nginx reload
    ```
+
+
+8. Create a weekly cron job reloading nginx to automate inclusion of renewed certificates by issuing `crontab -e`:
+
+   ```shell
+   @weekly service nginx reload
+   ```
+
 <!-- REFERENCES -->
 [1]:https://github.com/SomethingWithHorizons/mailserver/wiki/Proxy-server_Ssl-certificates
 [2]:https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
