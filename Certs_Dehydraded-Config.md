@@ -20,11 +20,12 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
 4. Obtain the specific API credentials required by your specific DNS registrar:
 
-   > :warning: The method of obtaining the rsa key differs per DNS registrar. E.g. for TransIP:
-   > Visit [API key][1], generate the key, store it as `/tmp/transip-api.key` and convert it using:
-   > ```shell
-   > openssl rsa -in /tmp/transip-api.key -out /etc/dehydrated/transip-rsa.key
-   > ```
+   > :warning: The method of obtaining the rsa key differs per DNS registrar.
+   > > E.g. for TransIP:
+   > > Visit [API key][1], generate the key, store it as `/tmp/transip-api.key` and convert it using:
+   > > ```shell
+   > > openssl rsa -in /tmp/transip-api.key -out /etc/dehydrated/transip-rsa.key
+   > > ```
 
 5. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure your specific DNS registrar's API settings.
 
