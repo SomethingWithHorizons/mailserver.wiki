@@ -95,7 +95,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    >
    > :information_source: Correct operation will return `+ Done!`
 
-10. Change the `` file to use the production environment, rather than the staging environment of let's encrypt:
+10. Edit `/etc/dehydrated/config` to use the production environment:
 
    ```diff
    # Defining the API endpoint
