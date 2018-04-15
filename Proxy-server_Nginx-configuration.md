@@ -76,7 +76,7 @@
    +     }
    + }
    ```
-   > :warning: Replace `example.org` by your domain (2x).
+   > :warning: Replace `example.org` by your domain.
    >
    > :warning: Replace `<WEBMAIL IP>` to the IP of your webmail server/container/vm.
    >
