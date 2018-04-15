@@ -1,3 +1,7 @@
+Install the packages required to create and manage the wildcard certificates.
+
+
+
 1. pip is a package manager for python (like apt is for debian, npm for nodejs etc)
 
    ```shell
