@@ -47,8 +47,7 @@
    +    listen 80 default_server;
    +
    +    location / {
-   +        root /var/www/html;
-   +        index index.nginx-debian.html;
+   +         return 301 https://$host$request_uri;
    +    }
    + }
    +
@@ -65,16 +64,6 @@
 
 6. Create a new vhost for webmail `/etc/nginx/sites-enabled/webmail`:
    ```diff
-   + server {
-   +     listen 80;
-   + 
-   +     server_name webmail.example.org;
-   + 
-   +     location / {
-   +         return 301 https://$host$request_uri;
-   +     }
-   + }
-   +
    + server {
    +     listen 443 ssl http2;
    +     include ssl_params;
