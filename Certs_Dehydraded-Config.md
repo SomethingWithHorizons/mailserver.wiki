@@ -22,6 +22,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
    > :warning: The method of obtaining the rsa key differs per DNS registrar.
    > > E.g. for TransIP:
+   > >
    > > Visit [API key][1], generate the key, store it as `/tmp/transip-api.key` and convert it using:
    > > ```shell
    > > openssl rsa -in /tmp/transip-api.key -out /etc/dehydrated/transip-rsa.key
@@ -34,6 +35,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > :warning: Refer to your DNS provider for their specifics.
    > >
    > > E.g. (for TransIP):
+   > >
    > > Configure login-credentials and timeout to comply with Transip requirements.
    > > ```diff
    > >  set -e
