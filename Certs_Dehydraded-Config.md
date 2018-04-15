@@ -18,7 +18,15 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
     > :warning: Replace `<specific-dns-registar>` with the name of your specific DNS registar.
 
-4. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure your specific DNS registrar's API settings.
+4. Obtain the specific API credentials required by your specific DNS registrar:
+
+   > :warning: The method of obtaining the rsa key differs per DNS registrar. E.g. for TransIP:
+   > Visit [API key][1], generate the key, store it as `/tmp/transip-api.key` and convert it using:
+   > ```shell
+   > openssl rsa -in /tmp/transip-api.key -out /etc/dehydrated/transip-rsa.key
+   > ```
+
+5. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure your specific DNS registrar's API settings.
 
    > :warning: Replace `<specific-dns-registar>` with the name of your specific DNS registar.
    >
@@ -42,15 +50,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > > + sleep 300
    > > ```
 
-6. Obtain the specific API credentials required by your specific DNS registrar:
-
-   > :warning: The method of obtaining the rsa key differs per DNS registrar. E.g. for TransIP:
-   > Visit [API key][1], generate the key, store it as `/tmp/transip-api.key` and convert it using:
-   > ```shell
-   > openssl rsa -in /tmp/transip-api.key -out /etc/dehydrated/transip-rsa.key
-   > ```
-
-7. Create a new default config in `/etc/dehydrated/config`:
+6. Create a new default config in `/etc/dehydrated/config`:
    ```diff
    + # The staging API endpoint is selected here. Enable the other CA directive when everything is working as expected
    + CA="https://acme-staging-v02.api.letsencrypt.org/directory"
@@ -64,7 +64,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    ```
     > :warning: Replace `<specific-dns-registar>` with the name of your specific DNS registar.
 
-8. Create a list of domains you want request SSL certificates in `/etc/dehydrated/domains.txt`
+7. Create a list of domains you want request SSL certificates in `/etc/dehydrated/domains.txt`
 
    ```diff
    + example.org *.example.org
@@ -72,14 +72,19 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
     > :warning: Replace `example.org` with your domains (add a newline per domain)
 
-9. register your device with letsencrypt
+8. register your device with letsencrypt
    ```shell
    /usr/local/bin/dehydrated --register --accept-terms
    ```
 
-10. Check if everything is working as expected.
+9. Retrieve the wildcard certificates from your DNS registrar to see if dehydrated is operational:
 
-11. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
+   ```shell
+   /usr/local/bin/dehydrated --cron
+   ```
+   > :warning: this command will take some time due to the time out on DNS changes
+
+10. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
     ```diff
     + @daily bash /usr/local/bin/dehydrated --cron
     ```
