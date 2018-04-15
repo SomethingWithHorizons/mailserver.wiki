@@ -17,6 +17,34 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
 
 <!-- STEP BY STEP -->
 
+1. Create and configure CERTS:
+    ```shell
+    # Create the container from template 
+    lxc-create -B btrfs -n certs -t download -- -d Debian -r Stretch -a $(uname -m)
+    ```
+    
+    ```shell
+    # Start the container
+    lxc-start -n certs
+    ```
+
+    ```shell
+    # Update / install dbus (within the container)
+    lxc-attach -n certs -- sh -c "apt update && apt upgrade -y && apt install -y dbus rsyslog"
+    ```
+    
+    ```shell
+    # set hostname accordingly (within the container)
+    lxc-attach -n certs -- hostnamectl set-hostname certs
+    ```
+    
+    > `brtfs` specifies [BTRFS][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
+    > > :warning: Requires the underlying host file-system to be BTRFS formatted!
+    >
+    > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
+
+
+
 1. Create and configure MAILSERVER:
     ```shell
     # Create the container from template 
