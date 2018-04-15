@@ -68,11 +68,10 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 8. Create a list of domains you want request SSL certificates in `/etc/dehydrated/domains.txt`
 
    ```diff
-   + #example.org *.example.org
-   + #example.com *.example.com
+   + example.org *.example.org
    ```
 
-    > :warning: Replace `example.org` and `example.com` with your domains.
+    > :warning: Replace `example.org` with your domains (add a newline per domain)
 
 9. register your device with letsencrypt
    ```shell
