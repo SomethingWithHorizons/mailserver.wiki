@@ -82,7 +82,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
     > :warning: Replace `example.org` with your domains (add a newline per domain)
 
-8. register your device with letsencrypt
+8. Register to Letsencrypt:
    ```shell
    /usr/local/bin/dehydrated --register --accept-terms
    ```
