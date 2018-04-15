@@ -41,7 +41,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > >
    > > - export PROVIDER=${PROVIDER:-"cloudflare"}
    > > + export PROVIDER="transip"
-   > > + export LEXICON_TRANSIP_USERNAME="username"
+   > > + export LEXICON_TRANSIP_USERNAME="<username>"
    > > + export LEXICON_TRANSIP_API_KEY="/etc/dehydrated/transip-rsa.key"
    > >
    > >  lexicon $PROVIDER create ${DOMAIN} TXT --name="_acme-challenge.${DOMAIN}." --content="${TOKEN_VALUE}"
@@ -49,6 +49,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > > - sleep 30
    > > + sleep 300
    > > ```
+   > > :warning: Replace `<username>` with your DNS registar's username.
 
 6. Create a new default config in `/etc/dehydrated/config`:
    ```diff
