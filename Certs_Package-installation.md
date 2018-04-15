@@ -6,15 +6,15 @@ Install the packages required to create and manage the wildcard certificates.
    apt install curl python-pip
    ```
 
-2. Install lexicon to enable [DNS registar][2] communication.
+2. Install lexicon to enable [DNS registar][2] communication:
 
    ```shell
    pip install dns-lexicon
    ```
 
-   > :bulb: Make sure that `/usr/local/bin` is part of PATH.
+   > :bulb: Ensure `/usr/local/bin` is part of your PATH.
    >
-   > :warning: Some providers (like Route53 and TransIP) require additional dependencies. You can install provider specific dependencies separately:
+   > :warning: Some providers (e.g. Route53 and TransIP) have dependencies. NB: You can install provider specific dependencies separately:
    > ```shell
    > pip install dns-lexicon[transip]
    > ```
