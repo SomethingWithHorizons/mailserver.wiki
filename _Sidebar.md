@@ -8,7 +8,6 @@
 1. [Certs](Certs) (0%)
    1. [Package installation](Certs_Package-installation) (0%)
    2. [Dehydrated config](Certs_Dehydraded-Config)
-
 1. [Mail server](Mail-server) (80%)
    1. [Package installation](Mail-server_Package-installation) (70%)
    1. [SSL certificate config](Mail-server_SSL-certificate-configuration) (70%)
