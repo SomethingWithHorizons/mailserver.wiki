@@ -96,7 +96,17 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    >
    > :information_source: Correct operation will return `+ Done!`
 
-10. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
+10. Change the `` file to use the production environment, rather than the staging environment of let's encrypt:
+
+   ```diff
+   + # The staging API endpoint is selected here. Enable the other CA directive when everything is working as expected
+   - CA="https://acme-staging-v02.api.letsencrypt.org/directory"
+   + #CA="https://acme-staging-v02.api.letsencrypt.org/directory"
+   - #CA="https://acme-v02.api.letsencrypt.org/directory"
+   + CA="https://acme-v02.api.letsencrypt.org/directory"
+   ```
+
+11. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
     ```diff
     + @daily bash /usr/local/bin/dehydrated --cron
     ```
