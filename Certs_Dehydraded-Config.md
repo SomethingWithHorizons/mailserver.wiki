@@ -10,23 +10,32 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    curl https://raw.githubusercontent.com/AnalogJ/lexicon/master/examples/dehydrated.default.sh -o /etc/dehydrated/lexicon_hooks.reference.sh
    ```
 
-6. Copy the default hook file and take ownership of the copy to enable specific DNS (e.g. `transip`) API configuration:
+6. Copy the default hook file and take ownership of the copy to enable specific DNS registrar (e.g. `transip`) API configuration:
    ```shell
-   cp /etc/dehydrated/lexicon_hooks.reference.sh /etc/dehydrated/lexicon_hooks.transip.sh
-   chmod u+x /etc/dehydrated/lexicon_hooks.transip.sh
+   cp /etc/dehydrated/lexicon_hooks.reference.sh /etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh
+   chmod u+x /etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh
    ```
 
-6. edit `/etc/dehydrated/lexicon_hooks.transip.sh`:
+    > :warning: Replace `<specific-dns-registar>` with the name of your specific DNS registar.
+
+3. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure your specific DNS registrar's API settings:
+
+   > Refer to your DNS provider for more information for their specifics. E.g. (for TransIP):
+   > ```diff
+   >  set -e
+   >  set -u
+   >  set -o pipefail
+   >
+   > - export PROVIDER=${PROVIDER:-"cloudflare"}
+   > + export PROVIDER="transip"
+   > + export LEXICON_TRANSIP_USERNAME="username"
+   > + export LEXICON_TRANSIP_API_KEY="/etc/dehydrated/transip-rsa.key"
+   > ```   
+
+   > :warning: **WARNING**:Replace the information above with your DNS registar specific specifics.
+
+
    ```diff
-     set -e
-     set -u
-     set -o pipefail
-
-   - export PROVIDER=${PROVIDER:-"cloudflare"}
-   + export PROVIDER="transip"
-   + export LEXICON_TRANSIP_USERNAME="username"
-   + export LEXICON_TRANSIP_API_KEY="/etc/dehydrated/transip-rsa.key"
-
      lexicon $PROVIDER create ${DOMAIN} TXT --name="_acme-challenge.${DOMAIN}." --content="${TOKEN_VALUE}"
 
    - sleep 30
@@ -35,6 +44,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
    > :warning: Check with your registar how long it takes to apply the DNS changes.
    >
+
    > :warning: For TransIP you'll have to convert to [API key][1] to a proper RSA format, this can be done with:
    > ```shell
    > openssl rsa -in transip-api.key -out /etc/dehydrated/transip-rsa.key
