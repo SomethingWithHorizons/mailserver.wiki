@@ -32,6 +32,7 @@
 3. [Proxy Server](Proxy-server) (30%)
    1. [Package installation](Proxy-server_Package-installation) (55%)
    2. [NGINX configuration](Proxy-server_Nginx-configuration) 
+4. [Acceptance tests](Acceptance-tests) (10%)
 
 <!--
    4. Applying SSL certificates
