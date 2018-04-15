@@ -50,7 +50,8 @@
 6. Managing the services
    - [Backups](Mail-server_Backups) (10%)
    - Fail2ban (0%)
-7. Setting up alternative mail clients
-   - [Mutt](Extras_client-configuration_Mutt) (40%)
-   - [Thunderbird](Extras_client-configuration_Thunderbird) (40%)
-   
+7. Using Mutt
+   - [Mutt configuration](Extras_client-configuration_Mutt) (40%)
+8. Using Thunderbird
+   - [Thunderbird configuration](Extras_client-configuration_Thunderbird) (40%)
+9. Using Rainloop
