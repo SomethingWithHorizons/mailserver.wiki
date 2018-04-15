@@ -66,11 +66,6 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     lxc-attach -n mailserver -- hostnamectl set-hostname mailserver
     ```
     
-    > `brtfs` specifies [BTRFS][4] as backing store, enabling incremental `lxc-snapshot -n <container>`.
-    > > :warning: Requires the underlying host file-system to be BTRFS formatted!
-    >
-    > `$(uname -m)` returns the CPU architecture, to automatically use it as such in this command.
-
 2. Create and configure WEBMAIL:
     ```shell
     # Create the container from template 
