@@ -110,7 +110,7 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
 3. Create the `/etc/certs` folder in the certs container, to enable the proxy- and mailserver containers to mount that folder (in the next step):
 
     ```shell
-    lxc-attach -n certs -- sh -c "mkdir /etc/certs"
+    lxc-attach -n certs -- sh -c "mkdir /etc/dehydrated/certs"
     ```
 
 4. Append the mailserver and proxyserver container's config with a mount-point, pointing at the certs' container certs directory, to have the SSL certificates available within those containers:
