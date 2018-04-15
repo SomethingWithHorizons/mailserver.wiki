@@ -2,5 +2,5 @@
 
 ## Procedure
 ```shell
-apt install -y nginx
+apt install -y nginx openssl
 ```
