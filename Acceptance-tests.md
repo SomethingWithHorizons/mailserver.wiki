@@ -1,0 +1,1 @@
+Use https://www.mail-tester.com/ to see if your mailserver will pass a spam test
