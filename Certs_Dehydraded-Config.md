@@ -10,7 +10,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    curl https://raw.githubusercontent.com/AnalogJ/lexicon/master/examples/dehydrated.default.sh -o /etc/dehydrated/lexicon_hooks.reference.sh
    ```
 
-6. Copy the default hook file to enable specific DNS (e.g. `transip`) API configuration:
+6. Copy the default hook file and take ownership of the copy to enable specific DNS (e.g. `transip`) API configuration:
    ```shell
    cp /etc/dehydrated/lexicon_hooks.reference.sh /etc/dehydrated/lexicon_hooks.transip.sh
    chmod u+x /etc/dehydrated/lexicon_hooks.transip.sh
