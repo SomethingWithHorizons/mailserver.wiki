@@ -25,8 +25,3 @@ Theoretical this can run in any container/server, just make sure that you can ac
    curl https://raw.githubusercontent.com/lukas2511/dehydrated/master/dehydrated -o /usr/local/bin/dehydrated
    chmod u+x /usr/local/bin/dehydrated
    ```
-
-4. create the default config directory for dehydrated
-   ```shell
-   mkdir /etc/dehydrated
-   ```
