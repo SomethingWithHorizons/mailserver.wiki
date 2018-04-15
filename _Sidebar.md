@@ -41,12 +41,12 @@
 -->
 ***
 
-4. Improving mail acceptance rates
+4. Improving mail acceptance
    - [DKIM signing](Mail-server_DKIM-signing) (50%)
    - [DMARC setup](Mail-server_DMARC-setup) (10%)
    - [Acceptance tests](Acceptance-tests) (10%)
 5. Additional security options
-   - [PGP key](PGP-Keys) (0%)
+   - [Using PGP keys](PGP-Keys) (0%)
 6. Managing the services
    - [Backups](Mail-server_Backups) (10%)
    - Fail2ban (0%)
