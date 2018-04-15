@@ -21,12 +21,14 @@ Install the packages required to create and manage the wildcard certificates.
    > pip install dns-lexicon[transip]
    > ```
 
-3. download the latest version of dehydrated to manage letsencrypt certificates (an alternative to, the more commonly known, certbot)
+3. Download dehydrated to enable letsencrypt certificate management
 
    ```shell
    curl https://raw.githubusercontent.com/lukas2511/dehydrated/master/dehydrated -o /usr/local/bin/dehydrated
    chmod u+x /usr/local/bin/dehydrated
    ```
+
+   > :information_source: Dehydraded is a more versatile alternative to, the more common, Certbot.
 
 [1]:https://www.transip.nl/cp/account/api/
 [2]:https://github.com/AnalogJ/lexicon
