@@ -4,9 +4,7 @@
    3. [System overview](System-overview) (10%)
 2. [Containerization](Containerization-(LXC))
 
-
 ***
-**Mandatory**
 1. [Certs](Certs) (0%)
    1. [Package installation](Certs_Package-installation) (0%)
    2. [Dehydrated config](Certs_Dehydraded-Config)
@@ -42,7 +40,6 @@
       - [Mailserver](Proxy-server_Applying-ssl-certificates_mail-server) (55%)
 -->
 ***
-
 **Optional**
 
 4. Improving mail acceptance
