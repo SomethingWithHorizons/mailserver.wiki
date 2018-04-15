@@ -15,7 +15,18 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
   <!-- Describe the function of each packages within the whole system -->
 
 <!-- STEP BY STEP -->
-1. Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server  <!-- Why each program? -->:
+1. Change the hostname of the mailserver to a Fully Qualified Domain Name (FQDN) to ensure the hostname is correctly configured by postfix:
+   ```shell
+   hostnamectl set-hostname <ROOT DOMAIN>
+   ```
+
+   > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`).
+   >
+   > :bulb: You can check the FQDN setting by issuing: `hostname --fqdn` that should return the domain you have registered (e.g. `example.org`).
+   >
+   > :warning: **WARNING** This step requires the [DNS Preparation][1] steps to be executed!
+
+2. Install the SIMPLE MAIL TRANSFER PROTOCOL (SMTP) server  <!-- Why each program? -->:
 
    1. Start the (interactive) installer:
       ```shell
@@ -28,7 +39,7 @@ The [FOSS][2] domain offers various package alternatives to choose from. Several
    2. Fill in the FQDN of your registered domain per instruction and press `<OK>`:
    ![image](https://user-images.githubusercontent.com/6719775/36641754-8b4016a8-1a35-11e8-8271-60b4b958b336.png)
 
-2. Install all remaining packages (non-interactively) <!-- Why each program? -->:
+3. Install all remaining packages (non-interactively) <!-- Why each program? -->:
 
    ```shell
    # Install OPENSSL to enable communication without eavesdropping
