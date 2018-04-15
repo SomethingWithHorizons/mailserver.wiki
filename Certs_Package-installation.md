@@ -21,7 +21,7 @@ Install the packages required to create and manage the wildcard certificates.
    > pip install dns-lexicon[transip]
    > ```
 
-3. Download dehydrated to enable letsencrypt certificate management
+3. Download dehydrated to enable Letsencrypt certificate management
 
    ```shell
    curl https://raw.githubusercontent.com/lukas2511/dehydrated/master/dehydrated -o /usr/local/bin/dehydrated
