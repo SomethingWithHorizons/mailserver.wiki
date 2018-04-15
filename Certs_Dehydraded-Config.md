@@ -93,6 +93,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    /usr/local/bin/dehydrated --cron
    ```
    > :warning: this command will take some time due to the time out on DNS changes
+   >
    > :information_source: Correct operation will return `+ Done!`
 
 10. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
