@@ -24,9 +24,12 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > > E.g. for TransIP:
    > >
    > > 1. Visit [API key][1],
-   > > 2. generate the key,
-   > > 3. store it as `/tmp/transip-api.key`
-   > > 4. convert it using:
+   > > 2. Generate the key,
+   > >    1. Label the key,
+   > >    2. Check `☑ Whitelisted IP`,
+   > >    3. Provide your IP address.
+   > > 3. Store it as `/tmp/transip-api.key`
+   > > 4. Convert the file to the dehydrated required RSA format:
    > >    ```shell
    > >    openssl rsa -in /tmp/transip-api.key -out /etc/dehydrated/transip-rsa.key
    > >    ```
