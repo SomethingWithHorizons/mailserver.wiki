@@ -20,7 +20,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
 3. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure your specific DNS registrar's API settings:
 
-   > Refer to your DNS provider for more information for their specifics. E.g. (for TransIP):
+   > Refer to your DNS provider for their specifics. E.g. (for TransIP):
    > ```diff
    >  set -e
    >  set -u
