@@ -81,7 +81,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
     > :warning: Replace `example.org` with your domains (add a newline per domain)
 
-8. Register to Letsencrypt:
+8. Register to the staging API of Letsencrypt:
    ```shell
    /usr/local/bin/dehydrated --register --accept-terms
    ```
@@ -102,15 +102,19 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
     - CA="https://acme-staging-v02.api.letsencrypt.org/directory"
     + CA="https://acme-v02.api.letsencrypt.org/directory"
     ```
+11. Register to the production API of Letsencrypt:
+   ```shell
+   /usr/local/bin/dehydrated --register --accept-terms
+   ```
 
-11. Rerun the dehydrated script to get the wildcard certificates from the production server of let's encrypt:
+12. Rerun the dehydrated script to get the wildcard certificates from the production API of Letsencrypt:
 
     ```shell
     PATH=$PATH:/usr/local/bin dehydrated --cron
     ```
     > :warning: this command will take some time due to the time out on DNS changes
 
-12. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
+13. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
     ```diff
     + @daily bash /usr/local/bin/dehydrated --cron
     ```
