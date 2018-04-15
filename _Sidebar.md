@@ -45,13 +45,13 @@
    - [DKIM signing](Mail-server_DKIM-signing) (50%)
    - [DMARC setup](Mail-server_DMARC-setup) (10%)
    - [Acceptance tests](Acceptance-tests) (10%)
-5. Additional security options
-   - [Using PGP keys](PGP-Keys) (0%)
+5. [Creating PGP keys](PGP-Keys) (0%)
 6. Managing the services
    - [Backups](Mail-server_Backups) (10%)
    - Fail2ban (0%)
-7. Using Mutt
-   - [Mutt configuration](Extras_client-configuration_Mutt) (40%)
+7. Mutt
+   - [Configuration](Extras_client-configuration_Mutt) (40%)
 8. Using Thunderbird
-   - [Thunderbird configuration](Extras_client-configuration_Thunderbird) (40%)
+   - [Configuration](Extras_client-configuration_Thunderbird) (40%)
+   - Applying PGP keys
 9. Using Rainloop
