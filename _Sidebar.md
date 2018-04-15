@@ -4,7 +4,9 @@
    3. [System overview](System-overview) (10%)
 2. [Containerization](Containerization-(LXC))
 
+
 ***
+**Mandatory**
 1. [Certs](Certs) (0%)
    1. [Package installation](Certs_Package-installation) (0%)
    2. [Dehydrated config](Certs_Dehydraded-Config)
@@ -41,6 +43,8 @@
 -->
 ***
 
+**Optional**
+
 4. Improving mail acceptance
    - [DKIM signing](Mail-server_DKIM-signing) (50%)
    - [DMARC setup](Mail-server_DMARC-setup) (10%)
@@ -49,9 +53,15 @@
 6. Managing the services
    - [Backups](Mail-server_Backups) (10%)
    - Fail2ban (0%)
-7. Mutt
+***
+
+**Clients**
+
+Mutt
    - [Configuration](Extras_client-configuration_Mutt) (40%)
-8. Thunderbird
+
+Thunderbird
    - [Configuration](Extras_client-configuration_Thunderbird) (40%)
    - Applying PGP keys
-9. Rainloop
+
+Rainloop
