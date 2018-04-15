@@ -97,11 +97,11 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
 10. Edit `/etc/dehydrated/config` to use the production API:
 
-   ```diff
-   # Defining the API endpoint
-   - CA="https://acme-staging-v02.api.letsencrypt.org/directory"
-   + CA="https://acme-v02.api.letsencrypt.org/directory"
-   ```
+    ```diff
+    # Defining the API endpoint
+    - CA="https://acme-staging-v02.api.letsencrypt.org/directory"
+    + CA="https://acme-v02.api.letsencrypt.org/directory"
+    ```
 
 11. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
     ```diff
