@@ -14,7 +14,7 @@ Install the packages required to create and manage the wildcard certificates.
 
 3. Install provider specific dependencies should this be necessary.
 
-   > Refer to your DNS provider for more information on what exactly is required. E.g.:
+   > Refer to your DNS provider for more information on what exactly is required. E.g. (for TransIP):
    > ```shell
    > pip install dns-lexicon[transip]
    > ```
