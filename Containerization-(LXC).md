@@ -128,10 +128,15 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     >
     > `create=dir` creates the directory (mount point) if it does not exist in the mailserver container yet.
 
-5. Restart the mailserver container to have the mount-point available:
+5. Restart the mailserver and proxyserver containers to have the mount-point available:
     ```shell
+    # mailserver
     lxc-stop -t 10 -n mailserver
     lxc-start -n mailserver
+
+    # proxyserver
+    lxc-stop -t 10 -n proxyserver
+    lxc-start -n proxyserver
     ```
 
 
