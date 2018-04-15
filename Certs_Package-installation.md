@@ -14,11 +14,12 @@ Install the packages required to create and manage the wildcard certificates.
 
    > :warning: Ensure `/usr/local/bin` is part of your PATH.
 
-3. Install provider specific dependencies should this be necessary (refer to your DNS provider for more information):
-   
-   ```shell
-   pip install dns-lexicon[transip]
-   ```
+3. Install provider specific dependencies should this be necessary
+
+   > Refer to your DNS provider for more information on what exactly is required. E.g.:
+   > ```shell
+   > pip install dns-lexicon[transip]
+   > ```
 
 3. download the latest version of dehydrated to manage letsencrypt certificates (an alternative to, the more commonly known, certbot)
 
