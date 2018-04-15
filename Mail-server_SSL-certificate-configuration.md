@@ -19,16 +19,7 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
 
 <!-- STEP BY STEP -->
 
-1. Create the self-signed certificate and corresponding key (accepting all defaults) that will be used later to set up SSL:
-   ```shell
-   # Generation
-   openssl req -newkey rsa:4096 -nodes -sha512 -x509 -days 3650 -nodes -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem -subj "/C=UK/ST=Warwickshire/L=Leamington/O=OrgName/OU=IT Department/CN=example.com"
-
-   # Permission change
-   chmod 640 /etc/ssl/private/mailserver.pem
-   ```
-
-2. Edit `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL support using the self-signed certificate:
+1. Edit `/etc/dovecot/conf.d/10-ssl.conf` to enable SSL support:
 
    1. Change "SSL" to be "required" to enforce the use of SSL:
       
@@ -46,18 +37,21 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
       # certificate, just make sure to update the domains in dovecot-openssl.cnf
       #ssl_cert = </etc/dovecot/dovecot.pem
       #ssl_key = </etc/dovecot/private/dovecot.pem
-      + ssl_cert = </etc/ssl/certs/mailserver.pem
-      + ssl_key = </etc/ssl/private/mailserver.pem
+      + ssl_cert = </etc/certs/example.org/fullchain.pem
+      + ssl_key = </etc/certs/example.org/privkey.pem
       ```
+      > :warning: Replace `example.org` with your domain.
 
 3. Enable SSL for Postfix (the equivalent as for dovecot described above):
 
    ```shell
    postconf -e "smtpd_tls_security_level=may"
    postconf -e "smtpd_tls_auth_only=yes"
-   postconf -e "smtpd_tls_cert_file=/etc/ssl/certs/mailserver.pem"
-   postconf -e "smtpd_tls_key_file=/etc/ssl/private/mailserver.pem"
+   postconf -e "smtpd_tls_cert_file=/etc/certs/example.org/fullchain.pem"
+   postconf -e "smtpd_tls_key_file=/etc/certs/example.org/privkey.pem"
    ```
+   > :warning: Replace `example.org` with your domain.
+   >
    > `-e` Edit Postifix' main.cf, this ensures that the configuration change is not accidentally interpreted by the shell.
 
 4. Reload the configuration files into Postfix and Dovecot to effectuate the changes: 
