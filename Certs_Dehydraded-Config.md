@@ -103,9 +103,9 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
     + CA="https://acme-v02.api.letsencrypt.org/directory"
     ```
 11. Register to the production API of Letsencrypt:
-   ```shell
-   /usr/local/bin/dehydrated --register --accept-terms
-   ```
+    ```shell
+    /usr/local/bin/dehydrated --register --accept-terms
+    ```
 
 12. Rerun the dehydrated script to get the wildcard certificates from the production API of Letsencrypt:
 
