@@ -86,7 +86,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    /usr/local/bin/dehydrated --register --accept-terms
    ```
 
-9. Retrieve the wildcard certificates from your DNS registrar to see if dehydrated is operational:
+9. Run the dehydrated script to see if the dehydrated is set up correctly:
 
    ```shell
    PATH=$PATH:/usr/local/bin dehydrated --cron
@@ -103,7 +103,14 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
     + CA="https://acme-v02.api.letsencrypt.org/directory"
     ```
 
-11. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
+11. Rerun the dehydrated script to get the wildcard certificates from the production server of let's encrypt:
+
+    ```shell
+    PATH=$PATH:/usr/local/bin dehydrated --cron
+    ```
+    > :warning: this command will take some time due to the time out on DNS changes
+
+12. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
     ```diff
     + @daily bash /usr/local/bin/dehydrated --cron
     ```
