@@ -95,7 +95,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    >
    > :information_source: Correct operation will return `+ Done!`
 
-10. Edit `/etc/dehydrated/config` to use the production environment:
+10. Edit `/etc/dehydrated/config` to use the production API:
 
    ```diff
    # Defining the API endpoint
