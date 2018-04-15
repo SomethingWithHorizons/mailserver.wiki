@@ -107,10 +107,10 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     lxc-attach -n proxyserver -- hostnamectl set-hostname proxyserver
     ```
 
-3. Create the `/etc/certs` folder in the proxy- and mailserver container, to enable those containers to mount that folder (in the next step):
+3. Create the `/etc/certs` folder in the certs container, to enable the proxy- and mailserver containers to mount that folder (in the next step):
 
     ```shell
-    lxc-attach -n proxyserver -- sh -c "mkdir /etc/letsencrypt"
+    lxc-attach -n certs -- sh -c "mkdir /etc/certs"
     ```
 
 4. Append the mailserver and proxyserver container's config with a mount-point, pointing at the certs' container certs directory, to have the SSL certificates available within those containers:
