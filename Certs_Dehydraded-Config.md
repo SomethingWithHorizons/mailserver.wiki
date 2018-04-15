@@ -58,7 +58,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > > - sleep 30
    > > + sleep 300
    > > ```
-   > > :warning: Replace `<username>` with your DNS registar's username.
+   > > :warning: Replace `<username>` with your TransIP username.
 
 6. Create a new default config in `/etc/dehydrated/config`:
    ```diff
