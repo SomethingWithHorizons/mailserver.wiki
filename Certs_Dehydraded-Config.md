@@ -90,7 +90,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 9. Retrieve the wildcard certificates from your DNS registrar to see if dehydrated is operational:
 
    ```shell
-   /usr/local/bin/dehydrated --cron
+   PATH=$PATH:/usr/local/bin dehydrated --cron
    ```
    > :warning: this command will take some time due to the time out on DNS changes
    >
