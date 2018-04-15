@@ -18,30 +18,27 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 
     > :warning: Replace `<specific-dns-registar>` with the name of your specific DNS registar.
 
-4. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure your specific DNS registrar's API settings:
+4. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure your specific DNS registrar's API settings.
 
-   > Refer to your DNS provider for their specifics. E.g. (for TransIP):
-   > ```diff
-   >  set -e
-   >  set -u
-   >  set -o pipefail
-   >
-   > - export PROVIDER=${PROVIDER:-"cloudflare"}
-   > + export PROVIDER="transip"
-   > + export LEXICON_TRANSIP_USERNAME="username"
-   > + export LEXICON_TRANSIP_API_KEY="/etc/dehydrated/transip-rsa.key"
-   > ```   
-
-5. Edit `/etc/dehydrated/lexicon_hooks.<specific-DNS-registar>.sh` to configure the timeout needed for your DNS registrar to apply the DNS changes:
-
-   ```diff
-     lexicon $PROVIDER create ${DOMAIN} TXT --name="_acme-challenge.${DOMAIN}." --content="${TOKEN_VALUE}"
-
-   - sleep 30
-   + sleep 300
-   ```
-
-   > :warning: Check with your registrar how long it takes to apply the DNS changes.
+   > :warning: Refer to your DNS provider for their specifics.
+   > >
+   > > E.g. (for TransIP):
+   > > Configure login-credentials and timeout to comply with Transip requirements.
+   > > ```diff
+   > >  set -e
+   > >  set -u
+   > >  set -o pipefail
+   > >
+   > > - export PROVIDER=${PROVIDER:-"cloudflare"}
+   > > + export PROVIDER="transip"
+   > > + export LEXICON_TRANSIP_USERNAME="username"
+   > > + export LEXICON_TRANSIP_API_KEY="/etc/dehydrated/transip-rsa.key"
+   > >
+   > >  lexicon $PROVIDER create ${DOMAIN} TXT --name="_acme-challenge.${DOMAIN}." --content="${TOKEN_VALUE}"
+   > >
+   > > - sleep 30
+   > > + sleep 300
+   > > ```
 
 6. Obtain the specific API credentials required by your specific DNS registrar:
 
