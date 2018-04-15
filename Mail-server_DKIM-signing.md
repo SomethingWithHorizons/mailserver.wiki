@@ -50,7 +50,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
      # ##  local:/path/to/socket       to listen on a UNIX domain socket
      #
    - #Socket                 inet:8892@localhost
-   + Socket                  inet:8892@localhost
+   + Socket                  inet:8892@127.0.0.1
    - Socket                  local:/var/run/opendkim/opendkim.sock
    + #Socket                 local:/var/run/opendkim/opendkim.sock
    ```
@@ -61,8 +61,8 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    ```shell
    postconf -e "milter_protocol = 2"
    postconf -e "milter_default_action = accept"
-   postconf -e "smtpd_milters = inet:localhost:8892"
-   postconf -e "non_smtpd_milters = inet:localhost:8892"
+   postconf -e "smtpd_milters = inet:127.0.0.1:8892"
+   postconf -e "non_smtpd_milters = inet:127.0.0.1:8892"
    ```
 
 5. Restart both opendkim and postfix to effectuate the changes:
