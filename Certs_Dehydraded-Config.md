@@ -110,7 +110,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
 12. Rerun the dehydrated script to get the wildcard certificates from the production API of Letsencrypt:
 
     ```shell
-    PATH=$PATH:/usr/local/bin dehydrated --cron
+    PATH=$PATH:/usr/local/bin dehydrated --cron --force
     ```
     > :warning: this command will take some time due to the time out on DNS changes
 
