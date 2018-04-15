@@ -5,7 +5,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    mkdir /etc/dehydrated
    ```
 
-5. download the hooks file containing the lexicon implementation
+5. Download lexicon implementation hook files to enable DNS API communication: 
    ```shell
    curl https://raw.githubusercontent.com/AnalogJ/lexicon/master/examples/dehydrated.default.sh -o /etc/dehydrated/lexicon_hooks.reference.sh
    ```
