@@ -113,11 +113,16 @@ The containers are build from a GNU/Linux [Debian Stretch][2] template and start
     lxc-attach -n proxyserver -- sh -c "mkdir /etc/letsencrypt"
     ```
 
-4. Append the mailserver container's config with a line to have a mount-point, pointed at the letsencrypt directory in the proxyserver container, to have the SSL certificates available within the mailserver container:
+4. Append the mailserver and proxyserver container's config with a line to have a mount-point, pointed at the certs directory in the certs container, to have the SSL certificates available within those containers:
 
     ```shell
+    # mailserver
     echo -e "\n\n# Mount configuration" >> $(lxc-config lxc.lxcpath)/mailserver/config
-    echo -e "lxc.mount.entry = $(lxc-config lxc.lxcpath)/proxyserver/rootfs/etc/letsencrypt etc/letsencrypt none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/mailserver/config
+    echo -e "lxc.mount.entry = $(lxc-config lxc.lxcpath)/certs/rootfs/etc/dehydrated/certs etc/certs none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/mailserver/config
+
+    # proxyserver
+    echo -e "\n\n# Mount configuration" >> $(lxc-config lxc.lxcpath)/proxyserver/config
+    echo -e "lxc.mount.entry = $(lxc-config lxc.lxcpath)/certs/rootfs/etc/dehydrated/certs etc/certs none bind,ro,create=dir 0 0" >> $(lxc-config lxc.lxcpath)/proxyserver/config
     ```
     > `$(lxc-config lxc.lxcpath)` resolves to the LXC-base path.
     >
