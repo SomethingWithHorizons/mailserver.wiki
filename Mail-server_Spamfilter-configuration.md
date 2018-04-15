@@ -16,18 +16,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
 
 <!-- STEP BY STEP -->
 
-1. Change the hostname of the mailserver to a Fully Qualified Domain Name (FQDN) to let Amavis pass its hostname FQDN check:
-   ```shell
-   hostnamectl set-hostname <ROOT DOMAIN>
-   ```
-
-   > `<ROOT DOMAIN>` should be the domain you have registered (e.g. `example.org`).
-   >
-   > :bulb: You can check the FQDN setting by issuing: `hostname --fqdn` that should return the domain you have registered (e.g. `example.org`).
-   >
-   > :warning: **WARNING** This step requires the [DNS Preparation][1] steps to be executed!
-
-2. Install required packages:
+1. Install required packages:
    ```shell
    # required packages
    apt install amavisd-new spamassassin clamav-daemon
@@ -39,7 +28,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    apt install arj bzip2 cabextract cpio file gzip nomarch pax unrar-free unzip zip
    ```
 
-3. Add the clamav user to the amavis group and vice versa to provide both with the user permissions required to scan files on disk:
+2. Add the clamav user to the amavis group and vice versa to provide both with the user permissions required to scan files on disk:
 
    ```shell
    adduser clamav amavis
@@ -48,14 +37,14 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
 
    > :information_source: The default behavior of Clamav fits our needs. A daemon is launched (clamd) and signatures are fetched every day.
 
-4. Create a "razor-agent.conf" file in AMaViS' homdir to store Razor configuration settings and register an identity of the locally running Razor instance to the Razor servers to have it retrieve distributed spam detection data:
+3. Create a "razor-agent.conf" file in AMaViS' homdir to store Razor configuration settings and register an identity of the locally running Razor instance to the Razor servers to have it retrieve distributed spam detection data:
 
    ```shell
    su - amavis -c 'razor-admin -create'
    su - amavis -c 'razor-admin -register'
    ```
 
-5. Edit `/etc/amavis/conf.d/15-content_filter_mode` to have AMaViS activate antivirus detection and spam scoring:
+4. Edit `/etc/amavis/conf.d/15-content_filter_mode` to have AMaViS activate antivirus detection and spam scoring:
    ```diff
      #
      # Default antivirus checking mode
@@ -94,7 +83,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    > :information_source: note that the _user_ file_ is edited and not the _defaults_ file. This allows keeping for keeping the default configuration clean / unaffected by these settings that are super imposed onto the defaults. This is not necessarily required but is good practice acknowledging a multi-user environment.
 
 
-5. Restart the services to effectuate the changes:
+6. Restart the services to effectuate the changes:
 
     ```shell
    service clamav-daemon restart
@@ -103,13 +92,13 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
    ```
    > :warning: **WARNING:** `clamav-freshclam` is likely to start updating after the restart. During the update, ClamAV might respond in a seemingly erroneous manner! <!-- Add how one can detect that the update is finished (e.g. what log files to check). -->
 
-6. Configure Postfix to send the e-mails to AMaViS for content filtering:
+7. Configure Postfix to send the e-mails to AMaViS for content filtering:
 
    ```shell
    postconf -e "content_filter = smtp-amavis:[127.0.0.1]:10024"
    ```
 
-7. Edit `/etc/postfix/master.cf` to enable Postfix' callback-interface for AMaViS to return the processed e-mail on:
+8. Edit `/etc/postfix/master.cf` to enable Postfix' callback-interface for AMaViS to return the processed e-mail on:
 
    1. Find the `pickup` transport service add the following two lines immediately below it to prevent generated spam-report messages from being marked as spam themselves:
       ```diff
@@ -148,7 +137,7 @@ Have AMaViS check for malicious software in e-mails and have it mark e-mail with
       +   -o receive_override_options=no_header_body_checks,no_unknown_recipient_checks
       ```
 
-3. Restart Postfix to effectuate changes:
+10. Restart Postfix to effectuate changes:
 
    ```shell
    service postfix restart
