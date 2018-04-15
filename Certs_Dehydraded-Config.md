@@ -51,7 +51,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    > openssl rsa -in /tmp/transip-api.key -out /etc/dehydrated/transip-rsa.key
    > ```
 
-7. Create a new default config in (/etc/dehydrated/config)
+7. Create a new default config in `/etc/dehydrated/config`:
    ```diff
    + # The staging API endpoint is selected here. Enable the other CA directive when everything is working as expected
    + CA="https://acme-staging-v02.api.letsencrypt.org/directory"
@@ -79,7 +79,9 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
    /usr/local/bin/dehydrated --register --accept-terms
    ```
 
-11. If everything is working as expected at the userscript to your crontab (`crontab -e`) for automatic renewal;
+10. Check if everything is working as expected.
+
+11. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
     ```diff
     + @daily bash /usr/local/bin/dehydrated --cron
     ```
