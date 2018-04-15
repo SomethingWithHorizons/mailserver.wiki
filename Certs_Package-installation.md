@@ -6,7 +6,7 @@ Install the packages required to create and manage the wildcard certificates.
    apt install curl python-pip
    ```
 
-2. Install lexicon to communicate with the most popular DNS registars; https://github.com/AnalogJ/lexicon
+2. Install lexicon to enable [DNS registar][2] communication.
 
    ```shell
    pip install dns-lexicon
@@ -27,3 +27,4 @@ Install the packages required to create and manage the wildcard certificates.
    ```
 
 [1]:https://www.transip.nl/cp/account/api/
+[2]:https://github.com/AnalogJ/lexicon
