@@ -114,7 +114,7 @@ Configure dehydrated to create and maintain wildcard certificates for the mailse
     ```
     > :warning: This command will take some time due to the time out on DNS changes.
 
-13. Configure crontab (`crontab -e`) for automatic renewal of the certificates;
+13. Configure crontab for automatic renewal of the certificates by issuing `crontab -e`;
     ```diff
     + @daily bash /usr/local/bin/dehydrated --cron
     ```
