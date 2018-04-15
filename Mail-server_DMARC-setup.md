@@ -2,7 +2,7 @@ Set-up the following DNS record at your domain registrar to enable the strictest
 
 | Domain  | Type  | Content               |
 | --------|:-----:| ---------------------|
-| _dmarc | TXT   | v=DMARC1 p=reject sp=reject adkim=strict aspf=strict pct=100 fo=1 rua=mailto:user@example.org ruf=mailto:user@example.org |
+| _dmarc | TXT   | v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s; pct=100; fo=1; rua=mailto:user@example.org; ruf=mailto:user@example.org;|
 
 > `v=DMARC1` defines te DMARC version applicable
 >
@@ -10,9 +10,9 @@ Set-up the following DNS record at your domain registrar to enable the strictest
 >
 > `sp=reject` if the DKIM check fails, reject the e-mail (for sub-level domain)
 >
-> `adkim=strict` DKIM domain name must match sender's domain name
+> `adkim=s` DKIM domain name must match sender's domain name
 >
-> `aspf=strict` DKIM domain name must match MAIL FROM entry sent by MTA
+> `aspf=s` DKIM domain name must match MAIL FROM entry sent by MTA
 >
 > `pct=100` all mails sent by this domain must pass the DMARC checks
 >
