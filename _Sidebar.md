@@ -32,7 +32,7 @@
 3. [Proxy Server](Proxy-server) (30%)
    1. [Package installation](Proxy-server_Package-installation) (55%)
    2. [NGINX configuration](Proxy-server_Nginx-configuration) 
-4. [Acceptance tests](Acceptance-tests) (10%)
+
 
 <!--
    4. Applying SSL certificates
@@ -41,15 +41,16 @@
 -->
 ***
 
-4. Mailserver extras
-   - [DKIM signing](Mail-server_DKIM-signing)
+4. Improving mail acceptance rates
+   - [DKIM signing](Mail-server_DKIM-signing) (50%)
    - [DMARC setup](Mail-server_DMARC-setup) (10%)
-   - Fail2ban (0%)
+   - [Acceptance tests](Acceptance-tests) (10%)
+5. Additional security options
+   - [PGP key](PGP-Keys) (0%)
+6. Managing the services
    - [Backups](Mail-server_Backups) (10%)
-5. Mailclient
-   - Configuration
-     1. [Mutt](Extras_client-configuration_Mutt) (40%)
-     2. [Thunderbird](Extras_client-configuration_Thunderbird) (0%)
-   - Extras
-     - [PGP key](PGP-Keys) (0%)
+   - Fail2ban (0%)
+7. Setting up alternative mail clients
+   - [Mutt](Extras_client-configuration_Mutt) (40%)
+   - [Thunderbird](Extras_client-configuration_Thunderbird) (40%)
    
