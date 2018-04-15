@@ -57,13 +57,13 @@ SELECT * FROM `mailserver`.`users`;
 ### Add
 ```sql
 INSERT INTO `mailserver`.`aliases`
-    SET `domain` = 'example.org', `source` = 'jane.doe@example.org', `target` = 'john.doe@example.org';
+    SET `domain` = 'example.org', `source` = 'jane.doe@example.org', `destination` = 'john.doe@example.org';
 ```
 
 > :information_source: In order to add a [catch all][1] alias:
 > ```sql
 > INSERT INTO `mailserver`.`aliases`
->    SET `domain` = 'example.org', `source` = '@example.org', `target` = 'john.doe@example.org';
+>    SET `domain` = 'example.org', `source` = '@example.org', `destination` = 'john.doe@example.org';
 > ```
 
 
