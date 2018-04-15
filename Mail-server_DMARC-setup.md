@@ -4,20 +4,22 @@ Set-up the following DNS record at your domain registrar to enable the strictest
 | --------|:-----:| ---------------------|
 | _dmarc | TXT   | v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s; pct=100; fo=1; rua=mailto:user@example.org; ruf=mailto:user@example.org;|
 
-> `v=DMARC1` defines te DMARC version applicable
+> :warning: Replace `user@example.org` with the account that should receive the DMARK messages (2x).
 >
-> `p=reject` if the DKIM check fails, reject the e-mail (for top-level domain)
+> `v=DMARC1` defines te DMARC version applicable.
 >
-> `sp=reject` if the DKIM check fails, reject the e-mail (for sub-level domain)
+> `p=reject` if the DKIM check fails, reject the e-mail (for top-level domain).
 >
-> `adkim=s` DKIM domain name must match sender's domain name
+> `sp=reject` if the DKIM check fails, reject the e-mail (for sub-level domain).
 >
-> `aspf=s` DKIM domain name must match MAIL FROM entry sent by MTA
+> `adkim=s` DKIM domain name must match sender's domain name.
 >
-> `pct=100` all mails sent by this domain must pass the DMARC checks
+> `aspf=s` DKIM domain name must match MAIL FROM entry sent by MTA.
 >
-> `fo=1` inform the admin if any check fails
+> `pct=100` all mails sent by this domain must pass the DMARC checks.
 >
-> `rua=mailto:user@example.org` to what address to send the aggregated reports
+> `fo=1` inform the admin if any check fails.
 >
-> `ruf=mailto:user@example.org` to what address to send the failure reports
+> `rua=mailto:user@example.org` to what address to send the aggregated reports.
+>
+> `ruf=mailto:user@example.org` to what address to send the failure reports.
