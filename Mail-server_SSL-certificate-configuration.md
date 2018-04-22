@@ -64,6 +64,6 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
 5. Create a weekly cron job reloading both postfix and dovecot to automate inclusion of renewed certificates by issuing `crontab -e`:
 
    ```shell
-   @weekly service postfix reload
-   @weekly service dovecot reload
+   @weekly /usr/sbin/service postfix reload
+   @weekly /usr/sbin/service dovecot reload
    ```
