@@ -84,6 +84,14 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    >
    > :warning: Ensure to follow instructions on-screen and update your DNS settings as instructed!
 
+7. create `/etc/systemd/system/opendkim.service.d/opendkim_timeout_workaround.conf` to prevent opendkim failing start up due to mysql not being available at the time of opendkim service start: 
+
+   ```diff
+   + [Service]
+   + RestartSec=5
+   ```
+
+   > :warning: **WARNING**: the applied edit is a "quick fix". It would be better to configure the opendkim to depend on the mysql service, i.e. only attempt to start opendkim if mysql is already active. 
 
 # References
 https://fossies.org/linux/opendkim/opendkim/README.SQL
