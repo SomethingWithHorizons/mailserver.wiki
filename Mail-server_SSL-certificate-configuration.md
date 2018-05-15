@@ -45,6 +45,7 @@ Create the self-signed certificate: (asymetrical encryption system therefor requ
 3. Enable SSL for Postfix (the equivalent as for dovecot described above):
 
    ```shell
+   postconf -e "smtp_tls_security_level = may"
    postconf -e "smtpd_tls_security_level=may"
    postconf -e "smtpd_tls_auth_only=yes"
    postconf -e "smtpd_tls_cert_file=/etc/certs/example.org/fullchain.pem"
