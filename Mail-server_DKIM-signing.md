@@ -84,14 +84,14 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    >
    > :warning: Ensure to follow instructions on-screen and update your DNS settings as instructed!
 
-7. create `/etc/systemd/system/opendkim.service.d/opendkim_timeout_workaround.conf` to prevent opendkim failing start up due to mysql not being available at the time of opendkim service start: 
+7. Create `/etc/systemd/system/opendkim.service.d/opendkim_timeout_workaround.conf` to prevent Opendkim start-up failure due to MariaDB not being available at the time of opendkim service start-up: 
 
    ```diff
    + [Service]
    + RestartSec=5
    ```
 
-   > :warning: **WARNING**: the applied edit is a "quick fix". It would be better to configure the opendkim to depend on the mysql service, i.e. only attempt to start opendkim if mysql is already active. 
+   > :warning: **WARNING**: This regards a "quick fix". A more solid solution would be to configure Opendkim start-up to explicitly wait on as successful MariaDB servic start-up (i.e. only attempt to start opendkim if mysql is already active and otherwise log an explicit failure on this dependency).
 
 # References
 https://fossies.org/linux/opendkim/opendkim/README.SQL
