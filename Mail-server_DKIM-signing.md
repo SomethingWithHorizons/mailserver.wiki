@@ -91,7 +91,7 @@ DKIM is an Internet Standard that enables a person or organisation to associate 
    + RestartSec=5
    ```
 
-   > :warning: **WARNING**: This regards a "quick fix". A more solid solution would be to configure Opendkim start-up to explicitly wait on as successful MariaDB servic start-up (i.e. only attempt to start opendkim if mysql is already active and otherwise log an explicit failure on this dependency).
+   > :warning: **WARNING**: This regards a "quick fix". A more solid solution would be to configure Opendkim to explicitly wait on as successful MariaDB servic start-up!
 
 # References
 https://fossies.org/linux/opendkim/opendkim/README.SQL
