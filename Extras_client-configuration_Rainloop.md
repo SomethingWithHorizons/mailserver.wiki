@@ -33,7 +33,7 @@
 
     1. Check the general `☑ Enable plugins` option if not checked already.
     2. Check the specific `change-password-custom-sql ☑`.
-    3. Click on the Plugin: `change-password-custom-sql` to be presented with its configurational options:
+    3. Click on the Plugin: `change-password-custom-sql` to be presented with its specific configurational options:
 
    <img width="496" alt="2018-06-21 21_57_29-rainloop webmail" src="https://user-images.githubusercontent.com/6718345/41743355-d194ca06-75a0-11e8-9810-6147fef096d8.png">
 
