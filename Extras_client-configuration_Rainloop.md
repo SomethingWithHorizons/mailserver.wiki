@@ -38,8 +38,9 @@
 
    <img width="496" alt="2018-06-21 21_57_29-rainloop webmail" src="https://user-images.githubusercontent.com/6718345/41743355-d194ca06-75a0-11e8-9810-6147fef096d8.png">
 
-   Fill out all fields including the SQL statement:
+   1. Fill out the first five fields with the information also used in the 'Update password' section of the [manual (cli based) user-management](https://github.com/SomethingWithHorizons/mailserver/wiki/User-Management) .
+   2. Fill out the last field with the SQL statement:
  
-   ```
-   UPDATE :table SET password = CONCAT('{SHA512-CRYPT}', ENCRYPT(':newpass', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16)))) WHERE domain = ':domain' AND username = ':username'
-   ```
+      ```
+      UPDATE :table SET password = CONCAT('{SHA512-CRYPT}', ENCRYPT(':newpass', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16)))) WHERE domain = ':domain' AND username = ':username'
+      ```
