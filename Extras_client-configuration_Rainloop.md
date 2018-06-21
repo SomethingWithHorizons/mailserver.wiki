@@ -43,12 +43,13 @@
       ```
       UPDATE :table SET password = CONCAT('{SHA512-CRYPT}', ENCRYPT(':newpass', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16)))) WHERE domain = ':domain' AND username = ':username'
       ```
+
+      `CONCAT` conjoins otherwise separated elements (concatonate).
+
       `ENCRYPT()` employs Linuxs crypt library (also used by dovecot).
 
       `$6$` determines the format, as described in the [Crypt_(C) Wiki](https://en.wikipedia.org/wiki/Crypt_(C)).
       
-      `= SHA(RAND()` ensures passwords are SHA hashed.
+      `= SHA(RAND()` ensures passwords are SHA hashed randomly.
 
-      `SUBSTRING(.., -16)` ensures that onlyt the last 16 characters from the hashes are used (according to Dovecot standard).
-      
-      `CONCAT` conjoins two values (concatonate).
+      `SUBSTRING(.., -16)` ensures that only the last 16 characters from the hashes are used (according to Dovecot standard).     
