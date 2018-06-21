@@ -31,4 +31,6 @@
     2. Check the general `☑ Enable plugins` option if not checked already.
     3. Check the specific `change-password-custom-sql ☑`
 2.
-   
+   ```
+   UPDATE :table SET password = CONCAT('{SHA512-CRYPT}', ENCRYPT(':newpass', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16)))) WHERE domain = ':domain' AND username = ':username'
+   ```
