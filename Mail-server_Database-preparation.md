@@ -28,11 +28,11 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    CREATE USER 'mailadmin'@'localhost';
    GRANT ALL ON `mailserver`.* TO 'mailadmin'@'localhost';
 
-   SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<MYSQL PASSWORD>');
+   SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<MYSQL-PASSWORD>');
    ```
-   > `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such).
-   >
-   > :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
+   `<MYSQL-PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such).
+   
+   :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
 
 4. Create the `domains` table:
    ```sql
