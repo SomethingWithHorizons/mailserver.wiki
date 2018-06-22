@@ -11,14 +11,14 @@ A mailserver database administrative user is required for the plugin to use (reg
 
 2. Create the user and authorize user for database access:
    ```sql
-   CREATE USER 'rainloopadmin'@'<IP-of-rainloop>';
-   GRANT ALL ON `mailserver`.* TO 'rainloopadmin'@'<IP-of-rainloop>';
+   CREATE USER 'rainloopadmin'@'<IP.OF.RAINLOOP.SYSTEM>';
+   GRANT ALL ON `mailserver`.* TO 'rainloopadmin'@'<IP.OF.RAINLOOP.SYSTEM>';
 
-   SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<MYSQL PASSWORD>');
+   SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<RAINLOOPADMIN-MYSQL-PASSWORD>');
    ```
-   `<IP-of-rainloop>` should be replaced by the (static) IP-address of the system (computer, or container, etc.) that runs Rainloop.
+   `<IP.OF.RAINLOOP.SYSTEM>` should be replaced by the (static) IP-address of the system (computer, or container, etc.) that runs Rainloop.
    
-   `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such where rainloopadmin is used (probably only here!).
+   `<RAINLOOPADMIN-MYSQL-PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such where rainloopadmin is used to access the mailserver database (probably only here!).
    
    :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
 
