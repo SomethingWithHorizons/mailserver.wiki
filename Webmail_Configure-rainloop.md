@@ -26,3 +26,4 @@
 > - enable = Off
 > + enable = On
 > ```
+> Which will then store logs in: `/var/www/rainloop/data/_data_/_default_/logs/`.
