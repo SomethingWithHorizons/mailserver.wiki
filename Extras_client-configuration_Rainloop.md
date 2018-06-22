@@ -1,5 +1,31 @@
 ## [Password customization plugin](https://github.com/RainLoop/rainloop-webmail/tree/master/plugins/change-password-custom-sql)
 
+### Create a database user
+
+A mailserver database administrative user is required for the plugin to use (regular mail handling is done via the IMAP/Dovecot connection that uses the local mailadmin that runs locally on the mailserver itself, but in this case the Rainloop plugin needs direct administrator access to the mailserver database in order to be able to change passwords itself):
+
+1. Start the MySQL interpretive shell on the mailserver:
+   ```shell
+   mysql
+   ```
+
+2. Create the user and authorize user for database access:
+   ```sql
+   CREATE USER 'rainloopadmin'@'<IP-of-rainloop>';
+   GRANT ALL ON `mailserver`.* TO 'rainloopadmin'@'localhost';
+
+   SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<MYSQL PASSWORD>');
+   ```
+   `<IP-of-rainloop>` should be replaced by the IP-address of the system (computer, or container, etc.) that runs Rainloop.
+   
+   `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such where rainloopadmin is used).
+   
+   :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
+
+   :information_source: **ALTERNATIVE:** Replace the [original][2] 'mailadmin'@'localhost' with a more convenient 'mailadmin'@'%' for all to use, where the `%` means: 'any host' (also those of possible hackers). This guide choose the strict approach for security reasons.
+
+
+
 ### Install the plugin:
 
 1. Create a directory for the plugin files:
@@ -53,3 +79,8 @@
       `= SHA(RAND()` ensures passwords are SHA hashed randomly.
 
       `SUBSTRING(.., -16)` ensures that only the last 16 characters from the hashes are used (according to Dovecot standard).     
+
+
+<!-- REFERENCES -->
+[1]:https://en.wikipedia.org/wiki/Alphanumeric
+[2]:https://github.com/SomethingWithHorizons/mailserver/wiki/Mail-server_Database-preparation
