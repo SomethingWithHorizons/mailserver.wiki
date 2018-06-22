@@ -22,7 +22,7 @@ A mailserver database administrative user is required for the plugin to use (reg
    
    :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
 
-   :information_source: **ALTERNATIVE:** Replace the [original][2] 'mailadmin'@'localhost' with a more convenient 'mailadmin'@'%' for all to use, where the `%` means: 'any host' (also those of possible hackers). This guide choose the strict approach for security reasons.
+   :information_source: **ALTERNATIVE:** Replace `'mailadmin'@'localhost'` with a more convenient `'mailadmin'@'%'` for all to use, where the `%` means: 'any host' (also those of possible hackers). This guide choose the strict approach for security reasons (only allowing an admin from local host and, now, another from Rainloop's specific ip-address).
 
 
 
