@@ -60,13 +60,13 @@ A mailserver database administrative user is required for the plugin to use (reg
 1. Log into Rainloops admin panel `https://rainloop.example.com/?admin#/plugins`.
 2. Navigate to the **Plugins** page (via the left menu column):
 
-   <img width="644" alt="rainloop_admin-panel" src="https://user-images.githubusercontent.com/6718345/41741424-58a945cc-759b-11e8-9322-59743372dc7e.png">
+   <img width="644" alt="Rainloop administration panel" src="https://user-images.githubusercontent.com/6718345/41741424-58a945cc-759b-11e8-9322-59743372dc7e.png">
 
     1. Check the general `☑ Enable plugins` option if not checked already.
     2. Check the specific `change-password-custom-sql ☑`.
     3. Click on the Plugin: `change-password-custom-sql` to be presented with its specific configurational options:
 
-   <img width="496" alt="2018-06-21 21_57_29-rainloop webmail" src="https://user-images.githubusercontent.com/6718345/41743355-d194ca06-75a0-11e8-9810-6147fef096d8.png">
+   <img width="325" alt="Plugin configuration settings" src="https://user-images.githubusercontent.com/6718345/41788886-897edd58-764d-11e8-96dc-3371f1ea71c5.png">
 
    1. Fill out the first five fields with:
       1. **MySQL Host** `<mailserver-ip>` 
