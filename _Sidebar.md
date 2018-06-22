@@ -56,5 +56,3 @@
 * Thunderbird
    - [Configuration](Extras_client-configuration_Thunderbird) (40%)
    - Applying PGP keys
-* Rainloop
-   - [Configuration](Extras_client-configuration_Rainloop)
