@@ -19,3 +19,10 @@
 2. Navigate to `Contacts` to enable and configure its settings:
 
    ![image](https://user-images.githubusercontent.com/6718345/37546653-14b77dda-296e-11e8-99c2-6f95497387e1.png)
+
+> :information_source: In order to troubleshoot one could turn on logging in: `/var/www/rainloop/data/_data_/_default_/configs/application.ini` and:
+> ```diff
+> ; Enable logging
+> - enable = Off
+> + enable = On
+> ```
