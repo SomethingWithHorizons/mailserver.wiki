@@ -20,7 +20,7 @@ A mailserver database administrative user is required for the plugin to use (reg
    
    `<RAINLOOPADMIN-MYSQL-PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such where rainloopadmin is used to access the mailserver database (probably only here!).
    
-   :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
+:warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
 
 3. Exit MariaDB:
    ```sql
