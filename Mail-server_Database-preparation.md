@@ -71,5 +71,10 @@ The created relations are not mandatory for Postfix or Dovecot, but to increase 
    ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
    ```
 
+7. Exit MariaDB:
+   ```sql
+   quit
+   ```
+
 <!-- REFERENCES -->
 [1]:https://en.wikipedia.org/wiki/Alphanumeric
