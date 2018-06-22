@@ -2,7 +2,7 @@
 
 ### Create a new database user
 
-A mailserver database administrative user is required for the plugin to use (regular mail handling is done via the IMAP/Dovecot connection that uses the local mailadmin that runs locally on the mailserver itself, but in this case the Rainloop plugin needs direct administrator access to the mailserver database in order to be able to change passwords itself):
+A mailserver database administrative user is required for the plugin to use (regular mail handling is done via the IMAP/Dovecot connection that uses the local mailadmin that runs locally on the mailserver itself, but in this case the Rainloop plugin needs direct administrative access to the mailserver database in order to be able to change passwords itself):
 
 1. Start the MySQL interpretive shell (on the mailserver system):
    ```shell
