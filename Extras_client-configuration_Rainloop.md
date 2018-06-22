@@ -12,13 +12,13 @@ A mailserver database administrative user is required for the plugin to use (reg
 2. Create the user and authorize user for database access:
    ```sql
    CREATE USER 'rainloopadmin'@'<IP-of-rainloop>';
-   GRANT ALL ON `mailserver`.* TO 'rainloopadmin'@'localhost';
+   GRANT ALL ON `mailserver`.* TO 'rainloopadmin'@'<IP-of-rainloop>';
 
    SET PASSWORD FOR 'mailadmin'@'localhost' = PASSWORD('<MYSQL PASSWORD>');
    ```
-   `<IP-of-rainloop>` should be replaced by the IP-address of the system (computer, or container, etc.) that runs Rainloop.
+   `<IP-of-rainloop>` should be replaced by the (static) IP-address of the system (computer, or container, etc.) that runs Rainloop.
    
-   `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such where rainloopadmin is used).
+   `<MYSQL PASSWORD>` should be replaced by a stronk password of your choice and correspondingly be substituted throughout the whole guide as such where rainloopadmin is used (probably only here!).
    
    :warning: **WARNING:** The password may only contain [alphanumeric][1] characters and not exceed a length of 32 characters!
 
@@ -63,7 +63,12 @@ A mailserver database administrative user is required for the plugin to use (reg
 
    <img width="496" alt="2018-06-21 21_57_29-rainloop webmail" src="https://user-images.githubusercontent.com/6718345/41743355-d194ca06-75a0-11e8-9810-6147fef096d8.png">
 
-   1. Fill out the first five fields with the information also used for [manual (cli based) user-management](https://github.com/SomethingWithHorizons/mailserver/wiki/User-Management) ('Update password' section).
+   1. Fill out the first five fields with:
+      1. **MySQL Host** `<mailserver-ip>` 
+      2. **MySQL User** `rainloopadmin`
+      3. **MySQL Password** `<rainloopadmin MYSQL password>`
+      4. **MySQL Database** `mailserver`
+      5. **MySQK Table** `users`
    2. Fill out the last field with the SQL statement:
  
       ```
