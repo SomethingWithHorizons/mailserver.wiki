@@ -1,10 +1,10 @@
 ## [Password customization plugin](https://github.com/RainLoop/rainloop-webmail/tree/master/plugins/change-password-custom-sql)
 
-### Create a database user
+### Create a new database user
 
 A mailserver database administrative user is required for the plugin to use (regular mail handling is done via the IMAP/Dovecot connection that uses the local mailadmin that runs locally on the mailserver itself, but in this case the Rainloop plugin needs direct administrator access to the mailserver database in order to be able to change passwords itself):
 
-1. Start the MySQL interpretive shell on the mailserver:
+1. Start the MySQL interpretive shell (on the mailserver system):
    ```shell
    mysql
    ```
@@ -33,9 +33,7 @@ A mailserver database administrative user is required for the plugin to use (reg
 
 ### Install the plugin:
 
-On the webmail system:
-
-1. Create a directory for the plugin files:
+1. Create a directory for the plugin files (on the webmail system):
    ```
    mkdir /var/www/rainloop/data/_data_/_default_/plugins/change-password-custom-sql
    ```
